@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "transit-001",
+    "english": "bumper-to-bumper",
+    "ipa": "/ˌbʌmpər tə ˈbʌmpər/",
+    "pos": "형용사 · 부사 · Adj / Adv",
+    "korean": "차들이 꼬리에 꼬리를 무는, 꽉 막힌",
+    "nuance": "앞차와 뒷차 범퍼가 닿을 듯이 빽빽하게 밀리는 극심한 교통 체증을 생생하게 묘사할 때 씁니다.",
+    "sentences": [
+      {
+        "en": "Traffic on the bridge is bumper-to-bumper, so I might be ten minutes late.",
+        "ko": "다리 위가 차로 꽉 막혀서 10분 정도 늦을 것 같아요.",
+        "context": "약속 / 지각 안내"
+      },
+      {
+        "en": "We sat in bumper-to-bumper traffic for almost an hour leaving the airport.",
+        "ko": "공항 빠져나오는 데 꽉 막힌 도로에서 거의 한 시간을 갇혀 있었어요.",
+        "context": "출장 / 이동"
+      },
+      {
+        "en": "Friday evenings downtown are always bumper-to-bumper—just take the subway.",
+        "ko": "금요일 저녁 도심은 늘 꼼짝 못 하게 막히니까 그냥 지하철 타세요.",
+        "context": "일상 / 조언"
+      }
+    ]
+  },
+  {
+    "id": "transit-002",
+    "english": "rush hour",
+    "ipa": "/ˈrʌʃ ˌaʊər/",
+    "pos": "명사 · Noun",
+    "korean": "출퇴근 시간대, 러시아워",
+    "nuance": "아침 출근길(morning rush hour)이나 저녁 퇴근길(evening rush hour)처럼 교통량이 가장 몰리는 혼잡 시간대를 말합니다.",
+    "sentences": [
+      {
+        "en": "Let's leave before five so we can beat rush hour.",
+        "ko": "퇴근 시간대 피해서 5시 전에 출발합시다.",
+        "context": "출퇴근 / 이동"
+      },
+      {
+        "en": "The subway gets impossibly crowded during morning rush hour.",
+        "ko": "아침 출근 시간에는 지하철이 말도 안 되게 붐벼요.",
+        "context": "대중교통"
+      },
+      {
+        "en": "If we schedule the meeting at ten, everyone can avoid the worst of rush hour.",
+        "ko": "회의를 10시로 잡으면 다들 가장 심한 출근길 혼잡은 피할 수 있어요.",
+        "context": "업무 / 약속 조율"
+      }
+    ]
+  },
+  {
+    "id": "transit-003",
+    "english": "gridlock",
+    "ipa": "/ˈɡrɪdlɑːk/",
+    "pos": "명사 · Noun",
+    "korean": "교통 마비, 교착 상태",
+    "nuance": "사거리나 도심 전체가 엉켜 차가 아예 움직이지 못하는 극심한 정체를 뜻합니다. 회의나 협상의 교착 상태에도 비유적으로 씁니다.",
+    "sentences": [
+      {
+        "en": "A stalled truck downtown caused complete gridlock for two hours.",
+        "ko": "도심에서 트럭 한 대가 멈춰 서는 바람에 두 시간 동안 교통이 완전히 마비됐어요.",
+        "context": "운전 / 교통 상황"
+      },
+      {
+        "en": "Expect total gridlock near the stadium right after the concert ends.",
+        "ko": "콘서트가 끝나자마자 경기장 근처는 완전히 마비될 거라고 생각하세요.",
+        "context": "일상 / 이동"
+      },
+      {
+        "en": "We were stuck in gridlock and nearly missed our dinner reservation.",
+        "ko": "도로가 꽉 막혀 꼼짝 못 하는 바람에 저녁 예약을 놓칠 뻔했어요.",
+        "context": "약속 / 외출"
+      }
+    ]
+  },
+  {
+    "id": "transit-004",
+    "english": "bottleneck",
+    "ipa": "/ˈbɑːtəlˌnɛk/",
+    "pos": "명사 · Noun",
+    "korean": "병목 구간, 정체 지점",
+    "nuance": "차선이 줄어들거나 공사로 인해 도로가 좁아지면서 차가 몰리는 구간을 가리킵니다. 업무 프로세스의 지연 지점에도 자주 쓰입니다.",
+    "sentences": [
+      {
+        "en": "Once we get past this bottleneck, the highway opens right up.",
+        "ko": "이 병목 구간만 지나면 고속도로가 바로 뻥 뚫려요.",
+        "context": "운전"
+      },
+      {
+        "en": "Roadwork on the outer lane has created a huge bottleneck every morning.",
+        "ko": "바깥 차선 도로 공사 때문에 매일 아침 엄청난 병목 현상이 생기고 있어요.",
+        "context": "출퇴근"
+      },
+      {
+        "en": "Security screening is usually the biggest bottleneck at this terminal.",
+        "ko": "이 터미널에서는 보통 보안 검색대가 가장 크게 밀리는 구간이에요.",
+        "context": "공항 / 출장"
+      }
+    ]
+  },
+  {
+    "id": "transit-005",
+    "english": "detour",
+    "ipa": "/ˈdiːtʊr/",
+    "pos": "명사 · 동사 · Noun / Verb",
+    "korean": "우회로, 돌아가는 길; 우회하다",
+    "nuance": "사고나 공사 때문에 원래 경로를 벗어나 돌아가야 할 때 'take a detour' 형태로 가장 많이 씁니다.",
+    "sentences": [
+      {
+        "en": "The main road is closed for repairs, so we had to take a detour.",
+        "ko": "큰 도로가 보수 공사로 막혀서 우회로로 돌아가야 했어요.",
+        "context": "운전 / 길 안내"
+      },
+      {
+        "en": "My navigation app suggested a quick detour to skip the accident ahead.",
+        "ko": "내비게이션 앱이 앞쪽 사고 구간을 피하는 빠른 우회 경로를 안내해 줬어요.",
+        "context": "운전"
+      },
+      {
+        "en": "Do you mind if we make a quick detour to pick up some coffee?",
+        "ko": "커피 좀 사러 잠깐 돌아가도 괜찮을까요?",
+        "context": "일상 / 이동"
+      }
+    ]
+  },
+  {
+    "id": "transit-006",
+    "english": "pull over",
+    "ipa": "/ˌpʊl ˈoʊvər/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "차를 길가에 세우다, 갓길에 정차하다",
+    "nuance": "운전 중 잠깐 멈춰야 할 때나 경찰이 차량을 세울 때 모두 쓰이는 필수 운전 표현입니다.",
+    "sentences": [
+      {
+        "en": "Could you pull over by the convenience store? I'll get out here.",
+        "ko": "편의점 옆에 차 좀 세워 주실래요? 저 여기서 내릴게요.",
+        "context": "택시 / 이동"
+      },
+      {
+        "en": "I had to pull over to check the map because the GPS lost signal.",
+        "ko": "GPS 신호가 끊겨서 지도를 확인하려고 길가에 차를 세워야 했어요.",
+        "context": "운전"
+      },
+      {
+        "en": "He got pulled over for speeding on his way to the client's office.",
+        "ko": "그는 고객사 사무실로 가는 길에 과속으로 경찰에게 단속됐어요.",
+        "context": "출장 / 운전"
+      }
+    ]
+  },
+  {
+    "id": "transit-007",
+    "english": "cut someone off",
+    "ipa": "/ˌkʌt ˌsʌmwʌn ˈɔːf/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "(운전 중) 갑자기 끼어들다",
+    "nuance": "다른 차 앞으로 위험하게 갑자기 차선을 변경해 들어오는 상황을 말할 때 쓰는 일상 표현입니다.",
+    "sentences": [
+      {
+        "en": "A delivery van cut me off without even using its turn signal.",
+        "ko": "배달 밴이 깜빡이도 안 켜고 제 앞으로 갑자기 끼어들었어요.",
+        "context": "운전"
+      },
+      {
+        "en": "Sorry I had to brake so hard—that taxi just cut us off.",
+        "ko": "급브레이크 밟아서 죄송해요, 방금 저 택시가 우리 앞으로 확 끼어들었어요.",
+        "context": "운전 / 동승"
+      },
+      {
+        "en": "People constantly cut each other off right before the highway exit.",
+        "ko": "고속도로 출구 직전에는 사람들이 끊임없이 서로 앞으로 끼어들어요.",
+        "context": "출퇴근 / 운전"
+      }
+    ]
+  },
+  {
+    "id": "transit-008",
+    "english": "merge",
+    "ipa": "/mɜːrdʒ/",
+    "pos": "동사 · Verb",
+    "korean": "차선에 합류하다",
+    "nuance": "진입로에서 고속도로 본선으로 들어가거나 두 차선이 하나로 합쳐질 때 쓰는 정확한 운전 용어입니다.",
+    "sentences": [
+      {
+        "en": "Check your blind spot carefully before you merge onto the expressway.",
+        "ko": "고속도로에 합류하기 전에 사각지대를 꼭 확인하세요.",
+        "context": "운전"
+      },
+      {
+        "en": "The two left lanes merge into one just ahead of the tunnel.",
+        "ko": "터널 바로 앞에서 왼쪽 두 차선이 하나로 합쳐져요.",
+        "context": "길 안내 / 운전"
+      },
+      {
+        "en": "No one was letting me merge, so I almost missed the ramp.",
+        "ko": "아무도 안 끼워 줘서 진입로를 놓칠 뻔했어요.",
+        "context": "운전"
+      }
+    ]
+  },
+  {
+    "id": "transit-009",
+    "english": "tailgate",
+    "ipa": "/ˈteɪlˌɡeɪt/",
+    "pos": "동사 · Verb",
+    "korean": "바짝 뒤따라가다, 차간 거리를 안 두고 붙어 운전하다",
+    "nuance": "안전거리를 확보하지 않고 앞차 꽁무니에 바짝 붙어 위협적으로 운전하는 행동을 가리킵니다.",
+    "sentences": [
+      {
+        "en": "I hate it when drivers tailgate me on a rainy night.",
+        "ko": "비 오는 밤에 뒷차가 바짝 붙어서 따라오는 게 제일 싫어요.",
+        "context": "운전"
+      },
+      {
+        "en": "Just change lanes and let him pass if he keeps tailgating you.",
+        "ko": "계속 바짝 붙어서 따라오면 그냥 차선 바꿔서 먼저 보내세요.",
+        "context": "운전 / 조언"
+      },
+      {
+        "en": "Tailgating is one of the most common causes of rear-end collisions.",
+        "ko": "안전거리 미확보는 추돌 사고의 가장 흔한 원인 중 하나예요.",
+        "context": "교통 안전"
+      }
+    ]
+  },
+  {
+    "id": "transit-010",
+    "english": "shortcut",
+    "ipa": "/ˈʃɔːrtˌkʌt/",
+    "pos": "명사 · Noun",
+    "korean": "지름길",
+    "nuance": "평소보다 빠르고 짧은 길을 뜻하며, 'take a shortcut'으로 씁니다. 업무에서 '요령/편법'이라는 비유로도 많이 쓰입니다.",
+    "sentences": [
+      {
+        "en": "I know a shortcut through the back streets that saves at least ten minutes.",
+        "ko": "적어도 10분은 아낄 수 있는 골목 지름길을 알아요.",
+        "context": "길 안내 / 이동"
+      },
+      {
+        "en": "We took a shortcut across the park to get to the station faster.",
+        "ko": "역에 빨리 가려고 공원을 가로지르는 지름길로 갔어요.",
+        "context": "일상 / 도보"
+      },
+      {
+        "en": "The shortcut ended up taking longer because of a blocked alley.",
+        "ko": "골목이 막혀 있어서 지름길로 간 게 오히려 더 오래 걸렸어요.",
+        "context": "운전 / 일상"
+      }
+    ]
+  },
+  {
+    "id": "transit-011",
+    "english": "fender bender",
+    "ipa": "/ˈfɛndər ˌbɛndər/",
+    "pos": "명사 · Noun",
+    "korean": "가벼운 접촉 사고",
+    "nuance": "인명 피해 없이 차량 범퍼나 외관만 살짝 긁히거나 찌그러진 경미한 교통사고를 자연스럽게 이르는 말입니다.",
+    "sentences": [
+      {
+        "en": "Traffic slowed to a crawl because of a minor fender bender on the shoulder.",
+        "ko": "갓길에서 난 가벼운 접촉 사고 때문에 차들이 거북이걸음을 했어요.",
+        "context": "운전 / 교통 상황"
+      },
+      {
+        "en": "Thankfully it was just a fender bender, and nobody got hurt.",
+        "ko": "다행히 가벼운 접촉 사고였고 다친 사람은 아무도 없었어요.",
+        "context": "일상 / 사고"
+      },
+      {
+        "en": "I got into a small fender bender in the parking garage this morning.",
+        "ko": "오늘 아침 주차장에서 살짝 접촉 사고가 났어요.",
+        "context": "주차 / 운전"
+      }
+    ]
+  },
+  {
+    "id": "transit-012",
+    "english": "parallel park",
+    "ipa": "/ˈpærəˌlɛl pɑːrk/",
+    "pos": "동사 · Verb",
+    "korean": "평행 주차하다",
+    "nuance": "도로변에 앞뒤로 세워진 차들 사이에 나란히 차를 대는 것을 뜻합니다. 해외 출장이나 여행 중 도심 운전에서 자주 쓰입니다.",
+    "sentences": [
+      {
+        "en": "I still get nervous whenever I have to parallel park on a busy street.",
+        "ko": "차 많은 거리에서 평행 주차를 해야 할 때마다 아직도 긴장돼요.",
+        "context": "주차 / 운전"
+      },
+      {
+        "en": "That spot looks a bit tight, but I think we can parallel park there.",
+        "ko": "저 자리가 좀 좁아 보이긴 하는데 평행 주차할 수 있을 것 같아요.",
+        "context": "주차"
+      },
+      {
+        "en": "The backup camera makes it so much easier to parallel park downtown.",
+        "ko": "후방 카메라 덕분에 도심에서 평행 주차하기가 훨씬 수월해졌어요.",
+        "context": "운전 / 일상"
+      }
+    ]
+  },
+  {
+    "id": "transit-013",
+    "english": "validate parking",
+    "ipa": "/ˈvælɪˌdeɪt ˈpɑːrkɪŋ/",
+    "pos": "동사구 · Verb Phrase",
+    "korean": "주차 정산[할인 확인]을 받다",
+    "nuance": "식당, 카페, 병원, 오피스 빌딩 등에서 주차권에 도장이나 바코드를 찍어 무료 또는 할인 주차 혜택을 적용받는 표현입니다.",
+    "sentences": [
+      {
+        "en": "Excuse me, do you validate parking here?",
+        "ko": "실례지만 여기서 주차 등록[할인] 해주시나요?",
+        "context": "주차 / 식당"
+      },
+      {
+        "en": "Don't forget to get your parking ticket validated at the front desk.",
+        "ko": "안내 데스크에서 주차권 정산받는 거 잊지 마세요.",
+        "context": "방문 / 업무"
+      },
+      {
+        "en": "They validate parking for up to two hours if you spend over thirty dollars.",
+        "ko": "30달러 이상 쓰면 최대 두 시간까지 무료 주차를 적용해 줘요.",
+        "context": "주차 / 쇼핑"
+      }
+    ]
+  },
+  {
+    "id": "transit-014",
+    "english": "double-park",
+    "ipa": "/ˌdʌbəl ˈpɑːrk/",
+    "pos": "동사 · Verb",
+    "korean": "이중 주차하다",
+    "nuance": "이미 주차된 차 옆이나 앞에 겹쳐서 세우는 것을 말합니다. 한국식 주차장 이중 주차뿐 아니라 도로변 정차에도 쓰입니다.",
+    "sentences": [
+      {
+        "en": "Someone double-parked right behind my car and didn't leave a phone number.",
+        "ko": "누가 제 차 바로 뒤에 이중 주차를 해놓고 연락처도 안 남겨놨어요.",
+        "context": "주차"
+      },
+      {
+        "en": "Delivery trucks often double-park on this street and block the right lane.",
+        "ko": "배달 트럭들이 이 거리에 자주 이중 주차를 해서 오른쪽 차선을 막아요.",
+        "context": "운전 / 일상"
+      },
+      {
+        "en": "Don't double-park here—you'll get a ticket within five minutes.",
+        "ko": "여기 이중 주차하지 마세요, 5분도 안 돼서 딱지 끊겨요.",
+        "context": "주차 / 조언"
+      }
+    ]
+  },
+  {
+    "id": "transit-015",
+    "english": "toll road",
+    "ipa": "/ˈtoʊl roʊd/",
+    "pos": "명사 · Noun",
+    "korean": "유료 도로",
+    "nuance": "통행료(toll)를 내고 이용하는 고속도로나 터널 등을 말합니다. 내비게이션 설정에서 'avoid toll roads'로 자주 마주칩니다.",
+    "sentences": [
+      {
+        "en": "Taking the toll road costs a few dollars, but it cuts twenty minutes off the drive.",
+        "ko": "유료 도로를 타면 몇 달러 들긴 하지만 운전 시간을 20분이나 줄여줘요.",
+        "context": "운전 / 이동"
+      },
+      {
+        "en": "Make sure your rental car has a transponder if you plan to use toll roads.",
+        "ko": "유료 도로를 이용할 거면 렌터카에 하이패스 단말기가 있는지 확인하세요.",
+        "context": "출장 / 렌터카"
+      },
+      {
+        "en": "I accidentally turned on 'avoid toll roads' and ended up on winding local streets.",
+        "ko": "실수로 '유료 도로 회피'를 켜놔서 구불구불한 일반 도로로 가게 됐어요.",
+        "context": "운전 / 길 안내"
+      }
+    ]
+  },
+  {
+    "id": "transit-016",
+    "english": "commute",
+    "ipa": "/kəˈmjuːt/",
+    "pos": "명사 · 동사 · Noun / Verb",
+    "korean": "통근, 출퇴근길; 통근하다",
+    "nuance": "직장과 집 사이를 정기적으로 오가는 이동 자체나 그 시간을 말합니다. 성인 일상 대화에서 가장 자주 쓰이는 단어 중 하나입니다.",
+    "sentences": [
+      {
+        "en": "How long is your daily commute to the office?",
+        "ko": "회사까지 매일 출근하는 데 얼마나 걸리세요?",
+        "context": "출퇴근 / 스몰토크"
+      },
+      {
+        "en": "I usually listen to podcasts to make my hour-long commute more bearable.",
+        "ko": "한 시간짜리 출퇴근길을 덜 지루하게 보내려고 보통 팟캐스트를 들어요.",
+        "context": "출퇴근"
+      },
+      {
+        "en": "She commutes from the suburbs by train three days a week.",
+        "ko": "그녀는 일주일에 사흘 교외에서 기차로 통근해요.",
+        "context": "업무 / 출퇴근"
+      }
+    ]
+  },
+  {
+    "id": "transit-017",
+    "english": "transfer",
+    "ipa": "/trænsˈfɜːr/ (v), /ˈtrænsfɜːr/ (n)",
+    "pos": "동사 · 명사 · Verb / Noun",
+    "korean": "환승하다; 환승",
+    "nuance": "지하철·버스 노선을 갈아타거나 공항에서 연결편으로 갈아탈 때 씁니다. 'transfer to Line 2'처럼 전치사 to와 함께 씁니다.",
+    "sentences": [
+      {
+        "en": "You'll need to transfer to the Green Line at City Hall Station.",
+        "ko": "시청역에서 2호선(그린 라인)으로 환승하셔야 해요.",
+        "context": "대중교통 / 길 안내"
+      },
+      {
+        "en": "The bus-to-subway transfer is free as long as you tap your card within thirty minutes.",
+        "ko": "30분 안에 카드만 찍으면 버스에서 지하철 환승이 무료예요.",
+        "context": "대중교통"
+      },
+      {
+        "en": "I prefer a direct route even if it takes slightly longer than making two transfers.",
+        "ko": "두 번 환승하는 것보다 조금 더 걸려도 한 번에 가는 노선이 나아요.",
+        "context": "출퇴근 / 이동"
+      }
+    ]
+  },
+  {
+    "id": "transit-018",
+    "english": "packed like sardines",
+    "ipa": "/ˌpækt laɪk sɑːrˈdiːnz/",
+    "pos": "관용구 · Idiom",
+    "korean": "콩나물시루처럼 빽빽한, 발 디딜 틈 없이 꽉 찬",
+    "nuance": "정어리 통조림처럼 사람들이 빈틈없이 끼어 있는 지옥철이나 만원 버스를 생생하게 표현하는 원어민 관용구입니다.",
+    "sentences": [
+      {
+        "en": "We were packed like sardines on the 8:15 train this morning.",
+        "ko": "오늘 아침 8시 15분 열차는 정말 콩나물시루처럼 꽉 찼어요.",
+        "context": "출퇴근 / 대중교통"
+      },
+      {
+        "en": "The airport shuttle was packed like sardines, so I waited for the next one.",
+        "ko": "공항 셔틀이 발 디딜 틈 없이 꽉 차서 다음 차를 기다렸어요.",
+        "context": "공항 / 이동"
+      },
+      {
+        "en": "During heavy rain, every subway car feels like we're packed like sardines.",
+        "ko": "비가 많이 오는 날엔 지하철 칸마다 정말 숨 쉴 틈 없이 빽빽해요.",
+        "context": "출퇴근"
+      }
+    ]
+  },
+  {
+    "id": "transit-019",
+    "english": "express train",
+    "ipa": "/ɪkˈsprɛs treɪn/",
+    "pos": "명사 · Noun",
+    "korean": "급행 열차",
+    "nuance": "주요 역만 정차해 빠르게 이동하는 열차를 말하며, 모든 역에 서는 완행 열차는 'local train'이라고 구분해 씁니다.",
+    "sentences": [
+      {
+        "en": "Make sure you catch the express train—the local stops at every single station.",
+        "ko": "꼭 급행 열차를 타세요, 일반 열차는 모든 역에 다 서요.",
+        "context": "대중교통 / 길 안내"
+      },
+      {
+        "en": "The airport express train gets you into the city center in forty minutes flat.",
+        "ko": "공항 급행 열차를 타면 도심까지 딱 40분 만에 도착해요.",
+        "context": "공항 / 출장"
+      },
+      {
+        "en": "Oops, I boarded an express train by mistake and blew right past my stop.",
+        "ko": "아차, 실수로 급행 열차를 타서 제 역을 그냥 지나쳐 버렸어요.",
+        "context": "대중교통 / 일상"
+      }
+    ]
+  },
+  {
+    "id": "transit-020",
+    "english": "last train",
+    "ipa": "/ˌlæst ˈtreɪn/",
+    "pos": "명사 · Noun",
+    "korean": "막차",
+    "nuance": "하루 중 마지막으로 운행하는 지하철이나 기차를 뜻하며, 'catch the last train(막차를 타다)' 또는 'miss the last train(막차를 놓치다)'으로 씁니다.",
+    "sentences": [
+      {
+        "en": "I should wrap up soon if I want to catch the last train home.",
+        "ko": "집에 가는 막차 타려면 슬슬 마무리해야겠어요.",
+        "context": "약속 / 회식"
+      },
+      {
+        "en": "We missed the last train and had to split a cab back to the hotel.",
+        "ko": "막차를 놓쳐서 호텔까지 택시비를 나눠 내고 돌아와야 했어요.",
+        "context": "외출 / 이동"
+      },
+      {
+        "en": "Do you know what time the last train leaves on Sundays?",
+        "ko": "일요일에는 막차가 몇 시에 출발하는지 아시나요?",
+        "context": "대중교통"
+      }
+    ]
+  },
+  {
+    "id": "transit-021",
+    "english": "fare",
+    "ipa": "/fɛr/",
+    "pos": "명사 · Noun",
+    "korean": "교통 요금, 운임",
+    "nuance": "버스, 지하철, 택시, 항공권 등 이동 수단에 내는 요금을 가리킵니다. 일반 물건 가격(price)이나 수수료(fee)와 구분해 씁니다.",
+    "sentences": [
+      {
+        "en": "Subway fares are going up by twenty cents starting next month.",
+        "ko": "다음 달부터 지하철 요금이 20센트 인상된대요.",
+        "context": "대중교통 / 뉴스"
+      },
+      {
+        "en": "The flat fare from the airport to downtown is fifty dollars plus tip.",
+        "ko": "공항에서 도심까지 정액 요금이 팁 별도로 50달러예요.",
+        "context": "택시 / 출장"
+      },
+      {
+        "en": "I managed to book a round-trip airfare before prices spiked.",
+        "ko": "가격이 치솟기 전에 왕복 항공권을 잘 예매했어요.",
+        "context": "출장 / 예약"
+      }
+    ]
+  },
+  {
+    "id": "transit-022",
+    "english": "carpool",
+    "ipa": "/ˈkɑːrˌpuːl/",
+    "pos": "동사 · 명사 · Verb / Noun",
+    "korean": "카풀하다; 카풀",
+    "nuance": "같은 방향으로 가는 동료나 이웃끼리 차를 함께 타고 이동하는 것을 뜻합니다. 고속도로 다인승 전용 차선은 'carpool lane'이라고 합니다.",
+    "sentences": [
+      {
+        "en": "A few of us from the marketing team carpool to the conference center.",
+        "ko": "마케팅 팀 몇 명이 컨퍼런스 센터까지 카풀해서 같이 가요.",
+        "context": "업무 / 출장"
+      },
+      {
+        "en": "Since there are three of us, we can use the carpool lane and bypass the jam.",
+        "ko": "우리 세 명이니까 다인승 전용 차선을 타서 정체를 피할 수 있어요.",
+        "context": "운전"
+      },
+      {
+        "en": "Would you like to carpool with me to the offsite meeting tomorrow?",
+        "ko": "내일 외부 미팅에 제 차 같이 타고 가실래요?",
+        "context": "업무 / 약속 조율"
+      }
+    ]
+  },
+  {
+    "id": "transit-023",
+    "english": "hail a cab",
+    "ipa": "/ˌheɪl ə ˈkæb/",
+    "pos": "동사구 · Verb Phrase",
+    "korean": "택시를 잡다",
+    "nuance": "길가에서 손을 들어 지나가는 택시를 세우는 자연스러운 표현입니다. 앱으로 부를 때는 'call/order a rideshare'나 'book a cab'을 씁니다.",
+    "sentences": [
+      {
+        "en": "It's almost impossible to hail a cab around here when it rains.",
+        "ko": "비 올 때는 이 근처에서 택시 잡기가 거의 불가능해요.",
+        "context": "택시 / 이동"
+      },
+      {
+        "en": "Let's walk out to the main avenue—it'll be much easier to hail a cab there.",
+        "ko": "큰길로 나가죠, 거기가 택시 잡기 훨씬 쉬울 거예요.",
+        "context": "외출 / 이동"
+      },
+      {
+        "en": "My phone died, so I had to hail a cab the old-fashioned way.",
+        "ko": "휴대폰 배터리가 나가서 옛날 방식으로 길에서 직접 택시를 잡아야 했어요.",
+        "context": "일상 / 이동"
+      }
+    ]
+  },
+  {
+    "id": "transit-024",
+    "english": "drop off",
+    "ipa": "/ˌdrɑːp ˈɔːf/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "(차로) 내려주다, (물건을) 두고 오다",
+    "nuance": "사람을 목적지에 데려다주고 내려줄 때 'drop someone off' 형태로 씁니다. 공항 하차 구역은 'drop-off zone'이라고 합니다.",
+    "sentences": [
+      {
+        "en": "I can drop you off at the subway station on my way home.",
+        "ko": "집에 가는 길에 지하철역에 내려드릴 수 있어요.",
+        "context": "운전 / 호의"
+      },
+      {
+        "en": "Just drop me off at the corner—no need to turn into the narrow alley.",
+        "ko": "그냥 모퉁이에 내려주세요, 좁은 골목으로 들어오실 필요 없어요.",
+        "context": "택시 / 이동"
+      },
+      {
+        "en": "The terminal drop-off area is packed, so let's say goodbye quickly.",
+        "ko": "터미널 하차 구역이 너무 혼잡하니까 얼른 인사하고 내릴게요.",
+        "context": "공항 / 배웅"
+      }
+    ]
+  },
+  {
+    "id": "transit-025",
+    "english": "give someone a lift",
+    "ipa": "/ˌɡɪv ˌsʌmwʌn ə ˈlɪft/",
+    "pos": "동사구 · Verb Phrase",
+    "korean": "(차로) 태워 주다",
+    "nuance": "'give someone a ride'와 같은 뜻으로, 일상과 비즈니스 모두에서 정중하고 자연스럽게 차를 태워 주겠다고 제안할 때 씁니다.",
+    "sentences": [
+      {
+        "en": "Do you need a lift to the train station after the meeting?",
+        "ko": "회의 끝나고 기차역까지 태워 드릴까요?",
+        "context": "업무 / 호의"
+      },
+      {
+        "en": "My coworker gave me a lift home because it was pouring outside.",
+        "ko": "밖에 비가 쏟아져서 동료가 집까지 차로 태워 줬어요.",
+        "context": "출퇴근 / 일상"
+      },
+      {
+        "en": "Thanks for giving me a lift—you really saved me a lot of time.",
+        "ko": "태워 주셔서 감사해요, 덕분에 시간을 엄청 아꼈어요.",
+        "context": "이동 / 감사"
+      }
+    ]
+  },
+  {
+    "id": "transit-026",
+    "english": "layover",
+    "ipa": "/ˈleɪˌoʊvər/",
+    "pos": "명사 · Noun",
+    "korean": "(항공편) 경유 대기, 환승 대기 시간",
+    "nuance": "직항(nonstop)이 아니라 중간 공항에서 다음 비행기를 기다리는 체류 시간을 말합니다. 보통 24시간 미만 대기를 가리킵니다.",
+    "sentences": [
+      {
+        "en": "I have a four-hour layover in Tokyo before my flight to San Francisco.",
+        "ko": "샌프란시스코행 비행기 타기 전에 도쿄에서 4시간 경유 대기가 있어요.",
+        "context": "공항 / 출장"
+      },
+      {
+        "en": "A fifty-minute layover is way too tight if you have to clear immigration.",
+        "ko": "입국 심사까지 받아야 한다면 50분 환승 시간은 너무 빠듯해요.",
+        "context": "공항 / 조언"
+      },
+      {
+        "en": "I spent most of my layover catching up on emails in the lounge.",
+        "ko": "경유 대기 시간 대부분을 라운지에서 밀린 이메일 처리하면서 보냈어요.",
+        "context": "출장 / 공항"
+      }
+    ]
+  },
+  {
+    "id": "transit-027",
+    "english": "red-eye flight",
+    "ipa": "/ˈrɛdˌaɪ flaɪt/",
+    "pos": "명사 · Noun",
+    "korean": "심야 비행편, 밤샘 항공편",
+    "nuance": "밤늦게 출발해 이른 아침에 도착하는 항공편으로, 기내에서 잠을 설쳐 눈이 충혈된다는 데서 유래한 매우 흔한 표현입니다.",
+    "sentences": [
+      {
+        "en": "I took a red-eye flight from Singapore and went straight to the office.",
+        "ko": "싱가포르에서 심야 비행기를 타고 바로 사무실로 출근했어요.",
+        "context": "출장"
+      },
+      {
+        "en": "Red-eye flights save a hotel night, but I'm always exhausted the next day.",
+        "ko": "밤샘 비행기가 호텔비 하루는 아껴주지만 다음 날 늘 녹초가 돼요.",
+        "context": "출장 / 대화"
+      },
+      {
+        "en": "Try to grab a window seat if you're booking the red-eye.",
+        "ko": "심야편을 예약할 거라면 창가 자리를 잡는 게 좋아요.",
+        "context": "여행 / 조언"
+      }
+    ]
+  },
+  {
+    "id": "transit-028",
+    "english": "jet lag",
+    "ipa": "/ˈdʒɛt læɡ/",
+    "pos": "명사 · Noun",
+    "korean": "시차 피로, 시차 적응 장애",
+    "nuance": "장거리 비행 후 시차 때문에 생기는 피로감이나 수면 리듬 깨짐을 말합니다. 형용사로는 'jet-lagged'를 씁니다.",
+    "sentences": [
+      {
+        "en": "I'm still dealing with terrible jet lag after getting back from London.",
+        "ko": "런던에서 돌아온 뒤로 아직도 심한 시차 피로에 시달리고 있어요.",
+        "context": "출장 / 일상"
+      },
+      {
+        "en": "Flying east always gives me worse jet lag than flying west.",
+        "ko": "서쪽으로 갈 때보다 동쪽으로 비행할 때 늘 시차 적응이 더 힘들어요.",
+        "context": "출장 / 대화"
+      },
+      {
+        "en": "Don't schedule anything heavy on Monday—you'll be super jet-lagged.",
+        "ko": "월요일에는 빡센 일정 잡지 마세요, 시차 때문에 엄청 피곤할 거예요.",
+        "context": "업무 / 조언"
+      }
+    ]
+  },
+  {
+    "id": "transit-029",
+    "english": "carry-on",
+    "ipa": "/ˈkæriˌɑːn/",
+    "pos": "명사 · 형용사 · Noun / Adj",
+    "korean": "기내 반입 수하물; 기내 반입용의",
+    "nuance": "위탁 수하물(checked baggage)과 대비되는 말로, 비행기 객실 선반에 직접 들고 타는 작은 캐리어나 가방을 뜻합니다.",
+    "sentences": [
+      {
+        "en": "For a three-day business trip, I only ever pack a carry-on.",
+        "ko": "3일짜리 출장에는 늘 기내 수하물만 챙겨 가요.",
+        "context": "출장 / 짐 싸기"
+      },
+      {
+        "en": "The overhead bins were full, so they asked me to gate-check my carry-on.",
+        "ko": "기내 선반이 꽉 차서 탑승구에서 제 기내 가방을 위탁으로 부쳐달라고 했어요.",
+        "context": "공항 / 비행"
+      },
+      {
+        "en": "Make sure all liquids in your carry-on bag are under 100 milliliters.",
+        "ko": "기내 반입 가방에 든 액체류는 모두 100밀리리터 이하인지 확인하세요.",
+        "context": "공항 / 보안 검색"
+      }
+    ]
+  },
+  {
+    "id": "transit-030",
+    "english": "boarding pass",
+    "ipa": "/ˈbɔːrdɪŋ pæs/",
+    "pos": "명사 · Noun",
+    "korean": "탑승권",
+    "nuance": "체크인 후 발급받는 비행기 탑승표로, 요즘은 모바일 탑승권(mobile boarding pass) 형태로 많이 씁니다.",
+    "sentences": [
+      {
+        "en": "Please have your passport and boarding pass ready at the gate.",
+        "ko": "탑승구에서 여권과 탑승권을 미리 준비해 주세요.",
+        "context": "공항 / 탑승"
+      },
+      {
+        "en": "I checked in online and saved my mobile boarding pass to my phone wallet.",
+        "ko": "온라인 체크인하고 모바일 탑승권을 휴대폰 지갑 앱에 저장해 뒀어요.",
+        "context": "출장 / 공항"
+      },
+      {
+        "en": "Your boarding pass lists the gate number and the boarding group.",
+        "ko": "탑승권에 탑승구 번호와 탑승 그룹이 적혀 있어요.",
+        "context": "공항 / 안내"
+      }
+    ]
+  },
+  {
+    "id": "transit-031",
+    "english": "clear customs",
+    "ipa": "/ˌklɪr ˈkʌstəmz/",
+    "pos": "동사구 · Verb Phrase",
+    "korean": "세관을 통과하다",
+    "nuance": "해외 입국 시 세관 신고와 검사를 무사히 마치고 나오는 것을 말합니다. 입국 심사 통과는 'clear immigration'이라고 합니다.",
+    "sentences": [
+      {
+        "en": "Text me as soon as you clear customs, and I'll pull up to the curb.",
+        "ko": "세관 통과하자마자 문자 주세요, 바로 정차 구역으로 차 대놓을게요.",
+        "context": "공항 / 마중"
+      },
+      {
+        "en": "It took us over an hour to clear customs because three international flights landed together.",
+        "ko": "국제선 세 편이 한꺼번에 착륙해서 세관 통과하는 데 한 시간 넘게 걸렸어요.",
+        "context": "출장 / 공항"
+      },
+      {
+        "en": "With nothing to declare, we cleared customs in less than five minutes.",
+        "ko": "신고할 물품이 없어서 5분도 안 돼서 세관을 통과했어요.",
+        "context": "여행 / 공항"
+      }
+    ]
+  },
+  {
+    "id": "transit-032",
+    "english": "turbulence",
+    "ipa": "/ˈtɜːrbjələns/",
+    "pos": "명사 · Noun",
+    "korean": "난기류",
+    "nuance": "비행 중 기체가 흔들리는 기류 현상을 가리키는 불가산 명사입니다. 'hit turbulence(난기류를 만나다)' 형태로 자주 씁니다.",
+    "sentences": [
+      {
+        "en": "The pilot turned on the seatbelt sign right before we hit some rough turbulence.",
+        "ko": "심한 난기류를 만나기 직전에 기장님이 안전벨트 표시등을 켰어요.",
+        "context": "비행 / 출장"
+      },
+      {
+        "en": "They paused the drink service because of unexpected turbulence over the Pacific.",
+        "ko": "태평양 상공에서 예상치 못한 난기류가 생겨 음료 서비스가 잠시 중단됐어요.",
+        "context": "비행"
+      },
+      {
+        "en": "Aside from a bit of light turbulence near landing, the flight was super smooth.",
+        "ko": "착륙 직전에 약간의 난기류가 있었던 걸 빼면 비행이 아주 순조로웠어요.",
+        "context": "출장 / 대화"
+      }
+    ]
+  },
+  {
+    "id": "transit-033",
+    "english": "itinerary",
+    "ipa": "/aɪˈtɪnəˌrɛri/",
+    "pos": "명사 · Noun",
+    "korean": "여행 일정표, 출장 스케줄",
+    "nuance": "항공편, 호텔, 미팅 시간 등 이동과 방문 일정이 정리된 전체 계획표를 뜻하며, 비즈니스 출장에서 매우 자주 쓰입니다.",
+    "sentences": [
+      {
+        "en": "I'll forward you my updated travel itinerary once the hotel is confirmed.",
+        "ko": "호텔이 확정되면 수정된 출장 일정표를 전달해 드릴게요.",
+        "context": "출장 / 업무"
+      },
+      {
+        "en": "Our itinerary is pretty packed, so we won't have much free time in Berlin.",
+        "ko": "일정이 꽤 빡빡해서 베를린에서 자유 시간은 별로 없을 거예요.",
+        "context": "출장 / 일정"
+      },
+      {
+        "en": "Could you double-check the flight times on the itinerary before we book?",
+        "ko": "예약하기 전에 일정표에 있는 비행시간을 한 번 더 확인해 주시겠어요?",
+        "context": "업무 / 예약"
+      }
+    ]
+  },
+  {
+    "id": "transit-034",
+    "english": "ETA",
+    "ipa": "/ˌiː tiː ˈeɪ/",
+    "pos": "약어 · 명사 · Abbr / Noun",
+    "korean": "도착 예정 시간 (Estimated Time of Arrival)",
+    "nuance": "문자나 메신저로 '몇 시쯤 도착해?'라고 물을 때 'What's your ETA?'처럼 일상과 업무 모두에서 폭넓게 쓰입니다.",
+    "sentences": [
+      {
+        "en": "Hey, what's your ETA? We're already seated near the window.",
+        "ko": "혹시 몇 시쯤 도착해요? 저희는 이미 창가 쪽에 자리 잡았어요.",
+        "context": "약속 / 메신저"
+      },
+      {
+        "en": "My ETA is 6:40 according to the GPS, barring any more traffic.",
+        "ko": "더 안 막힌다는 전제하에 내비상 도착 예정 시간은 6시 40분이에요.",
+        "context": "약속 / 이동"
+      },
+      {
+        "en": "The driver shared his live ETA, so we'll know right when he pulls up.",
+        "ko": "기사님이 실시간 도착 예정 시간을 공유해 줘서 언제 도착하는지 바로 알 수 있어요.",
+        "context": "출장 / 이동"
+      }
+    ]
+  },
+  {
+    "id": "transit-035",
+    "english": "run late",
+    "ipa": "/ˌrʌn ˈleɪt/",
+    "pos": "동사구 · Verb Phrase",
+    "korean": "늦고 있다, 일정보다 지연되다",
+    "nuance": "'I'm late'보다 현재 진행형 'I'm running a few minutes late'로 쓰면 이동 중이라 조금 늦는다는 뉘앙스가 훨씬 자연스럽고 정중합니다.",
+    "sentences": [
+      {
+        "en": "Sorry, I'm running about ten minutes late—the bus took forever to show up.",
+        "ko": "죄송해요, 10분 정도 늦고 있어요. 버스가 너무 안 왔네요.",
+        "context": "약속 / 지각 안내"
+      },
+      {
+        "en": "Our previous meeting ran late, so I'm just heading out now.",
+        "ko": "앞선 회의가 길어져서 이제 막 출발하고 있어요.",
+        "context": "업무 / 약속"
+      },
+      {
+        "en": "The train is running fifteen minutes late due to a signal issue.",
+        "ko": "신호 문제로 열차가 15분 지연 운행되고 있어요.",
+        "context": "대중교통"
+      }
+    ]
+  },
+  {
+    "id": "transit-036",
+    "english": "rain check",
+    "ipa": "/ˈreɪn ˌtʃɛk/",
+    "pos": "명사 · Noun",
+    "korean": "다음 기회로 미루기",
+    "nuance": "초대나 약속을 정중하게 거절하면서 다음으로 미루자고 할 때 'take a rain check (on ~)' 표현을 씁니다. 원어민이 정말 즐겨 쓰는 표현입니다.",
+    "sentences": [
+      {
+        "en": "Can I take a rain check on dinner tonight? Something urgent came up at work.",
+        "ko": "오늘 저녁 약속 다음으로 미뤄도 될까요? 회사에 급한 일이 생겼어요.",
+        "context": "약속 변경"
+      },
+      {
+        "en": "I'm completely wiped out from my trip, so I'll have to take a rain check on drinks.",
+        "ko": "출장 다녀와서 완전히 녹초가 돼서 술자리는 다음 기회로 미뤄야겠어요.",
+        "context": "약속 / 일상"
+      },
+      {
+        "en": "Sure, rain check accepted—let's catch up next week instead.",
+        "ko": "물론이죠, 다음 기회로 미루죠. 대신 다음 주에 봐요.",
+        "context": "약속 조율"
+      }
+    ]
+  },
+  {
+    "id": "transit-037",
+    "english": "flake on",
+    "ipa": "/ˈfleɪk ɑːn/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "약속을 갑자기 깨다, 바람맞히다",
+    "nuance": "정당한 이유 없이 직전에 약속을 취소하거나 나타나지 않는 무책임한 행동을 뜻하는 구어체 표현입니다.",
+    "sentences": [
+      {
+        "en": "He flaked on us at the last minute again, so we went ahead without him.",
+        "ko": "그가 또 막판에 약속을 펑크 내서 그냥 그 사람 빼고 먼저 갔어요.",
+        "context": "약속 / 일상"
+      },
+      {
+        "en": "I really hate flaking on people, so I'll make it even if I'm a little tired.",
+        "ko": "남한테 약속 깨는 건 정말 싫어서 좀 피곤해도 꼭 갈게요.",
+        "context": "약속 / 대화"
+      },
+      {
+        "en": "Don't invite him to the reservation if he's just going to flake on dinner.",
+        "ko": "어차피 저녁 약속 펑크 낼 거면 예약 인원에 넣지 마세요.",
+        "context": "약속 조율"
+      }
+    ]
+  },
+  {
+    "id": "transit-038",
+    "english": "pencil in",
+    "ipa": "/ˌpɛnsəl ˈɪn/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "(일정을) 잠정적으로 잡아두다",
+    "nuance": "연필로 적듯 나중에 바꿀 수도 있는 임시 일정을 잡을 때 씁니다. 비즈니스와 사적 약속 모두에서 매우 유용합니다.",
+    "sentences": [
+      {
+        "en": "Let's pencil in lunch for Thursday at noon, and we can confirm on Wednesday.",
+        "ko": "목요일 정오에 점심 약속 잠정적으로 잡아두고 수요일에 확정하죠.",
+        "context": "약속 조율"
+      },
+      {
+        "en": "I'll pencil you in for a 3 p.m. coffee chat near Gangnam Station.",
+        "ko": "강남역 근처에서 오후 3시 커피챗으로 일단 적어둘게요.",
+        "context": "업무 / 약속"
+      },
+      {
+        "en": "Could we pencil in a quick catch-up before you fly out on Friday?",
+        "ko": "금요일에 출국하시기 전에 잠깐 얼굴 보는 일정 잡아둘 수 있을까요?",
+        "context": "출장 / 약속"
+      }
+    ]
+  },
+  {
+    "id": "transit-039",
+    "english": "landmark",
+    "ipa": "/ˈlændˌmɑːrk/",
+    "pos": "명사 · Noun",
+    "korean": "랜드마크, 길 찾을 때 기준이 되는 눈에 띄는 건물·장소",
+    "nuance": "관광 명소라는 뜻 외에도, 약속 장소를 설명하거나 길을 알려줄 때 기준점으로 삼는 눈에 띄는 건물이나 표지를 가리킵니다.",
+    "sentences": [
+      {
+        "en": "Is there a noticeable landmark near the restaurant so I can spot it easily?",
+        "ko": "쉽게 찾을 수 있게 식당 근처에 눈에 띄는 건물 같은 게 있나요?",
+        "context": "길 안내 / 약속"
+      },
+      {
+        "en": "Meet me right in front of the clock tower—it's the easiest landmark to find.",
+        "ko": "시계탑 바로 앞에서 만나요, 제일 찾기 쉬운 기준점이에요.",
+        "context": "약속 장소"
+      },
+      {
+        "en": "I usually navigate by landmarks rather than street names.",
+        "ko": "저는 보통 도로명보다 눈에 띄는 건물을 보고 길을 찾아요.",
+        "context": "길 안내 / 일상"
+      }
+    ]
+  },
+  {
+    "id": "transit-040",
+    "english": "head over",
+    "ipa": "/ˌhɛd ˈoʊvər/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "(~쪽으로) 이동하다, 가다",
+    "nuance": "'go'보다 훨씬 자연스럽고 회화적인 표현으로, 약속 장소나 다른 곳으로 지금 막 출발하거나 이동할 때 자주 씁니다.",
+    "sentences": [
+      {
+        "en": "I'm wrapping up here and will head over to the café in five minutes.",
+        "ko": "여기 마무리하고 5분 뒤에 카페 쪽으로 갈게요.",
+        "context": "약속 / 출발"
+      },
+      {
+        "en": "Shall we head over to the boarding gate before it gets too crowded?",
+        "ko": "너무 붐비기 전에 탑승구 쪽으로 미리 이동할까요?",
+        "context": "공항 / 출장"
+      },
+      {
+        "en": "Just text me when you're ready to head over, and I'll meet you outside.",
+        "ko": "출발할 준비되면 문자 주세요, 밖에서 기다리고 있을게요.",
+        "context": "약속 조율"
+      }
+    ]
+  }
+]

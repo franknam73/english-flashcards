@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "housing-001",
+    "english": "wear and tear",
+    "ipa": "/weər ænd teər/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "자연 마모, 일상적인 사용으로 인한 손상",
+    "nuance": "집 임대 계약(보증금 정산)이나 중고 물품 거래에서 고의 파손이 아닌 '자연스러운 생활 기스·노후화'를 뜻하는 필수 표현입니다.",
+    "sentences": [
+      {
+        "en": "Normal wear and tear shouldn't be deducted from your security deposit.",
+        "ko": "통상적인 생활 마모는 보증금에서 공제되어서는 안 됩니다.",
+        "context": "임대 / 계약"
+      },
+      {
+        "en": "The floors show a bit of wear and tear, but otherwise the apartment is spotless.",
+        "ko": "바닥에 생활감이 조금 있지만 그 외에는 집이 아주 깔끔해요.",
+        "context": "집 구하기 / 묘사"
+      },
+      {
+        "en": "The warranty covers manufacturing defects, not everyday wear and tear.",
+        "ko": "보증 기간에는 제조 결함만 포함되며 일상적인 마모는 제외됩니다.",
+        "context": "생활 / AS"
+      }
+    ]
+  },
+  {
+    "id": "housing-002",
+    "english": "security deposit",
+    "ipa": "/sɪˈkjʊər.ə.ti dɪˈpɒz.ɪt/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "보증금, 임대 담보금",
+    "nuance": "월세 계약 시 집주인에게 미리 맡기는 돈으로, 퇴거 시 집 상태에 문제가 없으면 돌려받습니다. 보통 한두 달 치 월세 수준입니다.",
+    "sentences": [
+      {
+        "en": "We had to pay the first month's rent plus a security deposit upfront.",
+        "ko": "우리는 첫 달 월세에 보증금까지 미리 내야 했어요.",
+        "context": "임대 / 계약"
+      },
+      {
+        "en": "Make sure to take photos of the apartment so you get your full security deposit back.",
+        "ko": "보증금을 전액 돌려받으려면 집 사진을 꼭 찍어 두세요.",
+        "context": "입주 / 팁"
+      },
+      {
+        "en": "The landlord has thirty days to return the security deposit after you move out.",
+        "ko": "집주인은 세입자 퇴거 후 30일 이내에 보증금을 반환해야 합니다.",
+        "context": "퇴거 / 정산"
+      }
+    ]
+  },
+  {
+    "id": "housing-003",
+    "english": "break a lease",
+    "ipa": "/breɪk ə liːs/",
+    "pos": "동사구 · Verb Phrase",
+    "korean": "임대 계약을 중도 해지하다",
+    "nuance": "약정된 임대 기간이 끝나기 전에 계약을 깨고 나가는 것을 말합니다. 보통 위약금(penalty)이나 대체 세입자 구하기가 뒤따릅니다.",
+    "sentences": [
+      {
+        "en": "I might have to break my lease early because I got a job in another city.",
+        "ko": "다른 도시로 이직하게 되어서 임대 계약을 중도 해지해야 할 것 같아요.",
+        "context": "임대 / 이직"
+      },
+      {
+        "en": "Breaking a lease without a valid reason usually comes with a hefty fee.",
+        "ko": "정당한 사유 없이 계약을 중도 해지하면 보통 상당한 위약금이 붙습니다.",
+        "context": "계약 / 조건"
+      },
+      {
+        "en": "Check the contract to see how much notice is required if you need to break the lease.",
+        "ko": "계약을 중도 해지할 경우 며칠 전에 통보해야 하는지 계약서를 확인해 보세요.",
+        "context": "계약 / 상담"
+      }
+    ]
+  },
+  {
+    "id": "housing-004",
+    "english": "sublet",
+    "ipa": "/ˌsʌbˈlet/",
+    "pos": "동사 / 명사 · Verb / Noun",
+    "korean": "전대하다, 재임대하다 / 전대 매물",
+    "nuance": "세입자가 집을 비우는 동안 집주인 허락하에 다른 사람에게 다시 빌려주는 것입니다. 단기 출장이나 방학 동안 방을 내놓을 때 자주 씁니다.",
+    "sentences": [
+      {
+        "en": "Does your building allow tenants to sublet their apartments over the summer?",
+        "ko": "당신 건물에서는 세입자가 여름 동안 아파트를 재임대하는 걸 허용하나요?",
+        "context": "임대 / 문의"
+      },
+      {
+        "en": "I found a great two-month sublet right near the subway station.",
+        "ko": "지하철역 바로 근처에서 아주 괜찮은 두 달짜리 단기 전대 매물을 구했어요.",
+        "context": "집 구하기 / 단기 거주"
+      },
+      {
+        "en": "Never sublet your place without getting written permission from your landlord first.",
+        "ko": "집주인의 서면 허락 없이는 절대 집을 재임대하지 마세요.",
+        "context": "임대 / 주의사항"
+      }
+    ]
+  },
+  {
+    "id": "housing-005",
+    "english": "walk-through",
+    "ipa": "/ˈwɔːk.θruː/",
+    "pos": "명사 · Noun",
+    "korean": "입주·퇴거 전 상태 점검, 현장 둘러보기",
+    "nuance": "입주 직전이나 퇴거 직전에 집주인 또는 중개인과 함께 집 안을 돌며 파손·하자 여부를 최종 확인하는 절차를 뜻합니다.",
+    "sentences": [
+      {
+        "en": "We scheduled a final walk-through with the property manager before handing over the keys.",
+        "ko": "열쇠를 반납하기 전에 관리인과 최종 상태 점검 일정을 잡았어요.",
+        "context": "퇴거 / 점검"
+      },
+      {
+        "en": "During the walk-through, point out any scratches or stains so you aren't blamed later.",
+        "ko": "입주 전 점검 때 흠집이나 얼룩을 미리 짚어 두어야 나중에 책임을 안 져요.",
+        "context": "입주 / 팁"
+      },
+      {
+        "en": "The contractor did a quick walk-through to estimate the cost of the kitchen remodel.",
+        "ko": "시공업자가 주방 리모델링 견적을 내기 위해 집을 빠르게 둘러보았습니다.",
+        "context": "수리 / 인테리어"
+      }
+    ]
+  },
+  {
+    "id": "housing-006",
+    "english": "move-in ready",
+    "ipa": "/ˈmuːv.ɪn ˈred.i/",
+    "pos": "형용사 · Adjective",
+    "korean": "즉시 입주 가능한, 수리 없이 바로 살 수 있는",
+    "nuance": "부동산 매물 설명에서 청소와 기본 보수가 모두 끝나 짐만 들고 들어오면 되는 상태임을 강조할 때 자주 쓰입니다.",
+    "sentences": [
+      {
+        "en": "We don't have time for renovations, so we're only looking at move-in ready homes.",
+        "ko": "공사할 시간이 없어서 수리 없이 바로 입주할 수 있는 집만 보고 있어요.",
+        "context": "집 구하기 / 매매"
+      },
+      {
+        "en": "The unit has freshly painted walls and new appliances—it's completely move-in ready.",
+        "ko": "벽도 새로 칠했고 가전도 새것이라 즉시 입주 가능한 상태입니다.",
+        "context": "부동산 / 소개"
+      },
+      {
+        "en": "Will the apartment be move-in ready by the first of next month?",
+        "ko": "다음 달 1일까지 바로 입주할 수 있도록 준비가 될까요?",
+        "context": "임대 / 일정"
+      }
+    ]
+  },
+  {
+    "id": "housing-007",
+    "english": "notice period",
+    "ipa": "/ˈnəʊ.tɪs ˈpɪə.ri.əd/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "사전 통보 기간",
+    "nuance": "이사 나가기 전이나 계약을 종료하기 전에 상대방에게 미리 알려야 하는 기간(보통 30일 또는 60일)을 의미합니다.",
+    "sentences": [
+      {
+        "en": "Our lease requires a sixty-day notice period if we decide not to renew.",
+        "ko": "계약 갱신을 하지 않기로 결정하면 60일의 사전 통보 기간이 필요합니다.",
+        "context": "임대 / 계약"
+      },
+      {
+        "en": "Make sure you submit your move-out letter before the notice period begins.",
+        "ko": "사전 통보 기간이 시작되기 전에 퇴거 통지서를 꼭 제출하세요.",
+        "context": "퇴거 / 절차"
+      },
+      {
+        "en": "They waived the notice period because another tenant was eager to move in right away.",
+        "ko": "바로 입주하려는 다른 세입자가 있어서 사전 통보 기간을 면제해 주었어요.",
+        "context": "임대 / 협의"
+      }
+    ]
+  },
+  {
+    "id": "housing-008",
+    "english": "pro-rate",
+    "ipa": "/ˌprəʊˈreɪt/",
+    "pos": "동사 · Verb",
+    "korean": "일할 계산하다, 비율에 따라 나누다",
+    "nuance": "월 중순에 입주하거나 퇴거할 때 한 달 치 월세나 관리비 전체가 아니라 실제 거주한 일수만큼만 계산하는 것을 말합니다.",
+    "sentences": [
+      {
+        "en": "Since we're moving in on the fifteenth, will the landlord pro-rate our first month's rent?",
+        "ko": "15일에 입주하니까 집주인이 첫 달 월세를 일할 계산해 줄까요?",
+        "context": "입주 / 비용"
+      },
+      {
+        "en": "The internet provider pro-rated my final bill after I canceled mid-month.",
+        "ko": "월 중순에 해지했더니 인터넷 회사에서 마지막 요금을 일할 계산해 주었어요.",
+        "context": "공과금 / 해지"
+      },
+      {
+        "en": "Ask the leasing office to confirm the pro-rated amount in writing.",
+        "ko": "임대 사무소에 일할 계산된 금액을 서면으로 확인해 달라고 요청하세요.",
+        "context": "계약 / 정산"
+      }
+    ]
+  },
+  {
+    "id": "housing-009",
+    "english": "co-signer",
+    "ipa": "/ˈkəʊˌsaɪ.nər/",
+    "pos": "명사 · Noun",
+    "korean": "연대보증인, 공동 서명인",
+    "nuance": "소득 증명이나 현지 신용 점수가 부족해 집 계약이나 대출이 어려울 때, 대신 지급 책임을 보증해 주는 사람을 말합니다.",
+    "sentences": [
+      {
+        "en": "Because I didn't have a local credit history yet, I needed a co-signer for the apartment.",
+        "ko": "현지 신용 기록이 아직 없어서 아파트 계약에 연대보증인이 필요했어요.",
+        "context": "임대 / 신용"
+      },
+      {
+        "en": "My uncle agreed to act as my co-signer when I rented my first place.",
+        "ko": "처음 집을 구할 때 삼촌이 제 연대보증인이 되어 주기로 하셨어요.",
+        "context": "집 구하기 / 가족"
+      },
+      {
+        "en": "Keep in mind that a co-signer is legally responsible if the tenant misses rent.",
+        "ko": "세입자가 월세를 밀리면 연대보증인이 법적 책임을 진다는 점을 명심하세요.",
+        "context": "계약 / 법률"
+      }
+    ]
+  },
+  {
+    "id": "housing-010",
+    "english": "forfeit",
+    "ipa": "/ˈfɔː.fɪt/",
+    "pos": "동사 · Verb",
+    "korean": "(권리·보증금 등을) 몰수당하다, 상실하다",
+    "nuance": "계약 위반이나 기한 초과로 인해 보증금·예약금 등을 돌려받지 못하고 잃게 될 때 쓰는 격식 있는 실무 표현입니다.",
+    "sentences": [
+      {
+        "en": "If you move out without giving proper notice, you could forfeit your entire deposit.",
+        "ko": "적절한 사전 통보 없이 퇴거하면 보증금 전액을 몰수당할 수 있습니다.",
+        "context": "임대 / 위약"
+      },
+      {
+        "en": "We had to forfeit the holding fee when we changed our minds about the unit.",
+        "ko": "그 집을 계약하지 않기로 마음을 바꾸면서 가계약금을 포기해야 했어요.",
+        "context": "부동산 / 계약"
+      },
+      {
+        "en": "Read the cancellation policy carefully so you don't forfeit your refund.",
+        "ko": "환불받을 권리를 잃지 않도록 취소 규정을 꼼꼼히 읽어 보세요.",
+        "context": "생활 / 예약"
+      }
+    ]
+  },
+  {
+    "id": "housing-011",
+    "english": "autopay",
+    "ipa": "/ˈɔː.təʊ.peɪ/",
+    "pos": "명사 · Noun",
+    "korean": "자동이체, 자동 결제",
+    "nuance": "월세, 전기세, 통신비, 카드값 등을 매달 지정일에 계좌나 카드로 자동 납부하도록 설정하는 기능입니다. 주로 'set up autopay'로 씁니다.",
+    "sentences": [
+      {
+        "en": "I set up autopay for all my utility bills so I never miss a due date.",
+        "ko": "납부 기한을 놓치지 않으려고 공과금을 전부 자동이체로 걸어 두었어요.",
+        "context": "공과금 / 관리"
+      },
+      {
+        "en": "Some mobile carriers give you a monthly discount if you enroll in autopay.",
+        "ko": "일부 통신사는 자동 결제를 등록하면 매달 요금을 할인해 줍니다.",
+        "context": "통신 / 혜택"
+      },
+      {
+        "en": "Don't forget to cancel autopay before you close your old bank account.",
+        "ko": "예전 은행 계좌를 해지하기 전에 자동이체를 꼭 취소하세요.",
+        "context": "은행 / 주의사항"
+      }
+    ]
+  },
+  {
+    "id": "housing-012",
+    "english": "overdraft",
+    "ipa": "/ˈəʊ.və.drɑːft/",
+    "pos": "명사 / 동사 · Noun / Verb",
+    "korean": "계좌 잔액 초과 인출, 초과 인출 수수료",
+    "nuance": "체크카드나 자동이체로 계좌 잔액보다 더 큰 금액이 빠져나가는 상황을 말합니다. 은행에서 높은 overdraft fee(초과 인출 수수료)를 부과합니다.",
+    "sentences": [
+      {
+        "en": "I got hit with a thirty-five-dollar overdraft fee because a subscription renewed unexpectedly.",
+        "ko": "구독 요금이 갑자기 결제되는 바람에 35달러짜리 잔액 초과 수수료를 물었어요.",
+        "context": "은행 / 수수료"
+      },
+      {
+        "en": "You can link your savings account for overdraft protection just in case.",
+        "ko": "만약을 대비해 저축 계좌를 연동해서 잔액 초과 방지 기능을 설정할 수 있어요.",
+        "context": "은행 / 설정"
+      },
+      {
+        "en": "Always check your balance before paying rent so you don't overdraft your checking account.",
+        "ko": "입출금 계좌가 마이너스 되지 않도록 월세 내기 전에 항상 잔액을 확인하세요.",
+        "context": "금융 / 생활"
+      }
+    ]
+  },
+  {
+    "id": "housing-013",
+    "english": "wire transfer",
+    "ipa": "/ˈwaɪər ˈtræns.fɜːr/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "계좌 송금, 전신환 송금",
+    "nuance": "은행 간에 직접 자금을 보내는 방식으로, 특히 해외 송금이나 부동산 계약금처럼 큰 금액을 신속하게 이체할 때 자주 쓰입니다.",
+    "sentences": [
+      {
+        "en": "The closing company asked us to send the down payment via wire transfer.",
+        "ko": "부동산 정산 회사에서 계약금을 계좌 송금으로 보내 달라고 요청했어요.",
+        "context": "부동산 / 결제"
+      },
+      {
+        "en": "International wire transfers usually take two to three business days to arrive.",
+        "ko": "해외 송금은 보통 도착하는 데 영업일 기준 2~3일 정도 걸립니다.",
+        "context": "은행 / 해외송금"
+      },
+      {
+        "en": "Double-check the routing number before initiating a wire transfer because it can't be reversed.",
+        "ko": "계좌 송금은 취소가 안 되니 보내기 전에 은행 식별 번호를 두 번 확인하세요.",
+        "context": "은행 / 보안"
+      }
+    ]
+  },
+  {
+    "id": "housing-014",
+    "english": "dispute a charge",
+    "ipa": "/dɪˈspjuːt ə tʃɑːdʒ/",
+    "pos": "동사구 · Verb Phrase",
+    "korean": "결제 내역에 이의를 제기하다",
+    "nuance": "카드 명세서에 본인이 쓰지 않은 금액이나 이중 결제, 미배송 상품 요금이 청구되었을 때 카드사나 은행에 취소를 요청하는 표현입니다.",
+    "sentences": [
+      {
+        "en": "I noticed an unfamiliar transaction on my statement, so I called the bank to dispute the charge.",
+        "ko": "명세서에 모르는 거래가 찍혀 있어서 은행에 전화해 결제 이의를 제기했어요.",
+        "context": "은행 / 카드"
+      },
+      {
+        "en": "If the merchant refuses to refund a defective item, you can dispute the charge through your credit card.",
+        "ko": "판매자가 불량품 환불을 거부하면 신용카드사를 통해 결제 이의 신청을 할 수 있어요.",
+        "context": "소비자 / 환불"
+      },
+      {
+        "en": "It took about two weeks for the bank to investigate and resolve the disputed charge.",
+        "ko": "은행에서 이의 제기된 결제 건을 조사하고 해결하는 데 약 2주 걸렸습니다.",
+        "context": "은행 / 처리"
+      }
+    ]
+  },
+  {
+    "id": "housing-015",
+    "english": "pending charge",
+    "ipa": "/ˈpen.dɪŋ tʃɑːdʒ/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "승인 대기 결제, 처리 중인 청구 금액",
+    "nuance": "카드를 긁었지만 아직 최종 정산(posted)이 끝나지 않은 임시 승인 상태를 뜻합니다. 호텔 보증금이나 주유소 가승인에서 자주 보입니다.",
+    "sentences": [
+      {
+        "en": "The hotel deposit still shows up as a pending charge on my banking app.",
+        "ko": "호텔 보증금이 은행 앱에 아직 승인 대기 금액으로 떠 있어요.",
+        "context": "은행 / 카드"
+      },
+      {
+        "en": "Pending charges usually disappear or post to your account within a few business days.",
+        "ko": "승인 대기 결제는 보통 영업일 며칠 내에 사라지거나 최종 청구로 확정됩니다.",
+        "context": "금융 / 안내"
+      },
+      {
+        "en": "Wait until the pending charge clears before you try to dispute it.",
+        "ko": "결제 이의 신청을 하기 전에 승인 대기 상태가 확정될 때까지 기다려 보세요.",
+        "context": "은행 / 상담"
+      }
+    ]
+  },
+  {
+    "id": "housing-016",
+    "english": "power outage",
+    "ipa": "/ˈpaʊər ˈaʊ.tɪdʒ/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "정전",
+    "nuance": "일상에서 'blackout'보다 전력 회사 공지나 뉴스, 아파트 관리실 안내에서 훨씬 자주 쓰이는 표준 표현입니다.",
+    "sentences": [
+      {
+        "en": "A heavy storm knocked down power lines and caused a widespread power outage last night.",
+        "ko": "간밤에 강한 폭풍으로 전선이 끊어지면서 광범위한 정전이 발생했어요.",
+        "context": "생활 / 날씨"
+      },
+      {
+        "en": "Keep a flashlight and a portable charger handy in case of a power outage.",
+        "ko": "정전에 대비해서 손전등과 보조 배터리를 손닿는 곳에 두세요.",
+        "context": "안전 / 대비"
+      },
+      {
+        "en": "You can report a power outage directly through the electric company's website.",
+        "ko": "전력 회사 웹사이트에서 정전 신고를 바로 접수할 수 있습니다.",
+        "context": "공과금 / 신고"
+      }
+    ]
+  },
+  {
+    "id": "housing-017",
+    "english": "thermostat",
+    "ipa": "/ˈθɜː.mə.stæt/",
+    "pos": "명사 · Noun",
+    "korean": "온도 조절기, 서모스탯",
+    "nuance": "집 안의 냉난방 온도를 맞추는 벽면 조절기입니다. 룸메이트와 적정 온도를 정하거나 난방비를 아낄 때 자주 등장하는 단어입니다.",
+    "sentences": [
+      {
+        "en": "Could you turn the thermostat down a couple of degrees? It's getting stuffy in here.",
+        "ko": "온도 조절기를 한두 도만 낮춰 줄래요? 안이 점점 답답해지네요.",
+        "context": "주거 / 냉난방"
+      },
+      {
+        "en": "Installing a smart thermostat helped us cut our winter heating bill by twenty percent.",
+        "ko": "스마트 온도 조절기를 설치했더니 겨울 난방비가 20퍼센트 줄었어요.",
+        "context": "공과금 / 절약"
+      },
+      {
+        "en": "Remember to set the thermostat to away mode before leaving for vacation.",
+        "ko": "휴가 떠나기 전에 온도 조절기를 외출 모드로 맞추는 걸 잊지 마세요.",
+        "context": "생활 / 외출"
+      }
+    ]
+  },
+  {
+    "id": "housing-018",
+    "english": "meter reading",
+    "ipa": "/ˈmiː.tər ˈriː.dɪŋ/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "계량기 검침",
+    "nuance": "전기·가스·수도 사용량을 확인해 요금을 정확히 정산하는 작업입니다. 이사 당일 검침 사진을 찍어 두는 것이 관례입니다.",
+    "sentences": [
+      {
+        "en": "Take a photo of the gas and electric meter readings on the day you move in.",
+        "ko": "입주하는 날 가스랑 전기 계량기 수치를 사진으로 찍어 두세요.",
+        "context": "입주 / 공과금"
+      },
+      {
+        "en": "My bill was way higher than usual because it was based on an estimated meter reading.",
+        "ko": "추정 검침치로 계산되는 바람에 이번 요금이 평소보다 훨씬 많이 나왔어요.",
+        "context": "공과금 / 이의"
+      },
+      {
+        "en": "You can submit your own meter reading online so you only pay for what you actually used.",
+        "ko": "실제 사용한 만큼만 내도록 온라인으로 직접 계량기 수치를 입력할 수 있어요.",
+        "context": "공과금 / 관리"
+      }
+    ]
+  },
+  {
+    "id": "housing-019",
+    "english": "late fee",
+    "ipa": "/leɪt fiː/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "연체료, 지연 수수료",
+    "nuance": "월세, 공과금, 신용카드 대금 등을 납부 기한(due date) 이후에 낼 때 부과되는 추가 비용입니다.",
+    "sentences": [
+      {
+        "en": "There's a five-day grace period for rent before a late fee kicks in.",
+        "ko": "월세는 연체료가 부과되기 전까지 5일의 유예 기간이 있어요.",
+        "context": "임대 / 납부"
+      },
+      {
+        "en": "I called customer service and they agreed to waive the late fee since it was my first time.",
+        "ko": "고객센터에 전화했더니 처음이라면서 연체료를 면제해 주기로 했어요.",
+        "context": "은행 / 상담"
+      },
+      {
+        "en": "Paying your bills a few days early is the easiest way to avoid unnecessary late fees.",
+        "ko": "불필요한 연체료를 피하는 가장 쉬운 방법은 며칠 일찍 요금을 내는 것입니다.",
+        "context": "금융 / 습관"
+      }
+    ]
+  },
+  {
+    "id": "housing-020",
+    "english": "direct deposit",
+    "ipa": "/daɪˈrekt dɪˈpɒz.ɪt/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "계좌 자동 입금 (급여·환급금 등)",
+    "nuance": "종이 수표 대신 급여나 세금 환급금, 보증금 반환액이 본인 은행 계좌로 바로 입금되는 방식입니다. 직장 입사나 세금 신고 시 필수 용어입니다.",
+    "sentences": [
+      {
+        "en": "HR asked me to fill out a direct deposit form with my bank account details.",
+        "ko": "인사팀에서 제 은행 계좌 정보를 적어 급여 자동 입금 신청서를 작성해 달라고 했어요.",
+        "context": "직장 / 은행"
+      },
+      {
+        "en": "Choosing direct deposit is the fastest way to receive your tax refund.",
+        "ko": "계좌 자동 입금을 선택하는 것이 세금 환급을 가장 빨리 받는 방법입니다.",
+        "context": "세금 / 금융"
+      },
+      {
+        "en": "My bank waives the monthly maintenance fee as long as I have a qualifying direct deposit.",
+        "ko": "조건에 맞는 자동 입금 내역만 있으면 저희 은행은 월 계좌 유지 수수료를 면제해 줘요.",
+        "context": "은행 / 혜택"
+      }
+    ]
+  },
+  {
+    "id": "housing-021",
+    "english": "clogged",
+    "ipa": "/klɒɡd/",
+    "pos": "형용사 · Adjective",
+    "korean": "(배수구·변기 등이) 막힌",
+    "nuance": "싱크대, 샤워실 배수구, 변기 등이 이물질로 막혀 물이 안 내려갈 때 가장 자연스럽게 쓰는 표현입니다. 'clogged up'으로도 자주 씁니다.",
+    "sentences": [
+      {
+        "en": "The kitchen sink is completely clogged and won't drain at all.",
+        "ko": "주방 싱크대가 완전히 막혀서 물이 전혀 안 내려가요.",
+        "context": "집수리 / 배관"
+      },
+      {
+        "en": "I tried using a plunger, but the shower drain is still clogged.",
+        "ko": "뚫어뻥을 써 봤는데 샤워실 배수구가 여전히 막혀 있어요.",
+        "context": "생활 / 수리"
+      },
+      {
+        "en": "Pouring grease down the sink is the fastest way to end up with clogged pipes.",
+        "ko": "싱크대에 기름을 부으면 배관이 가장 빨리 막힙니다.",
+        "context": "생활 / 관리"
+      }
+    ]
+  },
+  {
+    "id": "housing-022",
+    "english": "spring a leak",
+    "ipa": "/sprɪŋ ə liːk/",
+    "pos": "관용구 · Idiom",
+    "korean": "갑자기 물이 새기 시작하다",
+    "nuance": "배관, 지붕, 수도꼭지 등에서 예상치 못하게 물이 새기 시작할 때 쓰는 아주 자연스러운 구어체 표현입니다.",
+    "sentences": [
+      {
+        "en": "The pipe under the bathroom sink sprung a leak right before we left for work.",
+        "ko": "출근하기 직전에 화장실 세면대 아래 배관에서 갑자기 물이 새기 시작했어요.",
+        "context": "집수리 / 긴급"
+      },
+      {
+        "en": "Our roof sprung a leak during the heavy downpour, so we put a bucket underneath.",
+        "ko": "폭우가 내릴 때 지붕에서 물이 새기 시작해서 밑에 양동이를 받쳐 두었어요.",
+        "context": "주거 / 누수"
+      },
+      {
+        "en": "Turn off the main water valve immediately if a pipe springs a leak.",
+        "ko": "배관에서 물이 새면 즉시 메인 수도 밸브를 잠그세요.",
+        "context": "안전 / 대처"
+      }
+    ]
+  },
+  {
+    "id": "housing-023",
+    "english": "handyman",
+    "ipa": "/ˈhæn.di.mæn/",
+    "pos": "명사 · Noun",
+    "korean": "집수리 전문가, 만능 수리공",
+    "nuance": "배관공(plumber)이나 전기기사(electrician)를 따로 부르기 애매한 가구 조립, 문짝 수리, 선반 설치 등 집 안 잔고장을 두루 고쳐 주는 수리공을 말합니다.",
+    "sentences": [
+      {
+        "en": "We hired a local handyman to fix the squeaky door and mount our TV on the wall.",
+        "ko": "삐걱거리는 문을 고치고 벽걸이 TV를 설치하려고 동네 수리공을 불렀어요.",
+        "context": "집수리 / 의뢰"
+      },
+      {
+        "en": "Do you have a reliable handyman you'd recommend for small repairs around the house?",
+        "ko": "집 안의 자잘한 수리를 맡길 만한 믿을 수 있는 수리공 추천해 주실 분 있나요?",
+        "context": "이웃 / 추천"
+      },
+      {
+        "en": "The handyman charged a flat hourly rate plus the cost of materials.",
+        "ko": "수리공은 시간당 고정 공임에 재료비를 추가로 청구했어요.",
+        "context": "집수리 / 비용"
+      }
+    ]
+  },
+  {
+    "id": "housing-024",
+    "english": "circuit breaker",
+    "ipa": "/ˈsɜː.kɪt ˈbreɪ.kər/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "누전 차단기, 두꺼비집",
+    "nuance": "전기 과부하로 전원이 끊겼을 때 'the circuit breaker tripped(차단기가 내려갔다)'처럼 'trip' 동사와 함께 매우 자주 쓰입니다.",
+    "sentences": [
+      {
+        "en": "Running the microwave and the hair dryer at the same time tripped the circuit breaker.",
+        "ko": "전자레인지랑 드라이기를 동시에 썼더니 두꺼비집이 내려갔어요.",
+        "context": "주거 / 전기"
+      },
+      {
+        "en": "Where is the circuit breaker box located in this apartment?",
+        "ko": "이 아파트에서 누전 차단기 함이 어디에 있나요?",
+        "context": "입주 / 문의"
+      },
+      {
+        "en": "Just flip the switch back on the circuit breaker to restore power to the kitchen.",
+        "ko": "주방 전기를 복구하려면 차단기 스위치를 다시 올리기만 하면 됩니다.",
+        "context": "집수리 / 대처"
+      }
+    ]
+  },
+  {
+    "id": "housing-025",
+    "english": "patch up",
+    "ipa": "/pætʃ ʌp/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "(벽 구멍·균열 등을) 메우다, 임시로 수선하다",
+    "nuance": "못 자국, 벽지 찢어짐, 작은 균열 등을 퍼티나 재료로 깔끔하게 메우거나 응급 보수할 때 쓰는 일상 구동사입니다.",
+    "sentences": [
+      {
+        "en": "We need to patch up the nail holes in the wall before the move-out inspection.",
+        "ko": "퇴거 점검 전에 벽에 난 못 구멍들을 메워야 해요.",
+        "context": "퇴거 / 보수"
+      },
+      {
+        "en": "I managed to patch up the torn window screen with a repair kit from the hardware store.",
+        "ko": "철물점에서 산 보수 키트로 찢어진 방충망을 어떻게든 때웠어요.",
+        "context": "집수리 / DIY"
+      },
+      {
+        "en": "The landlord only patched up the cracked ceiling instead of fixing the underlying leak.",
+        "ko": "집주인이 근본적인 누수를 고치는 대신 금 간 천장만 대충 메워 놓았어요.",
+        "context": "임대 / 불만"
+      }
+    ]
+  },
+  {
+    "id": "housing-026",
+    "english": "declutter",
+    "ipa": "/ˌdiːˈklʌt.ər/",
+    "pos": "동사 · Verb",
+    "korean": "잡동사니를 정리하다, 불필요한 물건을 비우다",
+    "nuance": "단순히 청소(clean)하는 것이 아니라, 안 쓰는 물건을 버리거나 기부해서 공간을 깔끔하게 비워 내는 '미니멀 정리'의 뉘앙스입니다.",
+    "sentences": [
+      {
+        "en": "I spent the whole weekend decluttering my closet and donating clothes I haven't worn in years.",
+        "ko": "주말 내내 옷장을 비우고 몇 년째 안 입은 옷들을 기부했어요.",
+        "context": "정리 / 생활"
+      },
+      {
+        "en": "It's much easier to pack for a move if you declutter a month in advance.",
+        "ko": "한 달 전에 미리 불필요한 짐을 정리해 두면 이사 짐 싸기가 훨씬 수월해요.",
+        "context": "이사 / 준비"
+      },
+      {
+        "en": "Decluttering the kitchen counters instantly made the whole apartment feel bigger.",
+        "ko": "주방 조리대 위의 잡동사니를 치웠더니 집 전체가 금세 넓어 보이네요.",
+        "context": "인테리어 / 정리"
+      }
+    ]
+  },
+  {
+    "id": "housing-027",
+    "english": "upkeep",
+    "ipa": "/ˈʌp.kiːp/",
+    "pos": "명사 · Noun",
+    "korean": "유지 관리, 관리 비용·수고",
+    "nuance": "집, 마당, 자동차 등을 좋은 상태로 계속 유지하는 데 드는 돈과 노력을 통칭합니다. 'maintenance'보다 일상 대화에서 자연스럽게 쓰입니다.",
+    "sentences": [
+      {
+        "en": "Buying an older house can be affordable, but the upkeep gets expensive fast.",
+        "ko": "오래된 집은 매매가가 저렴할 수 있지만 유지 관리비가 금방 많이 들어요.",
+        "context": "부동산 / 비용"
+      },
+      {
+        "en": "I love having a backyard, even though the lawn upkeep takes up my Saturday mornings.",
+        "ko": "잔디 관리 때문에 토요일 오전이 다 가긴 하지만 뒷마당이 있어서 좋아요.",
+        "context": "주거 / 일상"
+      },
+      {
+        "en": "The HOA fee covers exterior upkeep, trash collection, and snow removal.",
+        "ko": "단지 관리비에는 외벽 유지 보수, 쓰레기 수거, 제설 작업이 포함됩니다.",
+        "context": "관리비 / 안내"
+      }
+    ]
+  },
+  {
+    "id": "housing-028",
+    "english": "pest control",
+    "ipa": "/pest kənˈtrəʊl/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "해충 방제, 방역 서비스",
+    "nuance": "바퀴벌레, 개미, 쥐, 빈대 같은 해충을 퇴치하거나 정기적으로 방역하는 서비스 및 업체를 말합니다.",
+    "sentences": [
+      {
+        "en": "The building schedules routine pest control every quarter.",
+        "ko": "건물에서 분기마다 정기 해충 방역을 실시합니다.",
+        "context": "주거 / 관리"
+      },
+      {
+        "en": "We noticed ants in the pantry, so we called pest control right away.",
+        "ko": "식료품 저장실에 개미가 보여서 바로 방역 업체에 연락했어요.",
+        "context": "생활 / 위생"
+      },
+      {
+        "en": "Check your lease to see whether the landlord or the tenant pays for pest control.",
+        "ko": "방역 비용을 집주인이 내는지 세입자가 내는지 임대 계약서를 확인해 보세요.",
+        "context": "임대 / 계약"
+      }
+    ]
+  },
+  {
+    "id": "housing-029",
+    "english": "air out",
+    "ipa": "/eər aʊt/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "환기하다, 바람을 통하게 하다",
+    "nuance": "창문을 열어 집 안의 음식 냄새나 눅눅한 공기를 빼거나, 옷·이불에 바람을 쐬어 냄새를 없앨 때 가장 흔히 쓰는 표현입니다.",
+    "sentences": [
+      {
+        "en": "Let's open all the windows to air out the apartment after frying fish.",
+        "ko": "생선을 구웠으니 창문을 다 열어서 집 안을 환기합시다.",
+        "context": "생활 / 요리"
+      },
+      {
+        "en": "The basement smelled a little musty, so we ran a fan to air it out.",
+        "ko": "지하실에서 퀴퀴한 냄새가 조금 나서 선풍기를 틀어 환기했어요.",
+        "context": "주거 / 관리"
+      },
+      {
+        "en": "I hung my wool coat on the balcony to air it out instead of dry-cleaning it.",
+        "ko": "울 코트를 드라이클리닝 맡기는 대신 발코니에 걸어 바람을 쐬어 주었어요.",
+        "context": "세탁 / 팁"
+      }
+    ]
+  },
+  {
+    "id": "housing-030",
+    "english": "deep clean",
+    "ipa": "/diːp kliːn/",
+    "pos": "동사구 / 명사구 · Verb / Noun Phrase",
+    "korean": "대청소하다, 구석구석 철저히 청소하다 / 대청소",
+    "nuance": "평소 쓸고 닦는 수준을 넘어 오븐 내부, 욕실 곰팡이, 창틀까지 샅샅이 닦는 대청소를 뜻합니다. 입주·퇴거 청소 업체 예약 때도 자주 씁니다.",
+    "sentences": [
+      {
+        "en": "We hired a cleaning crew to do a deep clean before we moved our furniture in.",
+        "ko": "가구를 들이기 전에 청소 업체를 불러 입주 대청소를 맡겼어요.",
+        "context": "입주 / 청소"
+      },
+      {
+        "en": "I try to deep clean the fridge and oven at least once every couple of months.",
+        "ko": "적어도 두 달에 한 번은 냉장고랑 오븐을 구석구석 대청소하려고 해요.",
+        "context": "생활 / 집안일"
+      },
+      {
+        "en": "A thorough deep clean helped us pass the landlord's final inspection effortlessly.",
+        "ko": "철저하게 대청소를 해 둔 덕분에 집주인의 최종 점검을 가볍게 통과했어요.",
+        "context": "퇴거 / 정산"
+      }
+    ]
+  },
+  {
+    "id": "housing-031",
+    "english": "run errands",
+    "ipa": "/rʌn ˈer.əndz/",
+    "pos": "동사구 · Verb Phrase",
+    "korean": "볼일을 보다, 자잘한 심부름을 처리하다",
+    "nuance": "우체국, 은행, 세탁소, 마트 들르기 등 일상에서 꼭 처리해야 하는 소소한 외출 업무를 한꺼번에 표현하는 필수 구문입니다.",
+    "sentences": [
+      {
+        "en": "I have to run a few errands after work, like going to the post office and picking up groceries.",
+        "ko": "퇴근 후에 우체국 가고 장 보는 등 볼일을 좀 봐야 해요.",
+        "context": "일상 / 외출"
+      },
+      {
+        "en": "Can we grab coffee around two? I'll be done running errands by then.",
+        "ko": "2시쯤 커피 마실래요? 그때쯤이면 볼일을 다 마칠 것 같아요.",
+        "context": "약속 / 일상"
+      },
+      {
+        "en": "Saturday mornings are usually when I knock out all my weekly errands.",
+        "ko": "보통 토요일 오전에 일주일 치 볼일을 한꺼번에 해치워요.",
+        "context": "주말 / 루틴"
+      }
+    ]
+  },
+  {
+    "id": "housing-032",
+    "english": "drop off",
+    "ipa": "/drɒp ɒf/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "(물건을) 맡기다, 내려놓다 / (사람을) 내려주다",
+    "nuance": "반품 택배를 접수처에 맡기거나 세탁소에 옷을 맡길 때, 혹은 친구 집에 물건을 잠깐 전해주고 올 때 아주 자주 씁니다.",
+    "sentences": [
+      {
+        "en": "I need to drop off this return package at the UPS store before it closes.",
+        "ko": "문 닫기 전에 UPS 매장에 이 반품 택배를 맡겨야 해요.",
+        "context": "택배 / 반품"
+      },
+      {
+        "en": "Could you drop off my suits at the dry cleaner on your way to the office?",
+        "ko": "출근하는 길에 세탁소에 내 정장 좀 맡겨 줄 수 있어?",
+        "context": "심부름 / 세탁"
+      },
+      {
+        "en": "The courier dropped off the parcel at the front desk since nobody was home.",
+        "ko": "집에 아무도 없어서 택배 기사가 프런트 데스크에 소포를 맡겨 두었어요.",
+        "context": "배송 / 아파트"
+      }
+    ]
+  },
+  {
+    "id": "housing-033",
+    "english": "swing by",
+    "ipa": "/swɪŋ baɪ/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "(가는 길에) 잠깐 들르다",
+    "nuance": "'visit'보다 훨씬 가볍고 자연스러운 표현으로, 볼일을 보거나 집에 가는 길에 잠시 들러 물건을 챙기거나 얼굴을 비출 때 씁니다.",
+    "sentences": [
+      {
+        "en": "I'll swing by the pharmacy on my way home to pick up your prescription.",
+        "ko": "집에 가는 길에 약국에 잠깐 들러서 네 처방약 찾아올게.",
+        "context": "심부름 / 일상"
+      },
+      {
+        "en": "Feel free to swing by my place anytime this evening to grab the spare keys.",
+        "ko": "오늘 저녁 언제든 편할 때 우리 집에 잠깐 들러서 여분 열쇠 가져가세요.",
+        "context": "이웃 / 약속"
+      },
+      {
+        "en": "Let's swing by the hardware store before we start assembling the shelves.",
+        "ko": "선반 조립 시작하기 전에 철물점에 잠깐 들릅시다.",
+        "context": "집수리 / 준비"
+      }
+    ]
+  },
+  {
+    "id": "housing-034",
+    "english": "out for delivery",
+    "ipa": "/aʊt fɔːr dɪˈlɪv.ər.i/",
+    "pos": "형용사구 · Adjective Phrase",
+    "korean": "배송 출발, 배달 중",
+    "nuance": "택배 추적 화면에서 물건이 지역 허브를 떠나 기사님 차에 실려 오늘 중으로 도착할 예정임을 알리는 표준 상태 문구입니다.",
+    "sentences": [
+      {
+        "en": "According to the tracking page, my new desk chair is finally out for delivery.",
+        "ko": "배송 조회 화면을 보니 새 책상 의자가 드디어 배송 출발했네요.",
+        "context": "택배 / 조회"
+      },
+      {
+        "en": "It's been marked out for delivery since eight in the morning, so it should arrive any minute.",
+        "ko": "아침 8시부터 배달 중으로 떠 있으니 곧 도착할 거예요.",
+        "context": "택배 / 기다림"
+      },
+      {
+        "en": "Since the package is out for delivery and requires a signature, I'm working from home today.",
+        "ko": "택배가 오늘 배송 중인데 서명이 필요해서 오늘은 재택근무하고 있어요.",
+        "context": "택배 / 재택"
+      }
+    ]
+  },
+  {
+    "id": "housing-035",
+    "english": "porch pirate",
+    "ipa": "/pɔːtʃ ˈpaɪ.rət/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "문 앞 택배 도둑",
+    "nuance": "북미에서 현관문(porch) 앞에 놓인 택배를 훔쳐 가는 사람을 일컫는 아주 흔한 일상 신조어입니다. 뉴스나 이웃 커뮤니티에서 자주 쓰입니다.",
+    "sentences": [
+      {
+        "en": "Porch pirates have been targeting our neighborhood lately, so I have deliveries sent to a locker.",
+        "ko": "요즘 우리 동네에 문 앞 택배 도둑이 기승이라서 무인 택배함으로 배송시켜요.",
+        "context": "택배 / 보안"
+      },
+      {
+        "en": "Installing a doorbell camera is a great way to deter porch pirates.",
+        "ko": "초인종 카메라를 설치하면 택배 도둑을 막는 데 큰 도움이 됩니다.",
+        "context": "주거 / 방범"
+      },
+      {
+        "en": "My package was marked delivered, so I'm worried a porch pirate took it.",
+        "ko": "택배가 배송 완료로 뜨는데 문 앞 도둑이 가져갔을까 봐 걱정돼요.",
+        "context": "택배 / 분실"
+      }
+    ]
+  },
+  {
+    "id": "housing-036",
+    "english": "return label",
+    "ipa": "/rɪˈtɜːn ˈleɪ.bəl/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "반품 송장, 반품 라벨",
+    "nuance": "온라인 쇼핑 반품 시 상자에 붙이는 배송 라벨입니다. 'prepaid return label(선불 반품 송장)' 형태로 자주 쓰입니다.",
+    "sentences": [
+      {
+        "en": "The store emailed me a prepaid return label that I just need to print and tape to the box.",
+        "ko": "쇼핑몰에서 선불 반품 송장을 이메일로 보내 줘서 인쇄해서 상자에 붙이기만 하면 돼요.",
+        "context": "쇼핑 / 반품"
+      },
+      {
+        "en": "Do I need to print a return label, or can they scan a QR code at the drop-off point?",
+        "ko": "반품 송장을 인쇄해야 하나요, 아니면 접수처에서 QR코드만 스캔하면 되나요?",
+        "context": "택배 / 문의"
+      },
+      {
+        "en": "Make sure to cover the old shipping barcode when you attach the return label.",
+        "ko": "반품 송장을 붙일 때 예전 배송 바코드가 가려지도록 꼭 덮어 붙이세요.",
+        "context": "반품 / 팁"
+      }
+    ]
+  },
+  {
+    "id": "housing-037",
+    "english": "dry cleaning",
+    "ipa": "/ˌdraɪ ˈkliː.nɪŋ/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "드라이클리닝, 세탁소에 맡긴 옷",
+    "nuance": "세탁 방식 자체뿐 아니라 세탁소에 맡기거나 찾아오는 '세탁물' 자체를 가리킬 때도 'pick up my dry cleaning'처럼 자연스럽게 씁니다.",
+    "sentences": [
+      {
+        "en": "I almost forgot to pick up my dry cleaning before heading to the airport.",
+        "ko": "공항 가기 전에 세탁소에 맡긴 옷 찾는 걸 깜빡할 뻔했어요.",
+        "context": "심부름 / 세탁"
+      },
+      {
+        "en": "Check the care tag—some wool sweaters are dry cleaning only.",
+        "ko": "세탁 라벨을 확인해 봐요. 어떤 울 스웨터는 드라이클리닝 전용이에요.",
+        "context": "생활 / 의류"
+      },
+      {
+        "en": "Our apartment building offers a convenient pickup and delivery service for dry cleaning.",
+        "ko": "우리 아파트에서는 편리하게 드라이클리닝 수거·배달 서비스를 제공해요.",
+        "context": "주거 / 편의시설"
+      }
+    ]
+  },
+  {
+    "id": "housing-038",
+    "english": "stock up on",
+    "ipa": "/stɒk ʌp ɒn/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "(생필품 등을) 넉넉히 사두다, 쟁여두다",
+    "nuance": "세일 기간이나 폭설·태풍 예보 전, 혹은 창고형 마트에 갔을 때 휴지나 식료품 등을 미리 많이 사둘 때 쓰는 아주 자연스러운 표현입니다.",
+    "sentences": [
+      {
+        "en": "Let's go to Costco this weekend to stock up on paper towels and laundry detergent.",
+        "ko": "이번 주말에 코스트코 가서 키친타월이랑 세탁 세제를 넉넉히 쟁여둡시다.",
+        "context": "장보기 / 생활"
+      },
+      {
+        "en": "People always rush to stock up on bottled water and batteries before a big storm.",
+        "ko": "큰 폭풍이 오기 전에는 사람들이 늘 생수랑 건전지를 미리 사두려고 몰려요.",
+        "context": "생활 / 대비"
+      },
+      {
+        "en": "Coffee beans were half off today, so I stocked up on three bags.",
+        "ko": "오늘 원두가 반값 세일이라서 세 봉지나 미리 사두었어요.",
+        "context": "쇼핑 / 절약"
+      }
+    ]
+  },
+  {
+    "id": "housing-039",
+    "english": "file a claim",
+    "ipa": "/faɪl ə kleɪm/",
+    "pos": "동사구 · Verb Phrase",
+    "korean": "(분실·파손·보험) 배상 청구를 접수하다",
+    "nuance": "택배 분실·파손 시 배송사에 보상을 요청하거나, 집 누수·화재 등으로 세입자 보험(renters insurance)을 청구할 때 쓰는 공식 표현입니다.",
+    "sentences": [
+      {
+        "en": "The vase arrived shattered, so I had to file a claim with the shipping carrier.",
+        "ko": "꽃병이 산산조각 나서 도착했길래 배송사에 파손 배상 청구를 접수해야 했어요.",
+        "context": "택배 / 보상"
+      },
+      {
+        "en": "Keep all your receipts and photos in case you ever need to file an insurance claim.",
+        "ko": "혹시 나중에 보험 청구를 해야 할 수도 있으니 영수증과 사진을 다 보관해 두세요.",
+        "context": "보험 / 주거"
+      },
+      {
+        "en": "Most delivery companies let you file a claim online within thirty days of shipment.",
+        "ko": "대부분의 배송사는 발송일로부터 30일 이내에 온라인으로 분실·파손 청구를 접수할 수 있게 해 줍니다.",
+        "context": "배송 / 규정"
+      }
+    ]
+  },
+  {
+    "id": "housing-040",
+    "english": "forwarding address",
+    "ipa": "/ˈfɔː.wə.dɪŋ əˈdres/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "전입 주소, 우편물 전달 주소",
+    "nuance": "이사한 뒤 예전 집으로 오는 우편물이나 보증금 환급 수표를 새 주소로 전달받기 위해 우체국이나 이전 집주인에게 남기는 새 주소를 뜻합니다.",
+    "sentences": [
+      {
+        "en": "Don't forget to give your landlord a forwarding address so they can mail your deposit check.",
+        "ko": "집주인이 보증금 수표를 우편으로 보낼 수 있게 전입 주소를 꼭 알려 주세요.",
+        "context": "퇴거 / 정산"
+      },
+      {
+        "en": "I registered my forwarding address with the post office so I won't miss any important bills.",
+        "ko": "중요한 고지서를 놓치지 않으려고 우체국에 우편물 전달 주소를 등록했어요.",
+        "context": "이사 / 우편"
+      },
+      {
+        "en": "Mail forwarding usually lasts for a year, giving you plenty of time to update your accounts.",
+        "ko": "우편물 전달 서비스는 보통 1년간 유지되어서 각종 계정의 주소를 바꿀 시간이 충분합니다.",
+        "context": "이사 / 팁"
+      }
+    ]
+  }
+]

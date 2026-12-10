@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "time-001",
+    "english": "rain check",
+    "ipa": "/reɪn tʃek/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "다음 기회로 미룸 (약속 연기)",
+    "nuance": "'take a rain check' 형태로, 거절이 아니라 일정이 안 돼서 정말 아쉽지만 다음으로 미루자는 정중하고 호의적인 표현입니다.",
+    "sentences": [
+      {
+        "en": "Something urgent just came up—can I take a rain check on dinner tonight?",
+        "ko": "갑자기 급한 일이 생겼는데, 오늘 저녁 약속은 다음으로 미뤄도 될까요?",
+        "context": "약속 / 정중한 연기"
+      },
+      {
+        "en": "I'll have to take a rain check this Friday, but let's definitely grab coffee next week.",
+        "ko": "이번 주 금요일은 어렵겠지만 다음 주에 꼭 커피 한잔해요.",
+        "context": "동료 / 일정"
+      },
+      {
+        "en": "No worries at all—consider it a rain check for whenever you're back in Seoul.",
+        "ko": "전혀 괜찮아요. 다음에 서울 오실 때로 미뤄두죠.",
+        "context": "비즈니스 / 배려"
+      }
+    ]
+  },
+  {
+    "id": "time-002",
+    "english": "pencil in",
+    "ipa": "/ˈpensəl ɪn/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "(일정을) 임시로 잡아 두다",
+    "nuance": "연필로 적어 두면 나중에 지울 수 있듯, 아직 확정은 아니지만 일단 캘린더에 가예약해 둘 때 쓰는 실무 필수 표현입니다.",
+    "sentences": [
+      {
+        "en": "Let's pencil in Tuesday at 2 p.m. and confirm once the client replies.",
+        "ko": "화요일 오후 2시로 일단 잡아 두고, 클라이언트 회신이 오면 확정하죠.",
+        "context": "미팅 / 가예약"
+      },
+      {
+        "en": "I've penciled you in for next Thursday, so let me know if your plans change.",
+        "ko": "다음 주 목요일로 임시 예약해 두었으니 일정 바뀌면 말씀해 주세요.",
+        "context": "일정 조율 / 업무"
+      },
+      {
+        "en": "Can we pencil in a quick catch-up before the end of the week?",
+        "ko": "이번 주가 끝나기 전에 잠깐 얘기할 시간을 일단 잡아 둘까요?",
+        "context": "동료 / 협업"
+      }
+    ]
+  },
+  {
+    "id": "time-003",
+    "english": "push back",
+    "ipa": "/pʊʃ bæk/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "(일정·마감을) 뒤로 미루다",
+    "nuance": "회의 시간이나 출시일, 마감일을 원래 예정보다 늦은 시점으로 연기할 때 'delay'보다 훨씬 자연스럽게 쓰입니다.",
+    "sentences": [
+      {
+        "en": "Could we push back the 10 a.m. meeting by thirty minutes?",
+        "ko": "오전 10시 회의를 30분만 뒤로 미룰 수 있을까요?",
+        "context": "회의 / 시간 조정"
+      },
+      {
+        "en": "They had to push the product launch back to Q3 due to supply issues.",
+        "ko": "공급 문제로 제품 출시를 3분기로 미뤄야 했어요.",
+        "context": "프로젝트 / 마감"
+      },
+      {
+        "en": "Let's not push the deadline back unless we really have no choice.",
+        "ko": "정말 어쩔 수 없는 게 아니라면 마감일은 미루지 맙시다.",
+        "context": "업무 / 일정 관리"
+      }
+    ]
+  },
+  {
+    "id": "time-004",
+    "english": "move up",
+    "ipa": "/muːv ʌp/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "(일정을) 앞당기다",
+    "nuance": "'push back'의 반대말로, 예정된 날짜나 시간을 더 이른 시점으로 당길 때 사용합니다. 'bring forward'(영국식)와 같은 의미입니다.",
+    "sentences": [
+      {
+        "en": "The CEO is flying out early, so we had to move the review up to Monday.",
+        "ko": "대표님이 일찍 출국하셔서 검토 회의를 월요일로 앞당겨야 했어요.",
+        "context": "임원 보고 / 일정 변경"
+      },
+      {
+        "en": "Can we move our call up by an hour? My afternoon just filled up.",
+        "ko": "통화를 한 시간 앞당길 수 있을까요? 오후 일정이 갑자기 꽉 차버려서요.",
+        "context": "비즈니스 / 통화"
+      },
+      {
+        "en": "Moving the deadline up by two days put a lot of pressure on the design team.",
+        "ko": "마감을 이틀 앞당기자 디자인 팀에 상당한 부담이 가해졌어요.",
+        "context": "프로젝트 / 마감 압박"
+      }
+    ]
+  },
+  {
+    "id": "time-005",
+    "english": "back-to-back",
+    "ipa": "/ˌbæk tə ˈbæk/",
+    "pos": "형용사 · Adjective",
+    "korean": "연달아 있는, 쉴 틈 없는",
+    "nuance": "회의나 수업, 통화가 중간 휴식 없이 줄줄이 이어져 있을 때 가장 자주 쓰는 표현입니다. 주로 'back-to-back meetings' 형태로 쓰입니다.",
+    "sentences": [
+      {
+        "en": "Sorry I missed your message—I've been in back-to-back meetings since nine.",
+        "ko": "메시지를 못 봐서 죄송해요. 9시부터 회의가 연달아 있어서요.",
+        "context": "직장 / 바쁜 일정"
+      },
+      {
+        "en": "I try not to schedule back-to-back calls so I have time to take notes.",
+        "ko": "메모할 시간을 확보하려고 통화를 연달아 잡지 않으려고 해요.",
+        "context": "시간 관리 / 습관"
+      },
+      {
+        "en": "She worked two back-to-back shifts and went straight to bed.",
+        "ko": "그녀는 연속으로 두 교대 근무를 하고 곧장 잠자리에 들었어요.",
+        "context": "일상 / 근무"
+      }
+    ]
+  },
+  {
+    "id": "time-006",
+    "english": "crunch time",
+    "ipa": "/krʌntʃ taɪm/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "막판 고비, 마감 직전의 바쁜 시기",
+    "nuance": "마감이나 큰 행사를 앞두고 시간이 촉박해져 모두가 총력을 기울여야 하는 결정적이고 바쁜 시기를 뜻합니다.",
+    "sentences": [
+      {
+        "en": "It's crunch time for the tax team, so everyone is staying late this week.",
+        "ko": "세무팀에 마감 막판 고비가 와서 이번 주에는 다들 야근하고 있어요.",
+        "context": "직장 / 야근"
+      },
+      {
+        "en": "He really shines during crunch time when the pressure is on.",
+        "ko": "그는 압박감이 큰 막판 고비에 진가를 발휘해요.",
+        "context": "동료 평가 / 업무"
+      },
+      {
+        "en": "With the release two days away, we're officially in crunch time.",
+        "ko": "출시가 이틀 남아서 이제 본격적인 막판 총력전이에요.",
+        "context": "프로젝트 / 출시"
+      }
+    ]
+  },
+  {
+    "id": "time-007",
+    "english": "down to the wire",
+    "ipa": "/daʊn tə ðə ˈwaɪər/",
+    "pos": "관용구 · Idiom",
+    "korean": "막판까지 아슬아슬한, 마감 직전의",
+    "nuance": "경마 결승선(wire)에서 유래한 표현으로, 'go/come down to the wire' 형태로 마감이나 종료 직전까지 아슬아슬하게 가는 상황을 묘사합니다.",
+    "sentences": [
+      {
+        "en": "The proposal came down to the wire, but we submitted it five minutes before midnight.",
+        "ko": "제안서 작업이 막판까지 아슬아슬했지만 자정 5분 전에 제출했어요.",
+        "context": "마감 / 제출"
+      },
+      {
+        "en": "Let's finalize the slides today so we don't go down to the wire tomorrow.",
+        "ko": "내일 마감 직전까지 쫓기지 않도록 오늘 슬라이드를 마무리합시다.",
+        "context": "발표 준비 / 협업"
+      },
+      {
+        "en": "Negotiations went right down to the wire before both sides signed.",
+        "ko": "협상은 양측이 서명하기 전 마지막 순간까지 아슬아슬하게 이어졌어요.",
+        "context": "비즈니스 / 협상"
+      }
+    ]
+  },
+  {
+    "id": "time-008",
+    "english": "behind schedule",
+    "ipa": "/bɪˈhaɪnd ˈskedʒuːl/",
+    "pos": "전치사구 · Prepositional Phrase",
+    "korean": "예정보다 늦은, 일정이 밀린",
+    "nuance": "'late'보다 공식적이고 객관적인 뉘앙스로, 프로젝트·공사·항공편 등이 계획된 시간표보다 지연되었을 때 씁니다.",
+    "sentences": [
+      {
+        "en": "We're about a week behind schedule, but we can catch up if we add another developer.",
+        "ko": "일정이 일주일 정도 밀렸지만 개발자를 한 명 더 투입하면 따라잡을 수 있어요.",
+        "context": "프로젝트 / 진행 보고"
+      },
+      {
+        "en": "The morning train was running twenty minutes behind schedule.",
+        "ko": "아침 기차가 예정보다 20분 지연 운행되고 있었어요.",
+        "context": "출퇴근 / 교통"
+      },
+      {
+        "en": "Let's flag any blockers early so we don't fall behind schedule.",
+        "ko": "일정이 밀리지 않도록 방해 요소가 있으면 미리 공유합시다.",
+        "context": "팀 미팅 / 관리"
+      }
+    ]
+  },
+  {
+    "id": "time-009",
+    "english": "ahead of schedule",
+    "ipa": "/əˈhed əv ˈskedʒuːl/",
+    "pos": "전치사구 · Prepositional Phrase",
+    "korean": "예정보다 앞선, 일찍 진행되는",
+    "nuance": "'behind schedule'의 반대 표현으로, 프로젝트나 작업이 원래 계획보다 빠르게 완료되거나 순조롭게 앞당겨 진행될 때 씁니다.",
+    "sentences": [
+      {
+        "en": "Thanks to the team's hard work, we wrapped up the audit two days ahead of schedule.",
+        "ko": "팀원들이 애써 준 덕분에 감사를 예정보다 이틀 일찍 마쳤어요.",
+        "context": "업무 성과 / 보고"
+      },
+      {
+        "en": "Our flight landed fifteen minutes ahead of schedule.",
+        "ko": "우리 비행기가 예정보다 15분 일찍 착륙했어요.",
+        "context": "출장 / 여행"
+      },
+      {
+        "en": "Finishing ahead of schedule gives us extra time to double-check the numbers.",
+        "ko": "예정보다 일찍 끝내면 수치를 다시 확인할 여유 시간이 생겨요.",
+        "context": "프로젝트 / 품질 관리"
+      }
+    ]
+  },
+  {
+    "id": "time-010",
+    "english": "on the dot",
+    "ipa": "/ɑːn ðə dɑːt/",
+    "pos": "관용구 · Idiom",
+    "korean": "정각에, 딱 맞춰",
+    "nuance": "시각 뒤에 붙어 1분의 오차도 없이 정확히 그 시간에 시작하거나 도착한다는 점을 강조할 때 씁니다. 'sharp'와 비슷한 용법입니다.",
+    "sentences": [
+      {
+        "en": "The presentation starts at 9 a.m. on the dot, so please log in a few minutes early.",
+        "ko": "발표가 오전 9시 정각에 시작하니 몇 분 일찍 접속해 주세요.",
+        "context": "화상 회의 / 안내"
+      },
+      {
+        "en": "She arrives at the office at 8:30 on the dot every single morning.",
+        "ko": "그녀는 매일 아침 8시 30분 정각에 사무실에 도착해요.",
+        "context": "직장 / 출근 습관"
+      },
+      {
+        "en": "Our bus pulled up at noon on the dot.",
+        "ko": "우리 버스가 정오 정각에 딱 맞춰 도착했어요.",
+        "context": "일상 / 교통"
+      }
+    ]
+  },
+  {
+    "id": "time-011",
+    "english": "running late",
+    "ipa": "/ˈrʌnɪŋ leɪt/",
+    "pos": "동사구 · Verb Phrase",
+    "korean": "(약속·일정에) 늦고 있는",
+    "nuance": "단순히 'I'm late'보다 지금 이동 중이거나 앞선 일정이 길어져 조금 늦어지고 있다는 진행형의 자연스러운 뉘앙스를 줍니다.",
+    "sentences": [
+      {
+        "en": "Hey, I'm running about ten minutes late—traffic is backed up on the bridge.",
+        "ko": "저 10분 정도 늦을 것 같아요. 다리 위에서 차가 많이 막히네요.",
+        "context": "약속 / 지각 연락"
+      },
+      {
+        "en": "The doctor is running a bit late today, so there's a short wait.",
+        "ko": "오늘 의사 선생님 진료가 조금 밀려서 잠깐 대기하셔야 해요.",
+        "context": "병원 / 일상"
+      },
+      {
+        "en": "Sorry I'm running late; my previous call ran over.",
+        "ko": "늦어서 죄송합니다. 앞선 통화가 길어졌어요.",
+        "context": "비즈니스 / 회의"
+      }
+    ]
+  },
+  {
+    "id": "time-012",
+    "english": "hard stop",
+    "ipa": "/hɑːrd stɑːp/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "반드시 끝내야 하는 시각 (절대 마감 시간)",
+    "nuance": "다음 일정 때문에 1분도 더 연장할 수 없는 종료 시각을 미리 공지할 때 쓰는 미국 직장인 필수 표현입니다.",
+    "sentences": [
+      {
+        "en": "Just a heads-up, I have a hard stop at 3 p.m. for a client call.",
+        "ko": "미리 말씀드리는데, 클라이언트 통화 때문에 3시에는 무조건 끝내야 해요.",
+        "context": "회의 / 시간 안내"
+      },
+      {
+        "en": "Since several of us have a hard stop at noon, let's tackle the top priorities first.",
+        "ko": "정오에 꼭 나가야 하는 분들이 여럿 계시니 가장 중요한 안건부터 다루죠.",
+        "context": "미팅 진행 / 협업"
+      },
+      {
+        "en": "We're approaching my hard stop, so let's follow up over Slack.",
+        "ko": "제가 나가야 할 시간이 다 돼서 나머지는 슬랙으로 이어가죠.",
+        "context": "회의 종료 / 원격 근무"
+      }
+    ]
+  },
+  {
+    "id": "time-013",
+    "english": "tentative",
+    "ipa": "/ˈtentətɪv/",
+    "pos": "형용사 · Adjective",
+    "korean": "잠정적인, 확정되지 않은",
+    "nuance": "일정, 계획, 날짜가 아직 최종 확정 전이라 바뀔 수 있음을 정중하고 명확하게 전달할 때 씁니다.",
+    "sentences": [
+      {
+        "en": "Here's a tentative schedule for the workshop—feel free to suggest changes.",
+        "ko": "워크숍 잠정 일정표입니다. 수정 의견 있으면 편하게 말씀해 주세요.",
+        "context": "행사 기획 / 이메일"
+      },
+      {
+        "en": "We have a tentative launch date of October 15, pending QA approval.",
+        "ko": "QA 승인에 따라 달라질 수 있지만, 잠정 출시일은 10월 15일입니다.",
+        "context": "프로젝트 / 출시 일정"
+      },
+      {
+        "en": "My travel plans are still tentative, so I haven't booked the hotel yet.",
+        "ko": "출장 일정이 아직 미정이라 호텔을 예약하지 않았어요.",
+        "context": "출장 / 계획"
+      }
+    ]
+  },
+  {
+    "id": "time-014",
+    "english": "time-sensitive",
+    "ipa": "/ˈtaɪm ˈsensətɪv/",
+    "pos": "형용사 · Adjective",
+    "korean": "시간에 민감한, 시급한",
+    "nuance": "제때 처리하지 않으면 기회나 효력을 잃는 급한 업무·문서·정보를 정중하게 강조할 때 'urgent' 대신 자주 쓰입니다.",
+    "sentences": [
+      {
+        "en": "This contract is time-sensitive, so we need legal sign-off by 5 p.m.",
+        "ko": "이 계약서는 시급한 건이라 오후 5시까지 법무팀 승인이 필요합니다.",
+        "context": "계약 / 업무 요청"
+      },
+      {
+        "en": "Please mark time-sensitive emails clearly in the subject line.",
+        "ko": "시급한 이메일은 제목에 명확히 표시해 주세요.",
+        "context": "이메일 매너 / 직장"
+      },
+      {
+        "en": "I'm prioritizing the time-sensitive tasks first and leaving admin work for later.",
+        "ko": "시급한 업무부터 처리하고 행정 업무는 나중으로 미루고 있어요.",
+        "context": "업무 우선순위 / 시간 관리"
+      }
+    ]
+  },
+  {
+    "id": "time-015",
+    "english": "short notice",
+    "ipa": "/ʃɔːrt ˈnoʊtɪs/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "촉박한 통보, 갑작스러운 연락",
+    "nuance": "'on short notice' 또는 'at such short notice' 형태로, 충분한 사전 예고 없이 급하게 요청하거나 변경할 때 사과나 양해를 구하며 씁니다.",
+    "sentences": [
+      {
+        "en": "Thanks for making time to meet on such short notice.",
+        "ko": "이렇게 갑작스럽게 연락드렸는데 시간 내주셔서 감사합니다.",
+        "context": "비즈니스 / 감사 인사"
+      },
+      {
+        "en": "Sorry for the short notice, but I have to reschedule our 2 p.m. sync.",
+        "ko": "급하게 연락드려 죄송하지만 오후 2시 회의를 다시 잡아야 할 것 같아요.",
+        "context": "일정 변경 / 사과"
+      },
+      {
+        "en": "It's tough to find a good venue on short notice during the holidays.",
+        "ko": "연휴 기간에는 급하게 좋은 장소를 구하기가 어려워요.",
+        "context": "행사 / 일상"
+      }
+    ]
+  },
+  {
+    "id": "time-016",
+    "english": "in the nick of time",
+    "ipa": "/ɪn ðə nɪk əv taɪm/",
+    "pos": "관용구 · Idiom",
+    "korean": "간발의 차로, 딱 제때에",
+    "nuance": "조금만 늦었으면 큰일 날 뻔한 상황에서 아슬아슬하게 제시간에 맞췄을 때 안도감과 함께 쓰는 관용 표현입니다.",
+    "sentences": [
+      {
+        "en": "We reached the boarding gate in the nick of time before they closed the doors.",
+        "ko": "탑승구 문이 닫히기 직전에 간발의 차로 도착했어요.",
+        "context": "공항 / 출장"
+      },
+      {
+        "en": "The patch went live in the nick of time, just before peak traffic hit.",
+        "ko": "트래픽이 몰리기 직전에 패치가 딱 제때 배포됐어요.",
+        "context": "IT / 운영"
+      },
+      {
+        "en": "You called in the nick of time—I was just about to send out the old file.",
+        "ko": "딱 제때 전화해 주셨어요. 하마터면 예전 파일을 보낼 뻔했거든요.",
+        "context": "직장 / 실수 방지"
+      }
+    ]
+  },
+  {
+    "id": "time-017",
+    "english": "make time for",
+    "ipa": "/meɪk taɪm fɔːr/",
+    "pos": "동사구 · Verb Phrase",
+    "korean": "~을 위해 (일부러) 시간을 내다",
+    "nuance": "시간이 남아서가 아니라 바쁜 와중에도 중요하게 생각해서 의도적으로 시간을 낸다는 긍정적·배려의 뉘앙스를 담습니다.",
+    "sentences": [
+      {
+        "en": "No matter how busy work gets, I try to make time for a thirty-minute walk.",
+        "ko": "일이 아무리 바빠도 30분 산책할 시간은 일부러 내려고 해요.",
+        "context": "건강 / 루틴"
+      },
+      {
+        "en": "I really appreciate you making time for me this week.",
+        "ko": "이번 주에 저를 위해 시간 내주셔서 정말 감사해요.",
+        "context": "비즈니스 / 감사"
+      },
+      {
+        "en": "We need to make time for strategic planning instead of just putting out fires.",
+        "ko": "급한 불만 끄지 말고 전략을 세울 시간을 따로 내야 해요.",
+        "context": "경영 / 업무 관리"
+      }
+    ]
+  },
+  {
+    "id": "time-018",
+    "english": "squeeze in",
+    "ipa": "/skwiːz ɪn/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "(바쁜 일정 사이에) 겨우 끼워 넣다",
+    "nuance": "꽉 찬 스케줄 사이로 짧은 회의나 개인 용무를 간신히 짬을 내어 집어넣을 때 매우 자연스럽게 쓰입니다.",
+    "sentences": [
+      {
+        "en": "My afternoon is packed, but I can probably squeeze in a fifteen-minute call at 4.",
+        "ko": "오후 일정이 꽉 찼지만 4시에 15분 정도 통화는 겨우 끼워 넣을 수 있을 것 같아요.",
+        "context": "일정 조율 / 직장"
+      },
+      {
+        "en": "I managed to squeeze in a quick workout before heading to the office.",
+        "ko": "출근하기 전에 짬을 내서 짧게 운동을 했어요.",
+        "context": "아침 루틴 / 일상"
+      },
+      {
+        "en": "Could the dentist squeeze me in sometime tomorrow morning?",
+        "ko": "치과에서 내일 오전 중에 제 예약을 어떻게 좀 끼워 넣어 주실 수 있을까요?",
+        "context": "예약 / 일상"
+      }
+    ]
+  },
+  {
+    "id": "time-019",
+    "english": "free up",
+    "ipa": "/friː ʌp/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "(시간·일정을) 비우다, 확보하다",
+    "nuance": "기존 일정을 조정하거나 자동화·위임 등을 통해 쓸 수 있는 여유 시간을 만들어 낼 때 사용합니다.",
+    "sentences": [
+      {
+        "en": "Automating the weekly report freed up almost four hours every Friday.",
+        "ko": "주간 보고서를 자동화했더니 매주 금요일 거의 4시간의 여유가 생겼어요.",
+        "context": "업무 효율 / 시간 관리"
+      },
+      {
+        "en": "Let me see if I can free up some time on Thursday afternoon.",
+        "ko": "목요일 오후에 시간을 좀 비울 수 있는지 확인해 볼게요.",
+        "context": "미팅 / 일정 조율"
+      },
+      {
+        "en": "I canceled a non-essential meeting to free up my morning for deep work.",
+        "ko": "집중 업무에 오전을 쓰려고 필수가 아닌 회의 하나를 취소했어요.",
+        "context": "집중 근무 / 생산성"
+      }
+    ]
+  },
+  {
+    "id": "time-020",
+    "english": "double-book",
+    "ipa": "/ˌdʌbəl ˈbʊk/",
+    "pos": "동사 · Verb",
+    "korean": "(같은 시간에) 이중 예약하다, 일정을 겹치게 잡다",
+    "nuance": "캘린더에 같은 시간대로 두 개의 약속이나 회의가 겹쳐 버렸을 때 주로 수동태('I'm double-booked')로 많이 씁니다.",
+    "sentences": [
+      {
+        "en": "Oops, I accidentally double-booked myself at 2 p.m. today.",
+        "ko": "아이고, 실수로 오늘 오후 2시에 일정을 두 개 겹치게 잡았네요.",
+        "context": "캘린더 실수 / 직장"
+      },
+      {
+        "en": "I'm double-booked for that slot—could we move it to 3:30 instead?",
+        "ko": "그 시간대에 일정이 겹쳐서요. 대신 3시 30분으로 옮길 수 있을까요?",
+        "context": "일정 조율 / 이메일"
+      },
+      {
+        "en": "The hotel double-booked our conference room, so we had to relocate.",
+        "ko": "호텔에서 우리 회의실을 이중 예약하는 바람에 장소를 옮겨야 했어요.",
+        "context": "출장 / 행사"
+      }
+    ]
+  },
+  {
+    "id": "time-021",
+    "english": "reschedule",
+    "ipa": "/ˌriːˈskedʒuːl/",
+    "pos": "동사 · Verb",
+    "korean": "일정을 변경하다, 다시 잡다",
+    "nuance": "약속이나 회의를 취소하는 게 아니라 다른 날짜·시간으로 옮길 때 가장 표준적이고 정중하게 쓰는 동사입니다.",
+    "sentences": [
+      {
+        "en": "Would it be possible to reschedule our interview for next Monday?",
+        "ko": "면접 일정을 다음 주 월요일로 변경할 수 있을까요?",
+        "context": "면접 / 정중한 요청"
+      },
+      {
+        "en": "I need to reschedule my dental appointment because of a business trip.",
+        "ko": "출장 때문에 치과 예약을 다시 잡아야 해요.",
+        "context": "개인 일정 / 일상"
+      },
+      {
+        "en": "Let's reschedule once everyone's calendars are updated.",
+        "ko": "다들 캘린더를 업데이트하면 일정을 다시 잡도록 하죠.",
+        "context": "팀 협업 / 일정"
+      }
+    ]
+  },
+  {
+    "id": "time-022",
+    "english": "turnaround time",
+    "ipa": "/ˈtɜːrnəraʊnd taɪm/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "처리 소요 시간, 회신·완성까지 걸리는 시간",
+    "nuance": "요청을 접수한 시점부터 결과물을 납품하거나 회신하기까지 걸리는 전체 기간을 뜻하는 핵심 비즈니스 용어입니다.",
+    "sentences": [
+      {
+        "en": "What's your typical turnaround time for translating a ten-page document?",
+        "ko": "10페이지 분량 문서를 번역하는 데 보통 소요 시간이 얼마나 걸리나요?",
+        "context": "외주 / 견적 문의"
+      },
+      {
+        "en": "We promised the client a 24-hour turnaround time on all support tickets.",
+        "ko": "우리는 고객사에 모든 문의 건을 24시간 내에 처리해 주기로 약속했어요.",
+        "context": "고객 지원 / 서비스"
+      },
+      {
+        "en": "The lab offered a faster turnaround time for an extra fee.",
+        "ko": "그 검사실은 추가 비용을 내면 더 빠른 결과 처리 시간을 제공했어요.",
+        "context": "서비스 / 일상"
+      }
+    ]
+  },
+  {
+    "id": "time-023",
+    "english": "lead time",
+    "ipa": "/liːd taɪm/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "리드 타임, 사전 준비·조달 기간",
+    "nuance": "주문·착수부터 실제 배송이나 행사 시작까지 미리 확보해야 하는 준비 기간을 뜻합니다. 'turnaround time'과 달리 사전 여유 기간에 초점이 있습니다.",
+    "sentences": [
+      {
+        "en": "Please give the design team at least a week of lead time for campaign assets.",
+        "ko": "캠페인 디자인 시안은 디자인 팀에 최소 일주일 전에 미리 요청해 주세요.",
+        "context": "협업 / 요청 기한"
+      },
+      {
+        "en": "Lead times for custom hardware have stretched to six weeks.",
+        "ko": "맞춤형 하드웨어 조달 기간이 6주까지 늘어났어요.",
+        "context": "공급망 / 제조"
+      },
+      {
+        "en": "With enough lead time, we can book much cheaper flights.",
+        "ko": "미리 여유를 두고 준비하면 훨씬 저렴한 항공권을 예약할 수 있어요.",
+        "context": "출장 / 계획"
+      }
+    ]
+  },
+  {
+    "id": "time-024",
+    "english": "buffer",
+    "ipa": "/ˈbʌfər/",
+    "pos": "명사 · Noun",
+    "korean": "여유 시간, 완충 기간",
+    "nuance": "예상치 못한 지연이나 변수에 대비해 일정이나 마감 사이에 미리 넣어 두는 안전 여유 시간을 말합니다.",
+    "sentences": [
+      {
+        "en": "Always build a fifteen-minute buffer between client meetings.",
+        "ko": "클라이언트 미팅 사이에는 항상 15분 정도 여유 시간을 두세요.",
+        "context": "일정 관리 / 팁"
+      },
+      {
+        "en": "We added a three-day buffer to the timeline just in case QA finds bugs.",
+        "ko": "QA에서 버그가 나올 경우를 대비해 일정에 사흘의 완충 기간을 넣었어요.",
+        "context": "프로젝트 / 리스크 관리"
+      },
+      {
+        "en": "Leaving home with a ten-minute buffer makes my morning commute way less stressful.",
+        "ko": "10분 여유를 두고 집을 나서면 아침 출근길 스트레스가 훨씬 줄어들어요.",
+        "context": "출근 / 일상"
+      }
+    ]
+  },
+  {
+    "id": "time-025",
+    "english": "bandwidth",
+    "ipa": "/ˈbændwɪdθ/",
+    "pos": "명사 · Noun",
+    "korean": "(시간·에너지의) 여력, 여유",
+    "nuance": "원래 통신 대역폭을 뜻하지만, 직장 영어에서는 새 업무를 더 맡을 수 있는 시간적·정신적 여유가 있는지 말할 때 매우 흔히 씁니다.",
+    "sentences": [
+      {
+        "en": "I'd love to help, but I just don't have the bandwidth to take on another project right now.",
+        "ko": "도와드리고 싶지만 지금은 다른 프로젝트를 더 맡을 여력이 도저히 안 돼요.",
+        "context": "업무 거절 / 직장"
+      },
+      {
+        "en": "Do you have the bandwidth to review this draft before Friday?",
+        "ko": "금요일 전까지 이 초안을 검토해 주실 여유가 되실까요?",
+        "context": "협업 / 업무 요청"
+      },
+      {
+        "en": "Once the Q2 report is done, I'll have more bandwidth for mentoring.",
+        "ko": "2분기 보고서가 끝나면 멘토링에 쓸 여력이 좀 더 생길 거예요.",
+        "context": "일정 계획 / 팀"
+      }
+    ]
+  },
+  {
+    "id": "time-026",
+    "english": "swamped",
+    "ipa": "/swɑːmpt/",
+    "pos": "형용사 · Adjective",
+    "korean": "일에 파묻힌, 눈코 뜰 새 없이 바쁜",
+    "nuance": "'very busy'보다 훨씬 생생하고 구어적인 표현으로, 처리할 일이나 이메일이 밀려들어 감당하기 힘들 정도로 바쁜 상태를 나타냅니다.",
+    "sentences": [
+      {
+        "en": "Sorry for the late reply—I've been completely swamped all week.",
+        "ko": "답장이 늦어서 죄송해요. 이번 주 내내 정신없이 바빴거든요.",
+        "context": "이메일 / 지연 회신"
+      },
+      {
+        "en": "Our customer service team gets swamped right after a major sale.",
+        "ko": "대규모 세일 직후에는 고객지원팀이 문의로 폭주해요.",
+        "context": "운영 / 바쁜 시즌"
+      },
+      {
+        "en": "Let's grab lunch next week when you're not as swamped.",
+        "ko": "덜 바빠지시면 다음 주에 점심 같이해요.",
+        "context": "동료 / 약속"
+      }
+    ]
+  },
+  {
+    "id": "time-027",
+    "english": "spread thin",
+    "ipa": "/spred θɪn/",
+    "pos": "관용구 · Idiom",
+    "korean": "할 일이 너무 많아 분산된, 과부하 걸린",
+    "nuance": "빵에 버터를 너무 얇게 펴 바르듯, 제한된 시간과 인력을 너무 많은 일에 동시에 써서 어느 것에도 집중하기 힘든 상태를 뜻합니다.",
+    "sentences": [
+      {
+        "en": "With three people on vacation, the rest of the team is really spread thin.",
+        "ko": "세 명이 휴가를 가면서 남은 팀원들이 업무 과부하에 걸렸어요.",
+        "context": "팀 운영 / 인력 부족"
+      },
+      {
+        "en": "I feel like I'm spreading myself too thin across too many side projects.",
+        "ko": "사이드 프로젝트를 너무 많이 벌려 놓아서 에너지가 분산되는 느낌이에요.",
+        "context": "자기 관리 / 번아웃"
+      },
+      {
+        "en": "If we take on another client right now, we'll be stretched way too thin.",
+        "ko": "지금 고객사를 하나 더 받으면 우리가 감당하기 어려울 정도로 벅차질 거예요.",
+        "context": "비즈니스 / 리소스"
+      }
+    ]
+  },
+  {
+    "id": "time-028",
+    "english": "around the clock",
+    "ipa": "/əˈraʊnd ðə klɑːk/",
+    "pos": "관용구 · Idiom",
+    "korean": "24시간 내내, 밤낮없이",
+    "nuance": "시계 바늘이 한 바퀴 계속 돌듯, 쉬지 않고 하루 종일 이어지는 작업·운영·지원 체제를 강조할 때 씁니다.",
+    "sentences": [
+      {
+        "en": "Engineers worked around the clock to restore the server after the outage.",
+        "ko": "장애 이후 서버를 복구하려고 엔지니어들이 밤낮없이 매달렸어요.",
+        "context": "장애 대응 / IT"
+      },
+      {
+        "en": "Our global support desk operates around the clock in three time zones.",
+        "ko": "저희 글로벌 지원팀은 세 개 시간대에 걸쳐 24시간 운영됩니다.",
+        "context": "글로벌 비즈니스 / 운영"
+      },
+      {
+        "en": "You can't work around the clock without burning out eventually.",
+        "ko": "밤낮없이 일하다 보면 결국 번아웃이 올 수밖에 없어요.",
+        "context": "워라밸 / 조언"
+      }
+    ]
+  },
+  {
+    "id": "time-029",
+    "english": "day in, day out",
+    "ipa": "/deɪ ɪn deɪ aʊt/",
+    "pos": "관용구 · Idiom",
+    "korean": "하루도 빠짐없이, 매일 똑같이",
+    "nuance": "변화나 쉼 없이 매일 꾸준히(때로는 지루하게) 반복되는 일상이나 노력을 강조할 때 씁니다.",
+    "sentences": [
+      {
+        "en": "Doing the same data entry day in, day out was starting to wear me down.",
+        "ko": "매일 똑같은 데이터 입력 작업을 반복하다 보니 점점 지쳐 갔어요.",
+        "context": "직장 / 반복 업무"
+      },
+      {
+        "en": "Fluency comes from practicing a little bit day in, day out.",
+        "ko": "유창함은 하루도 빠짐없이 조금씩 연습하는 데서 나와요.",
+        "context": "학습 / 습관"
+      },
+      {
+        "en": "She's been commuting two hours each way day in, day out for five years.",
+        "ko": "그녀는 5년째 하루도 빠짐없이 편도 두 시간씩 출퇴근하고 있어요.",
+        "context": "출퇴근 / 일상"
+      }
+    ]
+  },
+  {
+    "id": "time-030",
+    "english": "every now and then",
+    "ipa": "/ˈevri naʊ ənd ðen/",
+    "pos": "관용구 · Idiom",
+    "korean": "가끔씩, 이따금",
+    "nuance": "'sometimes'보다 훨씬 자연스러운 회화 표현으로, 자주 일어나진 않지만 이따금씩 생기는 일을 말할 때 씁니다. 'every now and again'도 같습니다.",
+    "sentences": [
+      {
+        "en": "I mostly cook at home, though I treat myself to takeout every now and then.",
+        "ko": "대부분 집에서 요리해 먹지만, 가끔씩은 배달 음식으로 기분을 내요.",
+        "context": "일상 / 식습관"
+      },
+      {
+        "en": "Every now and then, the app freezes and needs a quick restart.",
+        "ko": "가끔씩 앱이 멈춰서 잠깐 재시작해야 할 때가 있어요.",
+        "context": "버그 / 업무"
+      },
+      {
+        "en": "We still grab drinks every now and then even though we left the company.",
+        "ko": "퇴사한 뒤에도 가끔씩 만나서 술 한잔해요.",
+        "context": "인간관계 / 일상"
+      }
+    ]
+  },
+  {
+    "id": "time-031",
+    "english": "once in a blue moon",
+    "ipa": "/wʌns ɪn ə bluː muːn/",
+    "pos": "관용구 · Idiom",
+    "korean": "아주 드물게, 가뭄에 콩 나듯",
+    "nuance": "'rarely'보다 훨씬 생동감 있게 극히 드문 빈도를 표현할 때 쓰는 관용구입니다.",
+    "sentences": [
+      {
+        "en": "He lives abroad now, so we only see each other once in a blue moon.",
+        "ko": "그가 지금은 해외에 살아서 정말 어쩌다 한 번씩밖에 못 봐요.",
+        "context": "인간관계 / 안부"
+      },
+      {
+        "en": "Once in a blue moon, I get to leave the office before 5 p.m.",
+        "ko": "정말 가뭄에 콩 나듯 오후 5시 전에 퇴근할 때가 있어요.",
+        "context": "직장 / 퇴근"
+      },
+      {
+        "en": "I don't really watch TV—maybe once in a blue moon on weekends.",
+        "ko": "TV는 거의 안 봐요. 주말에 아주 가끔 볼까 말까 해요.",
+        "context": "취미 / 일상"
+      }
+    ]
+  },
+  {
+    "id": "time-032",
+    "english": "biweekly",
+    "ipa": "/baɪˈwiːkli/",
+    "pos": "형용사 · Adjective",
+    "korean": "격주의 (2주마다의)",
+    "nuance": "실무에서는 보통 '2주에 한 번(every two weeks)' 의미로 쓰이지만, 문맥에 따라 '주 2회'로 오해될 수 있어 중요한 일정엔 'every two weeks'를 덧붙이기도 합니다.",
+    "sentences": [
+      {
+        "en": "We hold a biweekly all-hands meeting every other Wednesday.",
+        "ko": "우리는 격주 수요일마다 전사 회의를 열어요.",
+        "context": "정기 회의 / 직장"
+      },
+      {
+        "en": "Most companies in the US pay employees on a biweekly basis.",
+        "ko": "미국의 많은 회사들은 직원들에게 격주로 급여를 지급해요.",
+        "context": "급여 / 비즈니스"
+      },
+      {
+        "en": "Let's switch our weekly check-in to a biweekly cadence now that things are stable.",
+        "ko": "이제 상황이 안정됐으니 주간 점검 회의를 격주로 바꾸죠.",
+        "context": "일정 조정 / 협업"
+      }
+    ]
+  },
+  {
+    "id": "time-033",
+    "english": "punctual",
+    "ipa": "/ˈpʌŋktʃuəl/",
+    "pos": "형용사 · Adjective",
+    "korean": "시간을 잘 지키는, 시간 엄수하는",
+    "nuance": "단순히 제시간에 도착한다는 뜻을 넘어, 약속 시간을 철저히 지키는 성실한 태도나 평판을 말할 때 쓰는 격식 있는 형용사입니다.",
+    "sentences": [
+      {
+        "en": "Clients really value how punctual and prepared our team always is.",
+        "ko": "고객사들은 우리 팀이 늘 시간을 엄수하고 철저히 준비해 오는 점을 높이 평가해요.",
+        "context": "비즈니스 / 평판"
+      },
+      {
+        "en": "I try to be punctual for interviews because first impressions matter.",
+        "ko": "첫인상이 중요해서 면접에는 꼭 시간을 엄수하려고 해요.",
+        "context": "면접 / 매너"
+      },
+      {
+        "en": "The high-speed rail here is remarkably punctual.",
+        "ko": "이곳 고속철도는 놀라울 정도로 정시 운행을 잘해요.",
+        "context": "출장 / 교통"
+      }
+    ]
+  },
+  {
+    "id": "time-034",
+    "english": "overdue",
+    "ipa": "/ˌoʊvərˈduː/",
+    "pos": "형용사 · Adjective",
+    "korean": "기한이 지난, 연체된, 진작 했어야 할",
+    "nuance": "청구서·반납·보고서 마감일이 지났을 때뿐 아니라 'long overdue' 형태로 오랫동안 미뤄 왔던 만남이나 개편을 말할 때도 자주 씁니다.",
+    "sentences": [
+      {
+        "en": "Two client invoices are already ten days overdue.",
+        "ko": "고객사 청구서 두 건이 이미 결제 기한을 열흘이나 넘겼어요.",
+        "context": "재무 / 정산"
+      },
+      {
+        "en": "A catch-up dinner with you is long overdue—let's pick a date!",
+        "ko": "우리 만나서 저녁 먹기로 한 지 너무 오래됐어요. 날짜 좀 잡아요!",
+        "context": "약속 / 지인"
+      },
+      {
+        "en": "This software upgrade is way overdue; the old system keeps crashing.",
+        "ko": "이 소프트웨어 업그레이드는 진작 했어야 해요. 구버전이 계속 멈추네요.",
+        "context": "IT / 업무 개선"
+      }
+    ]
+  },
+  {
+    "id": "time-035",
+    "english": "procrastinate",
+    "ipa": "/prəˈkræstɪneɪt/",
+    "pos": "동사 · Verb",
+    "korean": "(할 일을) 꾸물거리며 미루다",
+    "nuance": "일정상 어쩔 수 없이 연기하는 'postpone'과 달리, 귀찮거나 부담스러워서 해야 할 일을 자꾸 미루는 습관적 행동을 뜻합니다.",
+    "sentences": [
+      {
+        "en": "I always procrastinate on expense reports until the very last day of the month.",
+        "ko": "저는 경비 정산 보고서를 늘 월말 마지막 날까지 미루게 되더라고요.",
+        "context": "직장 / 업무 습관"
+      },
+      {
+        "en": "Breaking a big task into small steps keeps me from procrastinating.",
+        "ko": "큰 업무를 작은 단계로 쪼개면 미루지 않게 돼요.",
+        "context": "생산성 / 시간 관리"
+      },
+      {
+        "en": "Stop procrastinating and just send that email already.",
+        "ko": "그만 꾸물거리고 그 이메일 얼른 보내버려요.",
+        "context": "동료 / 일상"
+      }
+    ]
+  },
+  {
+    "id": "time-036",
+    "english": "pace oneself",
+    "ipa": "/peɪs wʌnˈself/",
+    "pos": "동사구 · Verb Phrase",
+    "korean": "속도를 조절하다, 페이스를 유지하다",
+    "nuance": "처음부터 무리해서 지치지 않도록 긴 프로젝트나 발표, 운동 등에서 체력과 시간 배분을 현명하게 조절할 때 씁니다.",
+    "sentences": [
+      {
+        "en": "It's a six-month project, so make sure you pace yourself instead of burning out in week one.",
+        "ko": "6개월짜리 프로젝트니까 첫 주부터 지치지 말고 페이스를 잘 조절하세요.",
+        "context": "프로젝트 / 조언"
+      },
+      {
+        "en": "I need to pace myself during the presentation so I don't run out of time on the last slides.",
+        "ko": "마지막 슬라이드에서 시간이 부족하지 않도록 발표 속도를 잘 조절해야 해요.",
+        "context": "발표 / 시간 배분"
+      },
+      {
+        "en": "He paced himself well throughout the marathon and finished strong.",
+        "ko": "그는 마라톤 내내 페이스를 잘 유지해서 마지막까지 힘차게 완주했어요.",
+        "context": "운동 / 일상"
+      }
+    ]
+  },
+  {
+    "id": "time-037",
+    "english": "call it a day",
+    "ipa": "/kɔːl ɪt ə deɪ/",
+    "pos": "관용구 · Idiom",
+    "korean": "오늘 일과를 마무리하다, 이만 퇴근하다",
+    "nuance": "하루 업무나 공부를 충분히 했으니 이만 접고 쉬자는 자연스러운 표현입니다. 저녁 늦게는 'call it a night'라고도 합니다.",
+    "sentences": [
+      {
+        "en": "We've made great progress today—why don't we call it a day?",
+        "ko": "오늘 진척이 아주 좋네요. 이만 마무리하고 퇴근할까요?",
+        "context": "퇴근 / 팀 협업"
+      },
+      {
+        "en": "My eyes are starting to blur, so I'm going to call it a day and finish this tomorrow.",
+        "ko": "눈이 침침해지기 시작해서 오늘은 여기까지 하고 내일 마저 끝내려고요.",
+        "context": "업무 마무리 / 일상"
+      },
+      {
+        "en": "Let's wrap up this last bug fix and then call it a day.",
+        "ko": "이 마지막 버그 수정만 끝내고 오늘은 퇴근합시다.",
+        "context": "개발 / 야근"
+      }
+    ]
+  },
+  {
+    "id": "time-038",
+    "english": "for the time being",
+    "ipa": "/fɔːr ðə taɪm ˈbiːɪŋ/",
+    "pos": "관용구 · Idiom",
+    "korean": "당분간은, 우선은",
+    "nuance": "영구적인 결정이 아니라 상황이 바뀌거나 정식 대안이 나올 때까지 임시로 유지한다는 뜻을 정중하고 자연스럽게 전달합니다.",
+    "sentences": [
+      {
+        "en": "For the time being, let's stick to the current workflow until the new tool rolls out.",
+        "ko": "새 툴이 도입될 때까지 당분간은 현재 업무 방식을 유지합시다.",
+        "context": "업무 프로세스 / 회의"
+      },
+      {
+        "en": "I'm working from home for the time being while the office is being renovated.",
+        "ko": "사무실 리모델링 중이라 당분간은 재택근무를 하고 있어요.",
+        "context": "근무 형태 / 직장"
+      },
+      {
+        "en": "We've paused hiring for that role for the time being.",
+        "ko": "해당 포지션 채용은 당분간 보류한 상태입니다.",
+        "context": "채용 / 비즈니스"
+      }
+    ]
+  },
+  {
+    "id": "time-039",
+    "english": "in the long run",
+    "ipa": "/ɪn ðə lɔːŋ rʌn/",
+    "pos": "관용구 · Idiom",
+    "korean": "장기적으로 보면, 결국에는",
+    "nuance": "당장은 시간이나 비용이 더 들더라도 먼 미래를 내다보면 더 이득이거나 큰 영향을 미친다는 관점을 제시할 때 씁니다.",
+    "sentences": [
+      {
+        "en": "Investing time in proper documentation will save us dozens of hours in the long run.",
+        "ko": "문서화에 시간을 투자해 두면 장기적으로 수십 시간을 아끼게 될 거예요.",
+        "context": "업무 효율 / 협업"
+      },
+      {
+        "en": "Cutting corners now might meet the deadline, but it'll hurt quality in the long run.",
+        "ko": "지금 대충 넘어가면 마감은 맞추겠지만 장기적으로는 품질에 해가 될 거예요.",
+        "context": "의사결정 / 프로젝트"
+      },
+      {
+        "en": "Getting enough sleep pays off in the long run, even during busy weeks.",
+        "ko": "바쁜 주에도 충분히 자는 게 장기적으로 보면 훨씬 남는 장사예요.",
+        "context": "건강 / 생활 습관"
+      }
+    ]
+  },
+  {
+    "id": "time-040",
+    "english": "play it by ear",
+    "ipa": "/pleɪ ɪt baɪ ɪər/",
+    "pos": "관용구 · Idiom",
+    "korean": "그때그때 상황에 맞춰 결정하다",
+    "nuance": "악보 없이 귀로 들으며 즉흥 연주하는 데서 유래해, 미리 빡빡하게 확정하지 않고 당일 분위기나 상황에 따라 유연하게 정하자는 표현입니다.",
+    "sentences": [
+      {
+        "en": "I'm not sure when my flight gets in, so let's play dinner by ear.",
+        "ko": "비행기가 언제 도착할지 확실치 않으니 저녁 약속은 그때 상황 보고 정해요.",
+        "context": "출장 / 유연한 약속"
+      },
+      {
+        "en": "The weather forecast looks unpredictable—let's just play it by ear this weekend.",
+        "ko": "일기 예보가 오락가락하니까 이번 주말 계획은 그때 봐서 정하죠.",
+        "context": "주말 / 일상"
+      },
+      {
+        "en": "We have a rough agenda, but we can play the second half of the workshop by ear.",
+        "ko": "대략적인 안건은 있지만 워크숍 후반부는 현장 분위기에 맞춰 진행할 수 있어요.",
+        "context": "워크숍 / 진행"
+      }
+    ]
+  }
+]

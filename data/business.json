@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "business-001",
+    "english": "touch base",
+    "ipa": "/tʌtʃ beɪs/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "간단히 연락하다, 진행 상황을 공유하다",
+    "nuance": "격식 없는 업무 상황에서 진행 상황을 짧게 확인하거나 다시 연락할 때 자주 씁니다. 한국어의 '잠깐 얘기 나누다 / 상황 공유드리다'와 비슷한 뉘앙스입니다.",
+    "sentences": [
+      {
+        "en": "Let's touch base early next week once the final numbers are in.",
+        "ko": "최종 수치가 나오면 다음 주 초에 간단히 상황 공유하시죠.",
+        "context": "비즈니스 / 미팅"
+      },
+      {
+        "en": "I just wanted to touch base and see if you need anything else from our team.",
+        "ko": "저희 팀에서 추가로 필요하신 게 있는지 확인차 연락드렸습니다.",
+        "context": "이메일 / 정중함"
+      },
+      {
+        "en": "Hey, let's touch base after lunch before the client call.",
+        "ko": "점심 먹고 고객사 콜 전에 잠깐 맞춰보자.",
+        "context": "동료 / 캐주얼"
+      }
+    ]
+  },
+  {
+    "id": "business-002",
+    "english": "on the same page",
+    "ipa": "/ɒn ðə seɪm peɪdʒ/",
+    "pos": "관용구 · Idiom",
+    "korean": "같은 이해를 공유하는, 의견이 일치하는",
+    "nuance": "팀원이나 파트너 간에 목표, 일정, 전제 조건을 동일하게 이해하고 있는지 확인할 때 필수적인 표현입니다.",
+    "sentences": [
+      {
+        "en": "Before we kick off the launch, let's make sure everyone is on the same page.",
+        "ko": "론칭을 시작하기 전에 모두가 같은 내용을 공유하고 있는지 확인합시다.",
+        "context": "비즈니스 / 미팅"
+      },
+      {
+        "en": "I'll send a quick recap email so we're all on the same page.",
+        "ko": "모두 내용을 동일하게 이해할 수 있도록 간단한 요약 이메일을 보내드리겠습니다.",
+        "context": "이메일 / 협업"
+      },
+      {
+        "en": "It sounds like marketing and engineering aren't quite on the same page yet.",
+        "ko": "마케팅 팀과 개발 팀의 의견이 아직 완전히 맞춰지지 않은 것 같네요.",
+        "context": "업무 / 조율"
+      }
+    ]
+  },
+  {
+    "id": "business-003",
+    "english": "circle back",
+    "ipa": "/ˈsɜːrkəl bæk/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "나중에 다시 논의하다, 추후 회신하다",
+    "nuance": "당장 결론을 내리기 어려운 안건을 일단 보류하고, 정보를 확인한 뒤 다시 돌아와 이야기하자는 정중한 표현입니다.",
+    "sentences": [
+      {
+        "en": "Let me check with legal and circle back to you by Thursday.",
+        "ko": "법무팀에 확인해 보고 목요일까지 다시 회신드리겠습니다.",
+        "context": "이메일 / 정중함"
+      },
+      {
+        "en": "That's a great question—let's circle back to it in the last ten minutes.",
+        "ko": "좋은 질문입니다. 회의 마지막 10분에 다시 다루도록 하죠.",
+        "context": "비즈니스 / 미팅"
+      },
+      {
+        "en": "I'm circling back on the proposal I sent over last Monday.",
+        "ko": "지난주 월요일에 보내드린 제안서 건으로 다시 연락드립니다.",
+        "context": "이메일 / 팔로업"
+      }
+    ]
+  },
+  {
+    "id": "business-004",
+    "english": "bandwidth",
+    "ipa": "/ˈbændwɪdθ/",
+    "pos": "명사 · Noun",
+    "korean": "업무 여력, 시간적·정신적 여유",
+    "nuance": "원래 통신 대역폭을 뜻하지만 비즈니스에서는 '새 일을 맡을 수 있는 여력'을 뜻합니다. 거절할 때 'I'm busy'보다 훨씬 전문적으로 들립니다.",
+    "sentences": [
+      {
+        "en": "I'd love to help, but I honestly don't have the bandwidth this week.",
+        "ko": "도와드리고 싶지만 솔직히 이번 주에는 업무 여력이 없습니다.",
+        "context": "업무 / 정중한 거절"
+      },
+      {
+        "en": "Does your team have enough bandwidth to take on one more pilot project?",
+        "ko": "귀 팀에 파일럿 프로젝트를 하나 더 맡을 여력이 있으신가요?",
+        "context": "비즈니스 / 리소스"
+      },
+      {
+        "en": "Once the audit wraps up, I'll have more bandwidth to focus on strategy.",
+        "ko": "감사가 마무리되면 전략 업무에 집중할 여유가 좀 더 생길 겁니다.",
+        "context": "업무 / 일정"
+      }
+    ]
+  },
+  {
+    "id": "business-005",
+    "english": "bottleneck",
+    "ipa": "/ˈbɒtlnek/",
+    "pos": "명사 · Noun",
+    "korean": "병목 현상, 진행을 막는 걸림돌",
+    "nuance": "전체 프로세스 중 속도를 늦추는 특정 단계나 승인 절차를 지칭할 때 씁니다. '병목'을 그대로 영어로 옮긴 핵심 어휘입니다.",
+    "sentences": [
+      {
+        "en": "Manual compliance checks have become our biggest bottleneck.",
+        "ko": "수동 컴플라이언스 검토가 가장 큰 병목이 되고 있습니다.",
+        "context": "비즈니스 / 보고"
+      },
+      {
+        "en": "Let's identify where the bottleneck is before adding more headcount.",
+        "ko": "인력을 더 충원하기 전에 어디가 병목인지부터 파악합시다.",
+        "context": "경영 / 전략"
+      },
+      {
+        "en": "Automating the approval flow cleared up the bottleneck immediately.",
+        "ko": "결재 흐름을 자동화하자 병목 현상이 즉시 해소되었습니다.",
+        "context": "업무 / 개선"
+      }
+    ]
+  },
+  {
+    "id": "business-006",
+    "english": "pushback",
+    "ipa": "/ˈpʊʃbæk/",
+    "pos": "명사 · Noun",
+    "korean": "반발, 이의 제기, 저항",
+    "nuance": "제안이나 정책에 대해 상대방이 반대 의견을 내거나 저항하는 반응을 말합니다. 'complaint'보다 객관적이고 비즈니스적인 표현입니다.",
+    "sentences": [
+      {
+        "en": "We expected some pushback from enterprise clients on the pricing change.",
+        "ko": "가격 변경에 대해 기업 고객들의 반발이 어느 정도 있을 것으로 예상했습니다.",
+        "context": "비즈니스 / 전략"
+      },
+      {
+        "en": "If we get pushback from the board, we'll have the data ready to back it up.",
+        "ko": "이사회에서 이의 제기가 나오면 뒷받침할 데이터를 준비해 두겠습니다.",
+        "context": "임원 보고 / 격식"
+      },
+      {
+        "en": "Surprisingly, there was almost no pushback during the town hall.",
+        "ko": "의외로 타운홀 미팅에서 반발이 거의 없었습니다.",
+        "context": "사내 / 공유"
+      }
+    ]
+  },
+  {
+    "id": "business-007",
+    "english": "ballpark figure",
+    "ipa": "/ˈbɔːlpɑːrk ˈfɪɡjər/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "대략적인 수치, 어림잡은 금액",
+    "nuance": "정확한 견적이 나오기 전에 대충 어느 정도 규모인지 물어보거나 제시할 때 씁니다. 'rough estimate'보다 대화체에서 매우 자연스럽습니다.",
+    "sentences": [
+      {
+        "en": "Could you give me a ballpark figure for the Q3 marketing budget?",
+        "ko": "3분기 마케팅 예산의 대략적인 규모를 알려주실 수 있나요?",
+        "context": "비즈니스 / 예산"
+      },
+      {
+        "en": "Just as a ballpark figure, we're looking at around $50,000.",
+        "ko": "대략적으로 어림잡아 5만 달러 선으로 보고 있습니다.",
+        "context": "협상 / 견적"
+      },
+      {
+        "en": "Even a ballpark figure would help us plan our timeline.",
+        "ko": "대략적인 수치만이라도 있으면 일정을 잡는 데 도움이 될 겁니다.",
+        "context": "이메일 / 요청"
+      }
+    ]
+  },
+  {
+    "id": "business-008",
+    "english": "align on",
+    "ipa": "/əˈlaɪn ɒn/",
+    "pos": "동사구 · Verb Phrase",
+    "korean": "~에 대해 의견을 맞추다, 합의하다",
+    "nuance": "'agree on'보다 여러 부서나 이해관계자의 방향성과 우선순위를 정렬한다는 느낌이 강한 현대 비즈니스 필수 동사입니다.",
+    "sentences": [
+      {
+        "en": "We need to align on our top three priorities before the quarter begins.",
+        "ko": "분기가 시작되기 전에 핵심 우선순위 3가지에 대해 합의를 맞춰야 합니다.",
+        "context": "비즈니스 / 기획"
+      },
+      {
+        "en": "Let's align on the key messaging before we brief the press.",
+        "ko": "언론 브리핑 전에 핵심 메시지의 방향을 먼저 맞춥시다.",
+        "context": "홍보 / 미팅"
+      },
+      {
+        "en": "Once leadership aligns on the roadmap, we can share it company-wide.",
+        "ko": "경영진이 로드맵에 합의하면 전사에 공유할 수 있습니다.",
+        "context": "임원 보고 / 전략"
+      }
+    ]
+  },
+  {
+    "id": "business-009",
+    "english": "take it offline",
+    "ipa": "/teɪk ɪt ˌɒfˈlaɪn/",
+    "pos": "관용구 · Idiom",
+    "korean": "(회의 밖에서) 별도로 논의하다",
+    "nuance": "회의 중 특정 소수만 관련된 세부 이슈로 길어질 때, 회의가 끝난 뒤 따로 이야기하자고 교통정리하는 표현입니다. 꼭 대면을 뜻하지 않고 슬랙·이메일 등 별도 채널 논의를 의미합니다.",
+    "sentences": [
+      {
+        "en": "In the interest of time, let's take this technical detail offline.",
+        "ko": "시간 관계상 이 기술적인 세부 사항은 회의 후에 따로 논의하시죠.",
+        "context": "비즈니스 / 미팅 진행"
+      },
+      {
+        "en": "Can we take this offline? I'll ping you right after the call.",
+        "ko": "이건 따로 이야기할까요? 콜 끝나자마자 메시지 드리겠습니다.",
+        "context": "화상회의 / 협업"
+      },
+      {
+        "en": "It's a sensitive staffing issue, so let's definitely take it offline.",
+        "ko": "민감한 인력 문제이니 반드시 별도로 논의합시다.",
+        "context": "관리자 / 비공개"
+      }
+    ]
+  },
+  {
+    "id": "business-010",
+    "english": "leverage",
+    "ipa": "/ˈlevərɪdʒ/",
+    "pos": "동사 · Verb",
+    "korean": "최대한 활용하다, 지렛대로 삼다",
+    "nuance": "단순히 'use'하는 것이 아니라 이미 가진 강점, 데이터, 네트워크를 전략적으로 활용해 더 큰 성과를 낸다는 뉘앙스입니다.",
+    "sentences": [
+      {
+        "en": "We should leverage our existing customer base to test the new feature.",
+        "ko": "신기능 테스트에 기존 고객 기반을 적극 활용해야 합니다.",
+        "context": "비즈니스 / 전략"
+      },
+      {
+        "en": "How can we leverage AI to cut down on repetitive reporting?",
+        "ko": "반복적인 보고 업무를 줄이기 위해 AI를 어떻게 활용할 수 있을까요?",
+        "context": "임원 회의 / 혁신"
+      },
+      {
+        "en": "She leveraged her industry contacts to close the partnership quickly.",
+        "ko": "그녀는 업계 인맥을 활용해 파트너십을 빠르게 성사시켰습니다.",
+        "context": "비즈니스 / 영업"
+      }
+    ]
+  },
+  {
+    "id": "business-011",
+    "english": "move the needle",
+    "ipa": "/muːv ðə ˈniːdl/",
+    "pos": "관용구 · Idiom",
+    "korean": "눈에 띄는 변화를 만들다, 실질적 성과를 내다",
+    "nuance": "계기판의 바늘이 움직일 정도로 확실하고 측정 가능한 임팩트를 낼 때 씁니다. '정말 효과가 있는 일인가?'를 따질 때 자주 등장합니다.",
+    "sentences": [
+      {
+        "en": "Small design tweaks are nice, but will they really move the needle on retention?",
+        "ko": "소소한 디자인 수정도 좋지만, 그게 리텐션에 실질적인 변화를 줄까요?",
+        "context": "제품 / 전략 회의"
+      },
+      {
+        "en": "Let's focus our budget on initiatives that actually move the needle.",
+        "ko": "실제로 성과를 만들어내는 과제에 예산을 집중합시다.",
+        "context": "경영 / 우선순위"
+      },
+      {
+        "en": "The referral campaign moved the needle more than any paid ad we ran.",
+        "ko": "추천인 캠페인이 그동안 집행한 어떤 유료 광고보다도 확실한 성과를 냈습니다.",
+        "context": "마케팅 / 성과 보고"
+      }
+    ]
+  },
+  {
+    "id": "business-012",
+    "english": "low-hanging fruit",
+    "ipa": "/ˌloʊ ˈhæŋɪŋ fruːt/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "손쉽게 얻을 수 있는 성과, 바로 실행 가능한 과제",
+    "nuance": "낮게 매달린 과일처럼 큰 비용이나 노력 없이 빠르게 성과를 낼 수 있는 우선 과제를 뜻합니다.",
+    "sentences": [
+      {
+        "en": "Fixing the broken checkout links is low-hanging fruit we can ship today.",
+        "ko": "깨진 결제 링크를 고치는 건 오늘 바로 배포할 수 있는 손쉬운 성과입니다.",
+        "context": "제품 / 실행"
+      },
+      {
+        "en": "We've already picked all the low-hanging fruit; now comes the harder work.",
+        "ko": "쉽게 낼 수 있는 성과는 이미 다 거뒀고, 이제부터가 진짜 어려운 작업입니다.",
+        "context": "전략 / 회고"
+      },
+      {
+        "en": "Let's start with the low-hanging fruit to build momentum for the team.",
+        "ko": "팀의 탄력을 붙이기 위해 빠르게 성과를 낼 수 있는 일부터 시작합시다.",
+        "context": "리더십 / 킥오프"
+      }
+    ]
+  },
+  {
+    "id": "business-013",
+    "english": "deliverable",
+    "ipa": "/dɪˈlɪvərəbl/",
+    "pos": "명사 · Noun",
+    "korean": "산출물, 납품 결과물",
+    "nuance": "프로젝트나 계약에서 기한 내에 완성해 넘겨야 하는 구체적인 결과물(문서, 디자인, 코드 등)을 말합니다. 주로 복수형 deliverables로 많이 씁니다.",
+    "sentences": [
+      {
+        "en": "Let's clearly define the key deliverables before signing the contract.",
+        "ko": "계약서에 서명하기 전에 핵심 산출물을 명확히 정의합시다.",
+        "context": "계약 / 협상"
+      },
+      {
+        "en": "All Phase 1 deliverables are on track for Friday's deadline.",
+        "ko": "1단계 산출물은 모두 금요일 마감에 맞춰 순조롭게 진행 중입니다.",
+        "context": "프로젝트 / 보고"
+      },
+      {
+        "en": "What are the main deliverables the client expects next month?",
+        "ko": "고객사가 다음 달에 기대하는 주요 결과물은 무엇인가요?",
+        "context": "팀 미팅 / 점검"
+      }
+    ]
+  },
+  {
+    "id": "business-014",
+    "english": "stakeholder",
+    "ipa": "/ˈsteɪkhoʊldər/",
+    "pos": "명사 · Noun",
+    "korean": "이해관계자, 유관 부서 담당자",
+    "nuance": "주주(shareholder)보다 넓은 개념으로, 프로젝트 결과에 영향을 받거나 의사결정에 관여하는 모든 내부·외부 인물을 뜻합니다.",
+    "sentences": [
+      {
+        "en": "We need to loop in all key stakeholders before finalizing the policy.",
+        "ko": "정책을 확정하기 전에 주요 이해관계자들을 모두 공유 라인에 넣어야 합니다.",
+        "context": "업무 / 협업"
+      },
+      {
+        "en": "Managing stakeholder expectations is half the job of a product manager.",
+        "ko": "이해관계자들의 기대치를 조율하는 것이 PM 업무의 절반입니다.",
+        "context": "커리어 / 조언"
+      },
+      {
+        "en": "Each stakeholder signed off on the revised launch schedule.",
+        "ko": "각 유관 부서 담당자들이 수정된 출시 일정을 승인했습니다.",
+        "context": "프로젝트 / 승인"
+      }
+    ]
+  },
+  {
+    "id": "business-015",
+    "english": "loop someone in",
+    "ipa": "/luːp ˈsʌmwʌn ɪn/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "~를 논의에 포함시키다, 참조(CC)에 넣다",
+    "nuance": "이메일 참조에 추가하거나 회의·스레드에 관련자를 초대해 상황을 공유할 때 쓰는 아주 자연스러운 표현입니다.",
+    "sentences": [
+      {
+        "en": "I'm looping in Sarah from finance so she can review the invoice terms.",
+        "ko": "청구서 조건을 검토할 수 있도록 재무팀의 사라를 참조에 추가합니다.",
+        "context": "이메일 / 참조 추가"
+      },
+      {
+        "en": "Please keep me in the loop if the vendor changes the delivery date.",
+        "ko": "업체가 납품일을 변경하면 저에게도 꼭 공유해 주세요.",
+        "context": "업무 / 요청"
+      },
+      {
+        "en": "Should we loop legal in now, or wait until the draft is ready?",
+        "ko": "법무팀을 지금 포함시킬까요, 아니면 초안이 나올 때까지 기다릴까요?",
+        "context": "동료 / 논의"
+      }
+    ]
+  },
+  {
+    "id": "business-016",
+    "english": "heads-up",
+    "ipa": "/ˌhedz ˈʌp/",
+    "pos": "명사 · Noun",
+    "korean": "사전 공지, 미리 알려줌",
+    "nuance": "상대방이 당황하지 않도록 변경 사항이나 주의할 점을 미리 귀띔해 줄 때 'give someone a heads-up' 형태로 매우 자주 씁니다.",
+    "sentences": [
+      {
+        "en": "Just a quick heads-up—the 2 PM sync has been pushed back by 30 minutes.",
+        "ko": "미리 말씀드리자면, 오후 2시 싱크 미팅이 30분 미뤄졌습니다.",
+        "context": "메신저 / 공지"
+      },
+      {
+        "en": "Thanks for the heads-up! I'll prepare the backup slides just in case.",
+        "ko": "미리 알려주셔서 감사해요! 혹시 모르니 예비 슬라이드를 준비해 둘게요.",
+        "context": "동료 / 감사"
+      },
+      {
+        "en": "Please give the client a heads-up if there's any chance of a delay.",
+        "ko": "지연될 가능성이 조금이라도 있으면 고객사에 미리 알려주세요.",
+        "context": "업무 / 매니지먼트"
+      }
+    ]
+  },
+  {
+    "id": "business-017",
+    "english": "iron out",
+    "ipa": "/ˈaɪərn aʊt/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "(세부 문제·이견을) 매끄럽게 해결하다, 조율하다",
+    "nuance": "옷의 주름을 다림질하듯 큰 틀은 합의됐지만 남아 있는 자잘한 문제나 이견을 깔끔하게 정리한다는 뜻입니다.",
+    "sentences": [
+      {
+        "en": "We still need to iron out a few details in the service-level agreement.",
+        "ko": "서비스 수준 협약(SLA)의 세부 사항 몇 가지를 아직 조율해야 합니다.",
+        "context": "계약 / 협상"
+      },
+      {
+        "en": "Give us a couple of days to iron out the remaining bugs.",
+        "ko": "남은 버그들을 깔끔히 잡을 수 있게 이틀 정도만 시간을 주세요.",
+        "context": "개발 / 일정"
+      },
+      {
+        "en": "Once we iron out the logistics, we'll send the official invite.",
+        "ko": "운영 세부 사항이 정리되는 대로 공식 초대장을 발송하겠습니다.",
+        "context": "행사 / 기획"
+      }
+    ]
+  },
+  {
+    "id": "business-018",
+    "english": "sign off on",
+    "ipa": "/saɪn ɒf ɒn/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "~을 최종 승인하다, 결재하다",
+    "nuance": "'approve'보다 공식적으로 검토를 마치고 최종 도장을 찍어준다는 느낌이 강합니다. 한국 회사의 '결재 나다'에 가장 가깝습니다.",
+    "sentences": [
+      {
+        "en": "We're just waiting for the CFO to sign off on the revised budget.",
+        "ko": "수정된 예산안에 대한 CFO의 최종 승인만 기다리고 있습니다.",
+        "context": "업무 / 결재"
+      },
+      {
+        "en": "Could you review and sign off on the press release by 5 PM?",
+        "ko": "오후 5시까지 보도자료를 검토하고 최종 승인해 주실 수 있을까요?",
+        "context": "이메일 / 요청"
+      },
+      {
+        "en": "Nothing goes live until security signs off on the architecture.",
+        "ko": "보안팀이 아키텍처를 승인하기 전에는 아무것도 배포되지 않습니다.",
+        "context": "기술 / 프로세스"
+      }
+    ]
+  },
+  {
+    "id": "business-019",
+    "english": "bottom line",
+    "ipa": "/ˈbɒtəm laɪn/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "핵심 요점; (재무상) 최종 순이익",
+    "nuance": "회계에서는 손익계산서 맨 아래 줄인 '순이익'을, 대화에서는 '결론적으로 가장 중요한 핵심'을 뜻합니다.",
+    "sentences": [
+      {
+        "en": "The bottom line is that we need to cut acquisition costs by 15%.",
+        "ko": "핵심은 고객 획득 비용을 15% 줄여야 한다는 겁니다.",
+        "context": "임원 보고 / 요약"
+      },
+      {
+        "en": "How will this new pricing tier impact our bottom line this year?",
+        "ko": "이번 신규 요금제가 올해 우리 순이익에 어떤 영향을 미칠까요?",
+        "context": "재무 / 전략"
+      },
+      {
+        "en": "Bottom line: if we don't simplify onboarding, users will drop off.",
+        "ko": "결론부터 말하면, 온보딩을 단순화하지 않으면 사용자들이 이탈할 겁니다.",
+        "context": "미팅 / 직설적"
+      }
+    ]
+  },
+  {
+    "id": "business-020",
+    "english": "play it by ear",
+    "ipa": "/pleɪ ɪt baɪ ɪər/",
+    "pos": "관용구 · Idiom",
+    "korean": "상황을 봐가며 유동적으로 대처하다",
+    "nuance": "미리 계획을 딱 고정하지 않고 현장 상황이나 상대방 반응에 맞춰 유연하게 결정하자는 표현입니다.",
+    "sentences": [
+      {
+        "en": "Since the client's flight might be delayed, let's play dinner plans by ear.",
+        "ko": "고객사 항공편이 지연될 수도 있으니 저녁 일정은 상황을 봐가며 정하죠.",
+        "context": "출장 / 일정"
+      },
+      {
+        "en": "We have a rough agenda, but we can play it by ear depending on their questions.",
+        "ko": "대략적인 안건은 있지만, 상대방 질문에 따라 유동적으로 진행할 수 있습니다.",
+        "context": "미팅 / 준비"
+      },
+      {
+        "en": "Let's see how the morning session goes and play the afternoon by ear.",
+        "ko": "오전 세션이 어떻게 흘러가는지 보고 오후 일정은 유동적으로 맞추자.",
+        "context": "동료 / 캐주얼"
+      }
+    ]
+  },
+  {
+    "id": "business-021",
+    "english": "feasible",
+    "ipa": "/ˈfiːzəbl/",
+    "pos": "형용사 · Adjective",
+    "korean": "실현 가능한, 현실적인",
+    "nuance": "'possible'보다 시간·예산·기술적 제약을 고려했을 때 '실제로 해낼 수 있는가'를 따지는 전문적인 표현입니다.",
+    "sentences": [
+      {
+        "en": "Is it technically feasible to migrate the database without downtime?",
+        "ko": "서비스 중단 없이 데이터베이스를 이전하는 게 기술적으로 실현 가능한가요?",
+        "context": "기술 / 검토"
+      },
+      {
+        "en": "A two-week turnaround isn't really feasible given our current staffing.",
+        "ko": "현재 인력을 고려하면 2주 내 완료는 현실적으로 어렵습니다.",
+        "context": "협상 / 일정"
+      },
+      {
+        "en": "We're running a quick study to see which option is most feasible.",
+        "ko": "어느 대안이 가장 실현 가능한지 빠르게 타당성 검토를 진행 중입니다.",
+        "context": "전략 / 보고"
+      }
+    ]
+  },
+  {
+    "id": "business-022",
+    "english": "follow through",
+    "ipa": "/ˈfɒloʊ θruː/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "끝까지 완수하다, 약속을 실행에 옮기다",
+    "nuance": "말이나 계획을 세우는 데서 그치지 않고 끝까지 책임지고 실행한다는 신뢰감을 표현할 때 씁니다. 'follow up(후속 조치하다)'과 구분해서 기억하면 좋습니다.",
+    "sentences": [
+      {
+        "en": "Clients remember teams that actually follow through on their promises.",
+        "ko": "고객은 약속을 실제로 끝까지 지키는 팀을 기억합니다.",
+        "context": "리더십 / 고객 관리"
+      },
+      {
+        "en": "Great brainstorming session—now let's make sure we follow through.",
+        "ko": "훌륭한 브레인스토밍이었습니다. 이제 꼭 실행까지 이어지도록 합시다.",
+        "context": "미팅 / 마무리"
+      },
+      {
+        "en": "She always follows through, even on the smallest action items.",
+        "ko": "그녀는 아주 사소한 실행 과제까지도 항상 끝까지 완수합니다.",
+        "context": "평가 / 칭찬"
+      }
+    ]
+  },
+  {
+    "id": "business-023",
+    "english": "scope creep",
+    "ipa": "/skoʊp kriːp/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "작업 범위의 무분별한 확대",
+    "nuance": "초기 합의된 프로젝트 범위에 추가 요청이 슬금슬금 붙어 일정과 예산이 초과되는 현상을 뜻합니다. PM·개발·컨설팅에서 매우 자주 쓰입니다.",
+    "sentences": [
+      {
+        "en": "We need to guard against scope creep if we want to launch in Q2.",
+        "ko": "2분기에 출시하려면 작업 범위가 슬금슬금 늘어나지 않도록 경계해야 합니다.",
+        "context": "프로젝트 / 관리"
+      },
+      {
+        "en": "Those extra dashboard widgets are classic scope creep—let's save them for v2.",
+        "ko": "추가 대시보드 위젯은 전형적인 범위 확대입니다. 2차 버전으로 넘기죠.",
+        "context": "제품 / 조율"
+      },
+      {
+        "en": "Clear documentation upfront is the best defense against scope creep.",
+        "ko": "초기에 문서를 명확히 해두는 것이 범위 확대를 막는 최선의 방어책입니다.",
+        "context": "업무 / 프로세스"
+      }
+    ]
+  },
+  {
+    "id": "business-024",
+    "english": "trade-off",
+    "ipa": "/ˈtreɪd ɒf/",
+    "pos": "명사 · Noun",
+    "korean": "상충 관계, 하나를 얻기 위해 포기하는 것",
+    "nuance": "속도와 품질, 비용과 보안처럼 두 가지를 동시에 다 가질 수 없을 때 무엇을 선택하고 무엇을 양보할지 설명하는 핵심 단어입니다.",
+    "sentences": [
+      {
+        "en": "There's always a trade-off between speed to market and feature completeness.",
+        "ko": "출시 속도와 기능 완성도 사이에는 늘 트레이드오프가 존재합니다.",
+        "context": "제품 / 전략"
+      },
+      {
+        "en": "Let's lay out the trade-offs of each vendor before making a call.",
+        "ko": "결정을 내리기 전에 각 업체의 장단점과 상충 요소를 정리해 봅시다.",
+        "context": "의사결정 / 비교"
+      },
+      {
+        "en": "We accepted slightly higher latency as a trade-off for stronger encryption.",
+        "ko": "더 강력한 암호화를 위해 약간의 지연 시간 증가는 감수하기로 했습니다.",
+        "context": "기술 / 아키텍처"
+      }
+    ]
+  },
+  {
+    "id": "business-025",
+    "english": "walk through",
+    "ipa": "/wɔːk θruː/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "차근차근 설명하다, 함께 훑어보다",
+    "nuance": "발표나 미팅에서 슬라이드, 계약서, 데모 화면을 단계별로 친절하게 안내할 때 'explain'보다 훨씬 자연스럽습니다.",
+    "sentences": [
+      {
+        "en": "Let me walk you through the main takeaways from our user research.",
+        "ko": "사용자 리서치의 핵심 시사점을 차근차근 설명해 드리겠습니다.",
+        "context": "발표 / 브리핑"
+      },
+      {
+        "en": "Could you walk the new hire through our deployment checklist?",
+        "ko": "신입 사원에게 배포 체크리스트를 한 번 쭉 안내해 주실 수 있나요?",
+        "context": "온보딩 / 협업"
+      },
+      {
+        "en": "I'll share my screen and walk everyone through the updated forecast.",
+        "ko": "화면을 공유해서 업데이트된 실적 전망을 함께 살펴보겠습니다.",
+        "context": "화상회의 / 보고"
+      }
+    ]
+  },
+  {
+    "id": "business-026",
+    "english": "actionable",
+    "ipa": "/ˈækʃənəbl/",
+    "pos": "형용사 · Adjective",
+    "korean": "바로 실행에 옮길 수 있는, 구체적인",
+    "nuance": "추상적인 피드백이나 보고서가 아니라 당장 무엇을 해야 할지 명확하게 행동으로 이어지는 인사이트나 조언을 말합니다.",
+    "sentences": [
+      {
+        "en": "The survey was interesting, but we need more actionable insights.",
+        "ko": "설문 결과는 흥미로웠지만, 바로 실행으로 옮길 수 있는 인사이트가 더 필요합니다.",
+        "context": "마케팅 / 분석"
+      },
+      {
+        "en": "Let's end every meeting with clear, actionable next steps.",
+        "ko": "모든 회의는 명확하고 실행 가능한 다음 단계를 정리하며 마칩시다.",
+        "context": "업무 / 회의 문화"
+      },
+      {
+        "en": "Thanks for the actionable feedback—I'll revise the draft right away.",
+        "ko": "구체적으로 반영할 수 있는 피드백 감사합니다. 바로 초안을 수정하겠습니다.",
+        "context": "협업 / 피드백"
+      }
+    ]
+  },
+  {
+    "id": "business-027",
+    "english": "contingency plan",
+    "ipa": "/kənˈtɪndʒənsi plæn/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "비상 계획, 플랜 B",
+    "nuance": "예상치 못한 장애, 일정 지연, 리스크가 발생했을 때를 대비해 미리 마련해 두는 대안 계획을 뜻합니다.",
+    "sentences": [
+      {
+        "en": "What's our contingency plan if the main supplier misses the shipment window?",
+        "ko": "주 공급업체가 선적 일정을 놓치면 우리 비상 계획은 무엇인가요?",
+        "context": "운영 / 리스크 관리"
+      },
+      {
+        "en": "Having a solid contingency plan kept the launch calm despite the outage.",
+        "ko": "탄탄한 비상 계획이 있었던 덕분에 장애에도 론칭을 차분히 넘겼습니다.",
+        "context": "회고 / 위기 대응"
+      },
+      {
+        "en": "Let's draft a quick contingency plan before the holiday freeze.",
+        "ko": "연휴 배포 동결 전에 간단한 비상 대응안을 작성해 둡시다.",
+        "context": "개발 / 준비"
+      }
+    ]
+  },
+  {
+    "id": "business-028",
+    "english": "flag",
+    "ipa": "/flæɡ/",
+    "pos": "동사 · Verb",
+    "korean": "(문제·리스크를) 짚어주다, 주의를 환기하다",
+    "nuance": "깃발을 세우듯 잠재적인 이슈나 놓치기 쉬운 부분을 상대방에게 미리 알려 눈에 띄게 표시한다는 비즈니스 동사입니다.",
+    "sentences": [
+      {
+        "en": "I just wanted to flag a potential licensing issue before we go any further.",
+        "ko": "더 진행하기 전에 잠재적인 라이선스 이슈 하나를 미리 짚고 넘어가고 싶습니다.",
+        "context": "비즈니스 / 리스크"
+      },
+      {
+        "en": "Thanks for flagging that typo before the deck went to the client.",
+        "ko": "자료가 고객사에 넘어가기 전에 오타를 잡아주셔서 감사합니다.",
+        "context": "동료 / 감사"
+      },
+      {
+        "en": "Please flag any blockers during our daily stand-up.",
+        "ko": "데일리 스탠드업 때 업무를 막는 이슈가 있으면 바로 공유해 주세요.",
+        "context": "팀 / 애자일"
+      }
+    ]
+  },
+  {
+    "id": "business-029",
+    "english": "streamline",
+    "ipa": "/ˈstriːmlaɪn/",
+    "pos": "동사 · Verb",
+    "korean": "간소화하다, 효율화하다",
+    "nuance": "불필요한 단계나 중복 작업을 없애 프로세스를 유선형처럼 매끄럽고 빠르게 만든다는 표현입니다.",
+    "sentences": [
+      {
+        "en": "Our main goal this half is to streamline the customer onboarding process.",
+        "ko": "이번 반기 핵심 목표는 고객 온보딩 절차를 간소화하는 것입니다.",
+        "context": "전략 / 목표"
+      },
+      {
+        "en": "Consolidating those three tools will streamline our weekly reporting.",
+        "ko": "그 세 가지 툴을 통합하면 주간 보고 업무가 훨씬 효율화될 겁니다.",
+        "context": "업무 / 개선"
+      },
+      {
+        "en": "We streamlined the approval chain from five sign-offs down to two.",
+        "ko": "결재 단계를 5단계에서 2단계로 대폭 간소화했습니다.",
+        "context": "조직 / 성과"
+      }
+    ]
+  },
+  {
+    "id": "business-030",
+    "english": "buy-in",
+    "ipa": "/ˈbaɪ ɪn/",
+    "pos": "명사 · Noun",
+    "korean": "공감과 지지, 내부 동의",
+    "nuance": "단순한 형식적 승인이 아니라, 상대방이 프로젝트의 가치를 진심으로 납득하고 적극적으로 지지해 주는 상태를 말합니다.",
+    "sentences": [
+      {
+        "en": "Without executive buy-in, this restructuring won't get off the ground.",
+        "ko": "경영진의 지지가 없으면 이번 개편은 시작조차 하기 어렵습니다.",
+        "context": "조직 / 전략"
+      },
+      {
+        "en": "How do we get buy-in from the regional sales leads?",
+        "ko": "지역 영업 리더들의 공감과 동의를 어떻게 이끌어낼 수 있을까요?",
+        "context": "협업 / 설득"
+      },
+      {
+        "en": "Involving the team early made it much easier to build buy-in.",
+        "ko": "초반부터 팀을 참여시킨 덕분에 내부 동의를 얻기가 훨씬 수월했습니다.",
+        "context": "리더십 / 회고"
+      }
+    ]
+  },
+  {
+    "id": "business-031",
+    "english": "on track",
+    "ipa": "/ɒn træk/",
+    "pos": "전치사구 · Phrase",
+    "korean": "순조롭게 진행 중인, 계획대로 가고 있는",
+    "nuance": "프로젝트나 목표가 일정과 예산에 맞춰 문제없이 진행되고 있음을 보고할 때 씁니다. 반대 표현은 'off track' 또는 'behind schedule'입니다.",
+    "sentences": [
+      {
+        "en": "We're still on track to hit our Q4 revenue target.",
+        "ko": "4분기 매출 목표 달성을 향해 계획대로 순조롭게 가고 있습니다.",
+        "context": "임원 보고 / 실적"
+      },
+      {
+        "en": "After a brief delay, the hiring pipeline is back on track.",
+        "ko": "잠시 지연이 있었지만 채용 파이프라인이 다시 정상 궤도에 올랐습니다.",
+        "context": "인사 / 보고"
+      },
+      {
+        "en": "Let's check in every Wednesday to make sure everything stays on track.",
+        "ko": "모든 게 계획대로 진행되도록 매주 수요일에 점검합시다.",
+        "context": "프로젝트 / 관리"
+      }
+    ]
+  },
+  {
+    "id": "business-032",
+    "english": "wrap up",
+    "ipa": "/ræp ʌp/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "마무리하다, 끝맺다",
+    "nuance": "회의, 프로젝트, 발표를 깔끔하게 정리하고 끝낼 때 'finish'보다 훨씬 자연스럽게 쓰입니다.",
+    "sentences": [
+      {
+        "en": "We have five minutes left, so let's start wrapping up.",
+        "ko": "5분 남았으니 이제 슬슬 마무리하시죠.",
+        "context": "미팅 / 진행"
+      },
+      {
+        "en": "I'll send the deck over as soon as I wrap up my 3 PM call.",
+        "ko": "오후 3시 통화를 마치는 대로 자료를 보내드리겠습니다.",
+        "context": "이메일 / 회신"
+      },
+      {
+        "en": "It felt great to finally wrap up the annual audit.",
+        "ko": "연례 감사를 드디어 마무리하니 정말 후련했습니다.",
+        "context": "동료 / 일상"
+      }
+    ]
+  },
+  {
+    "id": "business-033",
+    "english": "turnaround time",
+    "ipa": "/ˈtɜːrnəraʊnd taɪm/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "처리 소요 시간, 회신·납기 기간",
+    "nuance": "요청을 받은 시점부터 결과물을 돌려주기까지 걸리는 시간을 뜻합니다. 외주, 디자인, 법률 검토, CS 등에서 필수 어휘입니다.",
+    "sentences": [
+      {
+        "en": "What's your typical turnaround time for contract redlines?",
+        "ko": "계약서 수정 검토에 보통 소요 시간이 얼마나 걸리나요?",
+        "context": "법무 / 협업"
+      },
+      {
+        "en": "We're aiming for a 24-hour turnaround time on enterprise support tickets.",
+        "ko": "기업 고객 지원 문의는 24시간 내 처리를 목표로 하고 있습니다.",
+        "context": "고객 지원 / SLA"
+      },
+      {
+        "en": "Thanks for the quick turnaround on those updated mockups!",
+        "ko": "수정된 시안을 이렇게 빠르게 작업해 주셔서 감사합니다!",
+        "context": "협업 / 감사"
+      }
+    ]
+  },
+  {
+    "id": "business-034",
+    "english": "pain point",
+    "ipa": "/peɪn pɔɪnt/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "불편 사항, 고충, 해결해야 할 핵심 문제",
+    "nuance": "고객이나 내부 팀이 반복적으로 겪는 구체적인 불편함과 병목을 지칭할 때 씁니다.",
+    "sentences": [
+      {
+        "en": "Our new feature directly addresses the biggest pain point in expense reporting.",
+        "ko": "새 기능은 경비 처리에서 가장 큰 불편 사항을 정면으로 해결합니다.",
+        "context": "제품 / 영업"
+      },
+      {
+        "en": "During discovery calls, listen carefully for the client's real pain points.",
+        "ko": "초기 미팅에서는 고객이 실제로 겪는 고충이 무엇인지 주의 깊게 들으세요.",
+        "context": "영업 / 코칭"
+      },
+      {
+        "en": "Slow manual reconciliation was a major pain point for our finance team.",
+        "ko": "느린 수동 정산 작업이 재무팀의 큰 고충이었습니다.",
+        "context": "사례 / 보고"
+      }
+    ]
+  },
+  {
+    "id": "business-035",
+    "english": "delegate",
+    "ipa": "/ˈdelɪɡeɪt/",
+    "pos": "동사 · Verb",
+    "korean": "(업무·권한을) 위임하다, 맡기다",
+    "nuance": "리더나 매니저가 모든 일을 혼자 떠안지 않고 팀원에게 적절히 책임과 권한을 나누어 맡긴다는 뜻입니다.",
+    "sentences": [
+      {
+        "en": "As the team grows, learning how to delegate effectively becomes critical.",
+        "ko": "팀이 커질수록 업무를 효과적으로 위임하는 법을 익히는 게 핵심입니다.",
+        "context": "리더십 / 매니지먼트"
+      },
+      {
+        "en": "I'll delegate the weekly data pulls to a junior analyst so you can focus on modeling.",
+        "ko": "모델링에 집중하실 수 있도록 주간 데이터 추출은 주니어 애널리스트에게 맡기겠습니다.",
+        "context": "업무 / 배분"
+      },
+      {
+        "en": "Don't hesitate to delegate routine tasks when your schedule is packed.",
+        "ko": "일정이 꽉 찼을 때는 반복 업무를 주저하지 말고 위임하세요.",
+        "context": "멘토링 / 조언"
+      }
+    ]
+  },
+  {
+    "id": "business-036",
+    "english": "benchmark",
+    "ipa": "/ˈbentʃmɑːrk/",
+    "pos": "명사 · 동사 · Noun / Verb",
+    "korean": "기준점, 업계 표준; 비교 평가하다",
+    "nuance": "성과를 객관적으로 판단하기 위한 비교 기준을 뜻합니다. 한국어에서도 '벤치마킹'으로 익숙하지만, 영어에서는 주로 '비교 기준'이나 '성능 측정'의 의미가 강합니다.",
+    "sentences": [
+      {
+        "en": "Our conversion rate is well above the industry benchmark.",
+        "ko": "우리 전환율은 업계 평균 기준을 훨씬 웃돌고 있습니다.",
+        "context": "성과 / 보고"
+      },
+      {
+        "en": "Let's benchmark our pricing against the top three competitors.",
+        "ko": "상위 3개 경쟁사와 우리 가격 정책을 비교 분석해 봅시다.",
+        "context": "전략 / 분석"
+      },
+      {
+        "en": "We'll use Q1 numbers as our benchmark for the rest of the year.",
+        "ko": "1분기 수치를 올해 남은 기간의 비교 기준으로 삼겠습니다.",
+        "context": "기획 / 목표"
+      }
+    ]
+  },
+  {
+    "id": "business-037",
+    "english": "escalate",
+    "ipa": "/ˈeskəleɪt/",
+    "pos": "동사 · Verb",
+    "korean": "상위 단계로 보고하다, 격상시키다",
+    "nuance": "실무 선에서 해결이 안 되는 긴급 이슈나 장애를 팀장·임원·전담팀 등 상위 레벨로 올려 빠른 해결을 요청할 때 씁니다.",
+    "sentences": [
+      {
+        "en": "If the vendor doesn't respond by noon, we'll need to escalate this to their VP.",
+        "ko": "정오까지 업체에서 회신이 없으면 담당 부사장 선으로 격상시켜야 합니다.",
+        "context": "고객 관리 / 위기 대응"
+      },
+      {
+        "en": "Support escalated the billing bug directly to the engineering lead.",
+        "ko": "고객 지원팀이 결제 버그를 개발 리드에게 직접 에스컬레이션했습니다.",
+        "context": "운영 / 장애"
+      },
+      {
+        "en": "Know when to solve a problem yourself and when to escalate early.",
+        "ko": "직접 해결할 때와 빠르게 상부에 보고해야 할 때를 구분하는 게 중요합니다.",
+        "context": "업무 / 조언"
+      }
+    ]
+  },
+  {
+    "id": "business-038",
+    "english": "ball is in your court",
+    "ipa": "/bɔːl ɪz ɪn jʊər kɔːrt/",
+    "pos": "관용구 · Idiom",
+    "korean": "이제 공은 당신에게 넘어갔다, 다음 결정은 상대방 몫이다",
+    "nuance": "테니스에서 유래한 표현으로, 우리 쪽에서 할 일이나 제안을 다 마쳤으니 이제 상대방이 응답하거나 결정할 차례라는 뜻입니다.",
+    "sentences": [
+      {
+        "en": "We've sent over our final counteroffer, so the ball is in their court now.",
+        "ko": "최종 수정 제안을 보냈으니 이제 공은 저쪽 코트로 넘어갔습니다.",
+        "context": "협상 / 영업"
+      },
+      {
+        "en": "I've shared all the options—the ball is in your court on how we proceed.",
+        "ko": "선택지는 다 공유해 드렸으니 어떻게 진행할지는 결정해 주시면 됩니다.",
+        "context": "업무 / 협업"
+      },
+      {
+        "en": "Once legal sends the revised draft, the ball will be back in our court.",
+        "ko": "법무팀이 수정 초안을 보내오면 다시 저희가 움직일 차례가 됩니다.",
+        "context": "계약 / 진행"
+      }
+    ]
+  },
+  {
+    "id": "business-039",
+    "english": "takeaway",
+    "ipa": "/ˈteɪkəweɪ/",
+    "pos": "명사 · Noun",
+    "korean": "핵심 요점, 얻어갈 시사점",
+    "nuance": "발표, 회의, 보고서에서 청중이 꼭 기억하고 가져가야 할 핵심 결론을 뜻합니다. 'key takeaways' 형태로 슬라이드 제목에도 자주 쓰입니다.",
+    "sentences": [
+      {
+        "en": "Here are the three key takeaways from this morning's customer interviews.",
+        "ko": "오늘 오전 고객 인터뷰에서 얻은 핵심 시사점 세 가지입니다.",
+        "context": "발표 / 요약"
+      },
+      {
+        "en": "What was your main takeaway from the conference?",
+        "ko": "이번 컨퍼런스에서 가장 크게 느낀 핵심은 무엇이었나요?",
+        "context": "동료 / 대화"
+      },
+      {
+        "en": "If there's one takeaway from this slide, it's that mobile traffic doubled.",
+        "ko": "이 슬라이드에서 꼭 기억할 한 가지는 모바일 트래픽이 두 배로 늘었다는 점입니다.",
+        "context": "프레젠테이션 / 강조"
+      }
+    ]
+  },
+  {
+    "id": "business-040",
+    "english": "vet",
+    "ipa": "/vet/",
+    "pos": "동사 · Verb",
+    "korean": "꼼꼼히 검증하다, 사전 심사하다",
+    "nuance": "후보자, 파트너, 업체, 아이디어 등이 기준에 맞는지 철저히 조사하고 검증한다는 뜻입니다. 동물병원 수의사(vet)와 철자가 같지만 비즈니스 동사로 매우 자주 쓰입니다.",
+    "sentences": [
+      {
+        "en": "Make sure we thoroughly vet the vendor's security practices before onboarding.",
+        "ko": "도입하기 전에 업체의 보안 체계를 철저히 검증하도록 합시다.",
+        "context": "보안 / 계약"
+      },
+      {
+        "en": "HR has already vetted the top five candidates for the director role.",
+        "ko": "인사팀에서 디렉터 포지션 상위 5명의 후보자를 이미 1차 검증했습니다.",
+        "context": "채용 / 보고"
+      },
+      {
+        "en": "Let's have legal vet the wording before we publish the announcement.",
+        "ko": "공지를 올리기 전에 법무팀에 문구 검증을 받읍시다.",
+        "context": "홍보 / 검토"
+      }
+    ]
+  }
+]

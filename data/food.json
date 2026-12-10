@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "food-001",
+    "english": "savory",
+    "ipa": "/ˈseɪvəri/",
+    "pos": "형용사 · Adjective",
+    "korean": "감칠맛 나는, 짭짤하고 풍미 있는 (달지 않은)",
+    "nuance": "단맛(sweet)과 대비되어 짭짤하고 구수하며 감칠맛이 도는 요리를 묘사할 때 씁니다. 한국 음식의 깊은 맛을 설명할 때 필수 단어입니다.",
+    "sentences": [
+      {
+        "en": "I usually prefer savory breakfasts over sweet pastries.",
+        "ko": "저는 보통 달달한 빵보다 짭짤하고 든든한 아침 식사를 선호해요.",
+        "context": "일상 / 취향"
+      },
+      {
+        "en": "The broth has a rich, savory depth from simmering overnight.",
+        "ko": "육수를 밤새 우려내서 깊고 진한 감칠맛이 납니다.",
+        "context": "식당 / 맛 묘사"
+      },
+      {
+        "en": "Would you like something sweet or savory to pair with your wine?",
+        "ko": "와인에 곁들일 안주로 달콤한 게 좋으세요, 짭짤한 게 좋으세요?",
+        "context": "다이닝 / 주문"
+      }
+    ]
+  },
+  {
+    "id": "food-002",
+    "english": "tangy",
+    "ipa": "/ˈtæŋi/",
+    "pos": "형용사 · Adjective",
+    "korean": "새콤하고 톡 쏘는, 감칠맛 있게 시큼한",
+    "nuance": "단순히 시다는 뜻의 sour보다 훨씬 긍정적이고 입맛을 돋우는 느낌입니다. 김치, 발사믹 드레싱, 바비큐 소스, 요거트 등의 새콤한 맛을 표현할 때 자연스럽습니다.",
+    "sentences": [
+      {
+        "en": "Well-fermented kimchi has a tangy kick that cuts through fatty pork.",
+        "ko": "잘 익은 김치는 기름진 돼지고기의 느끼함을 잡아주는 새콤하고 톡 쏘는 맛이 있어요.",
+        "context": "한식 설명 / 맛 묘사"
+      },
+      {
+        "en": "The salad comes with a tangy citrus vinaigrette.",
+        "ko": "이 샐러드에는 상큼하고 새콤한 시트러스 비네그레트 드레싱이 나옵니다.",
+        "context": "식당 / 메뉴 설명"
+      },
+      {
+        "en": "I love how the tangy barbecue sauce balances the sweetness of the glaze.",
+        "ko": "새콤한 바비큐 소스가 달콤한 글레이즈와 균형을 잘 잡아줘서 좋아요.",
+        "context": "다이닝 / 감상"
+      }
+    ]
+  },
+  {
+    "id": "food-003",
+    "english": "zesty",
+    "ipa": "/ˈzesti/",
+    "pos": "형용사 · Adjective",
+    "korean": "상큼하고 활기찬 맛의, 풍미가 톡 살아있는",
+    "nuance": "레몬·라임 껍질(zest)이나 신선한 허브, 향신료 덕분에 입안이 산뜻하고 생기가 도는 맛을 묘사할 때 씁니다.",
+    "sentences": [
+      {
+        "en": "A squeeze of lime gives the grilled fish a zesty finish.",
+        "ko": "라임즙을 살짝 뿌리면 생선구이에 상큼한 마무리감이 더해집니다.",
+        "context": "요리 / 맛 묘사"
+      },
+      {
+        "en": "We started with a zesty shrimp ceviche to wake up our appetites.",
+        "ko": "입맛을 돋우기 위해 상큼한 새우 세비체로 식사를 시작했어요.",
+        "context": "비즈니스 다이닝"
+      },
+      {
+        "en": "This dressing is super zesty—what herbs did you put in it?",
+        "ko": "이 드레싱 정말 상큼하고 풍미가 살아있네요. 어떤 허브를 넣으셨어요?",
+        "context": "식사 대화"
+      }
+    ]
+  },
+  {
+    "id": "food-004",
+    "english": "smoky",
+    "ipa": "/ˈsmoʊki/",
+    "pos": "형용사 · Adjective",
+    "korean": "훈연 향이 나는, 불맛이 밴",
+    "nuance": "숯불 구이, 웍에 볶아낸 불향, 훈제 연어, 위스키 등의 은은한 연기 향을 표현할 때 씁니다. '불맛'을 영어로 옮길 때 가장 자연스러운 단어입니다.",
+    "sentences": [
+      {
+        "en": "The charcoal grill gives the beef an incredible smoky aroma.",
+        "ko": "숯불에 구워서 소고기에서 기가 막힌 불향이 납니다.",
+        "context": "식당 / 맛 묘사"
+      },
+      {
+        "en": "I like single malts with a slightly smoky undertone.",
+        "ko": "저는 은은하게 스모키한 향이 감도는 싱글 몰트 위스키를 좋아해요.",
+        "context": "바 / 주류 취향"
+      },
+      {
+        "en": "The stir-fried noodles had that signature smoky flavor from the hot wok.",
+        "ko": "볶음면에서 센 불의 웍에서 나오는 특유의 불맛이 느껴졌어요.",
+        "context": "식당 / 리뷰"
+      }
+    ]
+  },
+  {
+    "id": "food-005",
+    "english": "hearty",
+    "ipa": "/ˈhɑːrti/",
+    "pos": "형용사 · Adjective",
+    "korean": "푸짐하고 든든한, 속이 꽉 차는",
+    "nuance": "스튜, 국밥, 찌개처럼 건더기가 실하고 따뜻해서 먹으면 속이 든든해지는 식사를 묘사할 때 씁니다.",
+    "sentences": [
+      {
+        "en": "On a freezing winter day, nothing beats a hearty bowl of beef stew.",
+        "ko": "꽁꽁 어는 겨울날에는 든든한 소고기 스튜 한 그릇만 한 게 없죠.",
+        "context": "일상 / 음식 취향"
+      },
+      {
+        "en": "Korean soup-and-rice dishes are meant to be simple yet hearty.",
+        "ko": "한국의 국밥 요리는 소박하지만 아주 든든하게 먹는 음식이에요.",
+        "context": "한식 설명"
+      },
+      {
+        "en": "Let's grab a hearty lunch before the afternoon workshop starts.",
+        "ko": "오후 워크숍 시작하기 전에 점심 든든하게 챙겨 먹읍시다.",
+        "context": "직장 / 점심"
+      }
+    ]
+  },
+  {
+    "id": "food-006",
+    "english": "rich",
+    "ipa": "/rɪtʃ/",
+    "pos": "형용사 · Adjective",
+    "korean": "(맛이) 진하고 깊은, 기름지고 묵직한",
+    "nuance": "크림, 버터, 초콜릿, 진한 육수처럼 풍미가 묵직하고 진할 때 씁니다. 다만 'too rich'라고 하면 너무 느끼하거나 무거워서 많이 먹기 힘들다는 뉘앙스가 됩니다.",
+    "sentences": [
+      {
+        "en": "The truffle risotto was delicious, though a bit too rich to finish on my own.",
+        "ko": "트러플 리조또가 맛있긴 했는데, 혼자 다 먹기에는 조금 느끼하고 묵직했어요.",
+        "context": "식당 / 맛 평가"
+      },
+      {
+        "en": "This bone broth is simmered for twelve hours until it turns milky and rich.",
+        "ko": "이 사골 육수는 뽀얗고 진한 맛이 우러날 때까지 12시간 동안 끓입니다.",
+        "context": "한식 설명"
+      },
+      {
+        "en": "I'd pair a rich chocolate cake with a cup of black coffee.",
+        "ko": "진한 초콜릿 케이크에는 블랙커피 한 잔을 곁들이는 게 좋겠어요.",
+        "context": "카페 / 디저트"
+      }
+    ]
+  },
+  {
+    "id": "food-007",
+    "english": "bland",
+    "ipa": "/blænd/",
+    "pos": "형용사 · Adjective",
+    "korean": "싱거운, 밍밍한, 특색 없는",
+    "nuance": "간이 부족하거나 향신료·풍미가 빠져서 아무 맛이 안 나는 느낌을 줄 때 씁니다. 병원식이나 간을 덜 한 요리를 평할 때 자주 등장합니다.",
+    "sentences": [
+      {
+        "en": "The soup tasted a little bland, so I asked for some salt and pepper.",
+        "ko": "수프가 좀 싱거워서 소금이랑 후추를 부탁했어요.",
+        "context": "식당 / 피드백"
+      },
+      {
+        "en": "My doctor told me to stick to bland foods for a few days.",
+        "ko": "의사 선생님이 며칠 동안은 자극적이지 않고 담백한 음식만 먹으라고 하셨어요.",
+        "context": "건강 / 식단"
+      },
+      {
+        "en": "Without the dipping sauce, the dumplings would be pretty bland.",
+        "ko": "찍어 먹는 소스가 없으면 만두가 꽤 밍밍할 거예요.",
+        "context": "식사 대화"
+      }
+    ]
+  },
+  {
+    "id": "food-008",
+    "english": "pungent",
+    "ipa": "/ˈpʌndʒənt/",
+    "pos": "형용사 · Adjective",
+    "korean": "코를 찌르는, 알싸하고 강렬한 향의",
+    "nuance": "마늘, 청국장, 고수, 블루치즈, 생와사비처럼 향이나 맛이 매우 강하고 코끝을 톡 쏘는 식재료를 객관적으로 묘사할 때 씁니다.",
+    "sentences": [
+      {
+        "en": "Freshly grated wasabi has a sharp, pungent kick that clears your sinuses.",
+        "ko": "방금 간 생와사비는 코가 뻥 뚫릴 정도로 알싸하고 강렬한 맛이 납니다.",
+        "context": "식당 / 맛 묘사"
+      },
+      {
+        "en": "The fermented soybean paste has a pungent smell, but the stew tastes amazing.",
+        "ko": "청국장은 향이 꽤 강하지만, 찌개로 끓이면 정말 맛있어요.",
+        "context": "한식 설명"
+      },
+      {
+        "en": "Some guests find blue cheese too pungent, so let's offer a mild brie too.",
+        "ko": "블루치즈 향이 너무 강하다고 느끼는 손님도 있으니 순한 브리 치즈도 같이 내놓죠.",
+        "context": "비즈니스 호스팅"
+      }
+    ]
+  },
+  {
+    "id": "food-009",
+    "english": "earthy",
+    "ipa": "/ˈɜːrθi/",
+    "pos": "형용사 · Adjective",
+    "korean": "구수하고 깊은, 흙내음·자연의 풍미가 나는",
+    "nuance": "버섯, 트러플, 말차, 비트, 레드 와인, 뿌리채소처럼 자연스럽고 묵직하며 구수한 풍미를 고급스럽게 묘사할 때 씁니다.",
+    "sentences": [
+      {
+        "en": "Wild mushrooms add a wonderful earthy flavor to the pasta.",
+        "ko": "야생 버섯이 파스타에 깊고 그윽한 자연의 풍미를 더해 줍니다.",
+        "context": "다이닝 / 맛 묘사"
+      },
+      {
+        "en": "This Pinot Noir has earthy notes with a hint of dark cherry.",
+        "ko": "이 피노 누아는 은은한 흙내음과 함께 다크 체리 향이 살짝 감돕니다.",
+        "context": "와인 테이스팅"
+      },
+      {
+        "en": "I love the earthy bitterness of ceremonial-grade matcha.",
+        "ko": "고급 말차 특유의 구수하면서도 쌉싸름한 맛을 좋아해요.",
+        "context": "카페 / 취향"
+      }
+    ]
+  },
+  {
+    "id": "food-010",
+    "english": "palate",
+    "ipa": "/ˈpælɪt/",
+    "pos": "명사 · Noun",
+    "korean": "미각, 입맛",
+    "nuance": "단순한 taste보다 조금 더 성숙하고 미식적인 맥락에서 '입맛'이나 '미각'을 뜻합니다. palate cleanser(입가심 음식), suit one's palate(입맛에 맞다)로 자주 쓰입니다.",
+    "sentences": [
+      {
+        "en": "They served a small scoop of yuzu sorbet as a palate cleanser between courses.",
+        "ko": "코스 사이에 입가심용으로 유자 소르베를 한 스쿱 내어 주었어요.",
+        "context": "파인 다이닝"
+      },
+      {
+        "en": "Over the years, my palate has shifted toward less sweet desserts.",
+        "ko": "나이가 들면서 제 입맛도 덜 단 디저트 쪽으로 바뀌었어요.",
+        "context": "일상 / 취향"
+      },
+      {
+        "en": "The tasting menu is designed to please both adventurous and conservative palates.",
+        "ko": "이 테이스팅 메뉴는 새로운 맛을 즐기는 분과 보수적인 입맛 모두를 만족시키도록 구성되었어요.",
+        "context": "비즈니스 다이닝"
+      }
+    ]
+  },
+  {
+    "id": "food-011",
+    "english": "acquired taste",
+    "ipa": "/əˈkwaɪərd teɪst/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "먹을수록 빠져드는 맛, 호불호가 갈리는 맛",
+    "nuance": "처음에는 생소하거나 낯설지만 몇 번 먹어 보면 매력을 알게 되는 음식을 정중하고 재치 있게 표현할 때 씁니다. 외국인에게 독특한 한국 음식을 소개할 때도 유용합니다.",
+    "sentences": [
+      {
+        "en": "Fermented skate is definitely an acquired taste, even for many Koreans.",
+        "ko": "홍어회는 한국 사람들 사이에서도 확실히 호불호가 갈리는 음식이에요.",
+        "context": "한식 설명"
+      },
+      {
+        "en": "Black coffee was an acquired taste for me, but now I can't live without it.",
+        "ko": "저한테 블랙커피는 처음엔 적응이 필요한 맛이었는데, 이제는 없으면 못 살아요.",
+        "context": "일상 / 대화"
+      },
+      {
+        "en": "Oysters can be an acquired taste, so I ordered a few cooked appetizers as well.",
+        "ko": "생굴은 호불호가 갈릴 수 있어서 익힌 애피타이저도 몇 가지 같이 시켰어요.",
+        "context": "비즈니스 식사"
+      }
+    ]
+  },
+  {
+    "id": "food-012",
+    "english": "mouthwatering",
+    "ipa": "/ˈmaʊθwɔːtərɪŋ/",
+    "pos": "형용사 · Adjective",
+    "korean": "군침이 도는, 보기만 해도 먹음직스러운",
+    "nuance": "음식의 비주얼이나 냄새 때문에 당장 먹고 싶어질 정도로 먹음직스러울 때 씁니다. delicious 대신 생생하게 감탄할 때 좋습니다.",
+    "sentences": [
+      {
+        "en": "The smell of freshly baked sourdough was absolutely mouthwatering.",
+        "ko": "갓 구운 사워도우 빵 냄새가 정말 군침이 돌 정도였어요.",
+        "context": "일상 / 베이커리"
+      },
+      {
+        "en": "Every dish coming out of that kitchen looks mouthwatering.",
+        "ko": "저 주방에서 나오는 요리마다 하나같이 다 먹음직스러워 보여요.",
+        "context": "식당 / 감상"
+      },
+      {
+        "en": "She posted a mouthwatering photo of the dry-aged ribeye we had last night.",
+        "ko": "그녀가 어젯밤 우리가 먹은 드라이에이징 립아이의 군침 도는 사진을 올렸어요.",
+        "context": "소셜 / 일상"
+      }
+    ]
+  },
+  {
+    "id": "food-013",
+    "english": "crispy",
+    "ipa": "/ˈkrɪspi/",
+    "pos": "형용사 · Adjective",
+    "korean": "바삭바삭한 (겉면이 노릇하게 익은)",
+    "nuance": "튀김, 구운 베이컨, 치킨 껍질, 전의 가장자리처럼 조리해서 겉이 얇고 가볍게 바삭한 식감을 뜻합니다. 딱딱하게 와그작 씹히는 crunchy와 구분해 쓰면 훨씬 자연스럽습니다.",
+    "sentences": [
+      {
+        "en": "Korean fried chicken stays remarkably crispy even after being brushed with sauce.",
+        "ko": "한국식 치킨은 양념을 발라도 놀라울 정도로 바삭함이 유지됩니다.",
+        "context": "한식 설명"
+      },
+      {
+        "en": "I love the crispy edges of a well-made seafood pancake.",
+        "ko": "잘 부친 해물파전의 바삭한 가장자리 부분을 정말 좋아해요.",
+        "context": "식당 / 취향"
+      },
+      {
+        "en": "Could I get the bacon extra crispy, please?",
+        "ko": "베이컨은 아주 바삭하게 구워 주실 수 있을까요?",
+        "context": "브런치 / 주문"
+      }
+    ]
+  },
+  {
+    "id": "food-014",
+    "english": "tender",
+    "ipa": "/ˈtendər/",
+    "pos": "형용사 · Adjective",
+    "korean": "(고기·채소가) 부드러운, 연한",
+    "nuance": "질기지 않고 칼이나 포크가 쓱 들어갈 만큼 고기나 채소가 잘 익어 부드러울 때 씁니다. soft는 빵이나 두부에 쓰고, 고기에는 tender를 쓰는 것이 자연스럽습니다.",
+    "sentences": [
+      {
+        "en": "The braised short ribs were so tender they practically fell off the bone.",
+        "ko": "갈비찜이 너무 부드러워서 뼈에서 살이 저절로 떨어질 정도였어요.",
+        "context": "식당 / 맛 묘사"
+      },
+      {
+        "en": "Marinating the beef in pear juice helps keep it juicy and tender.",
+        "ko": "소고기를 배즙에 재워 두면 육즙이 살아있고 부드러워집니다.",
+        "context": "요리 / 한식 설명"
+      },
+      {
+        "en": "Overcooking the squid will make it rubbery instead of tender.",
+        "ko": "오징어를 너무 오래 익히면 부드럽지 않고 고무처럼 질겨져요.",
+        "context": "요리 팁"
+      }
+    ]
+  },
+  {
+    "id": "food-015",
+    "english": "chewy",
+    "ipa": "/ˈtʃuːi/",
+    "pos": "형용사 · Adjective",
+    "korean": "쫄깃쫄깃한, 쫀득한 (또는 질긴)",
+    "nuance": "떡, 면발, 쿠키, 바게트 등에서는 긍정적인 '쫄깃한/쫀득한' 뜻으로, 스테이크에서는 부정적인 '질긴' 뜻으로 문맥에 따라 달라집니다.",
+    "sentences": [
+      {
+        "en": "The rice cakes have a delightfully chewy texture that soaks up the spicy sauce.",
+        "ko": "떡이 기분 좋게 쫄깃하면서 매콤한 양념을 쏙 머금고 있어요.",
+        "context": "한식 설명"
+      },
+      {
+        "en": "I prefer soft, chewy chocolate chip cookies over crunchy ones.",
+        "ko": "저는 바삭한 것보다 부드럽고 쫀득한 초코칩 쿠키를 더 좋아해요.",
+        "context": "카페 / 취향"
+      },
+      {
+        "en": "Unfortunately, the steak was a bit overdone and chewy.",
+        "ko": "아쉽게도 스테이크가 조금 과하게 익어서 질겼어요.",
+        "context": "식당 / 리뷰"
+      }
+    ]
+  },
+  {
+    "id": "food-016",
+    "english": "flaky",
+    "ipa": "/ˈfleɪki/",
+    "pos": "형용사 · Adjective",
+    "korean": "결이 살아 파삭하게 부서지는, 결대로 찢어지는",
+    "nuance": "크루아상, 페이스트리, 파이 크러스트처럼 겹겹이 바스라지는 식감이나, 잘 구운 흰살생선이 결대로 부드럽게 부서지는 상태를 묘사할 때 씁니다.",
+    "sentences": [
+      {
+        "en": "This bakery is famous for its buttery, flaky croissants.",
+        "ko": "이 빵집은 버터 향이 가득하고 결이 살아있는 바삭한 크루아상으로 유명해요.",
+        "context": "카페 / 맛집 추천"
+      },
+      {
+        "en": "The roasted cod was light, flaky, and seasoned to perfection.",
+        "ko": "구운 대구 요리가 담백하고 살이 결대로 부드럽게 풀리면서 간도 완벽했어요.",
+        "context": "파인 다이닝"
+      },
+      {
+        "en": "Be careful—the pastry crust is super flaky and gets everywhere.",
+        "ko": "조심하세요, 파이 껍질이 엄청 바스라져서 여기저기 떨어지거든요.",
+        "context": "일상 / 식사"
+      }
+    ]
+  },
+  {
+    "id": "food-017",
+    "english": "soggy",
+    "ipa": "/ˈsɑːɡi/",
+    "pos": "형용사 · Adjective",
+    "korean": "눅눅한, 물기에 젖어 흐물흐물한",
+    "nuance": "바삭해야 할 튀김, 감자튀김, 토스트, 시리얼 등이 수분을 머금어 눅눅해진 상태를 말합니다. 배달 음식을 평가하거나 소스를 따로 달라고 할 때 아주 유용합니다.",
+    "sentences": [
+      {
+        "en": "Could you put the dressing on the side so the salad doesn't get soggy?",
+        "ko": "샐러드가 눅눅해지지 않게 드레싱을 따로 담아 주실 수 있나요?",
+        "context": "주문 / 포장"
+      },
+      {
+        "en": "By the time the delivery arrived, the fries had gone cold and soggy.",
+        "ko": "배달이 도착했을 때는 감자튀김이 식고 눅눅해져 있었어요.",
+        "context": "일상 / 배달"
+      },
+      {
+        "en": "Nobody likes a soggy pizza crust.",
+        "ko": "눅눅한 피자 도우를 좋아하는 사람은 아무도 없죠.",
+        "context": "식사 대화"
+      }
+    ]
+  },
+  {
+    "id": "food-018",
+    "english": "charred",
+    "ipa": "/tʃɑːrd/",
+    "pos": "형용사 · Adjective",
+    "korean": "겉이 살짝 그을린, 직화로 구운",
+    "nuance": "완전히 타버린(burnt) 게 아니라, 고온에서 겉면만 먹음직스럽게 그을려 불향과 고소함을 살린 상태를 뜻합니다. 고급 레스토랑 메뉴판에 아주 자주 나옵니다.",
+    "sentences": [
+      {
+        "en": "The charred octopus was served over a creamy chickpea purée.",
+        "ko": "겉을 노릇하게 그을린 문어 구이가 부드러운 병아리콩 퓨레 위에 올라가 나왔어요.",
+        "context": "파인 다이닝"
+      },
+      {
+        "en": "Lightly charred scallions add a sweet, smoky note to the dish.",
+        "ko": "살짝 그을린 대파가 요리에 달콤하면서도 은은한 불향을 더해 줍니다.",
+        "context": "요리 / 맛 묘사"
+      },
+      {
+        "en": "I love Neapolitan pizza with a nicely charred crust.",
+        "ko": "테두리가 먹음직스럽게 살짝 그을린 나폴리 피자를 좋아해요.",
+        "context": "식당 / 취향"
+      }
+    ]
+  },
+  {
+    "id": "food-019",
+    "english": "braised",
+    "ipa": "/breɪzd/",
+    "pos": "형용사 · Adjective",
+    "korean": "뭉근히 조린, 약불에 오래 익힌",
+    "nuance": "재료를 살짝 볶은 뒤 소량의 육수나 소스를 부어 약불에서 천천히 익히는 조리법입니다. 갈비찜(braised short ribs), 무조림, 장조림 등을 설명할 때 핵심 단어입니다.",
+    "sentences": [
+      {
+        "en": "Galbijjim is essentially Korean braised short ribs in a sweet soy glaze.",
+        "ko": "갈비찜은 쉽게 말해 달콤한 간장 양념에 뭉근히 조린 한국식 소갈비 요리예요.",
+        "context": "한식 설명"
+      },
+      {
+        "en": "The braised pork belly literally melted as soon as it hit my tongue.",
+        "ko": "오래 조린 삼겹살 요리가 혀에 닿자마자 말 그대로 녹아내렸어요.",
+        "context": "식당 / 감상"
+      },
+      {
+        "en": "I'll have the red wine braised lamb shank for my main course.",
+        "ko": "메인 요리로는 레드 와인에 조린 양 정강이 요리로 할게요.",
+        "context": "다이닝 / 주문"
+      }
+    ]
+  },
+  {
+    "id": "food-020",
+    "english": "infused with",
+    "ipa": "/ɪnˈfjuːzd wɪð/",
+    "pos": "동사구 · Verb Phrase",
+    "korean": "~의 향(풍미)이 은은하게 배어든",
+    "nuance": "허브, 트러플, 마늘, 차 등의 향이 기름이나 육수, 디저트에 자연스럽게 스며들어 있을 때 쓰는 세련된 표현입니다.",
+    "sentences": [
+      {
+        "en": "They drizzle the pasta with olive oil infused with garlic and rosemary.",
+        "ko": "파스타 위에 마늘과 로즈마리 향이 배어든 올리브 오일을 뿌려 줍니다.",
+        "context": "메뉴 설명"
+      },
+      {
+        "en": "The broth is infused with ginger and green onions for a clean finish.",
+        "ko": "깔끔한 뒷맛을 위해 육수에 생강과 대파 향을 은은하게 우려냈어요.",
+        "context": "요리 / 맛 묘사"
+      },
+      {
+        "en": "We ordered a pot of black tea infused with bergamot and dried peach.",
+        "ko": "베르가못과 말린 복숭아 향이 어우러진 홍차 한 주전자를 시켰어요.",
+        "context": "카페 / 티타임"
+      }
+    ]
+  },
+  {
+    "id": "food-021",
+    "english": "melt in your mouth",
+    "ipa": "/melt ɪn jʊr maʊθ/",
+    "pos": "관용구 · Idiom",
+    "korean": "입에서 살살 녹다",
+    "nuance": "한우, 참치 뱃살, 티라미수처럼 식감이 극도로 부드러워서 씹을 새도 없이 녹아내리는 느낌을 강조할 때 씁니다.",
+    "sentences": [
+      {
+        "en": "The marbled Hanwoo beef practically melts in your mouth.",
+        "ko": "마블링이 좋은 한우는 입에 넣자마자 살살 녹아요.",
+        "context": "한식 설명 / 접대"
+      },
+      {
+        "en": "You have to try the fatty tuna—it's melt-in-your-mouth good.",
+        "ko": "참치 뱃살 꼭 드셔 보세요. 입에서 살살 녹을 정도로 맛있어요.",
+        "context": "식당 / 추천"
+      },
+      {
+        "en": "The cheesecake was so light and creamy that it melted in my mouth.",
+        "ko": "치즈케이크가 너무 가볍고 크리미해서 입안에서 사르르 녹았어요.",
+        "context": "디저트 / 감상"
+      }
+    ]
+  },
+  {
+    "id": "food-022",
+    "english": "piping hot",
+    "ipa": "/ˈpaɪpɪŋ hɑːt/",
+    "pos": "형용사구 · Adjective Phrase",
+    "korean": "김이 모락모락 나는, 방금 나와 아주 뜨거운",
+    "nuance": "국물 요리, 돌솥비빔밥, 갓 튀긴 음식 등이 식지 않고 아주 뜨끈뜨끈하게 서빙되었을 때 긍정적으로 쓰는 표현입니다.",
+    "sentences": [
+      {
+        "en": "Be careful—the stone pot comes out piping hot.",
+        "ko": "조심하세요, 돌솥이 아주 뜨겁게 달궈져 나와요.",
+        "context": "식당 / 안내"
+      },
+      {
+        "en": "The dumplings were served piping hot straight from the steamer.",
+        "ko": "만두가 찜기에서 방금 나와 김이 모락모락 나는 상태로 서빙되었어요.",
+        "context": "식당 / 리뷰"
+      },
+      {
+        "en": "I love dipping crusty bread into a piping hot bowl of soup.",
+        "ko": "김이 모락모락 나는 수프에 겉이 바삭한 빵을 찍어 먹는 걸 좋아해요.",
+        "context": "일상 / 식사"
+      }
+    ]
+  },
+  {
+    "id": "food-023",
+    "english": "dietary restriction",
+    "ipa": "/ˈdaɪəteri rɪˈstrɪkʃən/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "식단 제한 (알레르기·채식·종교 등)",
+    "nuance": "비즈니스 식사를 예약하거나 해외 손님을 초대할 때 못 먹는 음식이 있는지 정중하게 묻는 가장 표준적이고 세련된 표현입니다.",
+    "sentences": [
+      {
+        "en": "Before I book the restaurant, does anyone have any dietary restrictions?",
+        "ko": "식당을 예약하기 전에, 혹시 못 드시는 음식이나 식단 제한이 있으신 분 계신가요?",
+        "context": "비즈니스 / 회식 준비"
+      },
+      {
+        "en": "The chef was very accommodating of our client's dietary restrictions.",
+        "ko": "셰프님이 고객사의 식단 제한 사항을 아주 세심하게 배려해 주셨어요.",
+        "context": "비즈니스 다이닝"
+      },
+      {
+        "en": "Please let the server know if you have any allergies or dietary restrictions.",
+        "ko": "알레르기나 못 드시는 음식이 있으면 직원에게 꼭 말씀해 주세요.",
+        "context": "식당 / 안내"
+      }
+    ]
+  },
+  {
+    "id": "food-024",
+    "english": "on the side",
+    "ipa": "/ɑːn ðə saɪd/",
+    "pos": "부사구 · Adverbial Phrase",
+    "korean": "(소스·재료 등을) 따로 담아, 별도로",
+    "nuance": "드레싱, 소스, 고수, 치즈 등을 음식에 섞지 말고 작은 그릇에 따로 달라고 요청할 때 쓰는 필수 주문 표현입니다.",
+    "sentences": [
+      {
+        "en": "Can I get the Caesar salad with the dressing on the side?",
+        "ko": "시저 샐러드 주문할게요, 드레싱은 따로 담아 주시겠어요?",
+        "context": "식당 / 주문"
+      },
+      {
+        "en": "I'm not a big fan of cilantro, so could we have that on the side?",
+        "ko": "제가 고수를 별로 안 좋아해서, 그건 따로 내어 주실 수 있을까요?",
+        "context": "식당 / 주문"
+      },
+      {
+        "en": "The steak comes with mashed potatoes and grilled asparagus on the side.",
+        "ko": "스테이크에는 매시드 포테이토와 구운 아스파라거스가 곁들임으로 나옵니다.",
+        "context": "메뉴 설명"
+      }
+    ]
+  },
+  {
+    "id": "food-025",
+    "english": "substitute",
+    "ipa": "/ˈsʌbstɪtuːt/",
+    "pos": "동사 · Verb",
+    "korean": "(메뉴의 재료·사이드를) ~로 대체하다, 바꾸다",
+    "nuance": "주문할 때 사이드 메뉴나 재료를 다른 것으로 변경할 수 있는지 정중하게 물을 때 씁니다. 'substitute A for B'(B 대신 A로 바꾸다) 또는 'substitute B with A' 형태로 자주 씁니다.",
+    "sentences": [
+      {
+        "en": "Would it be possible to substitute the fries with a side salad?",
+        "ko": "감자튀김 대신 사이드 샐러드로 바꿀 수 있을까요?",
+        "context": "식당 / 주문"
+      },
+      {
+        "en": "Can I substitute oat milk for regular milk in my latte?",
+        "ko": "라떼에 일반 우유 대신 오트 밀크로 변경할 수 있나요?",
+        "context": "카페 / 주문"
+      },
+      {
+        "en": "They happily substituted tofu for pork to make the dish vegetarian.",
+        "ko": "채식 메뉴로 만들어 달라고 하니 흔쾌히 돼지고기 대신 두부로 바꿔 주셨어요.",
+        "context": "식당 / 경험"
+      }
+    ]
+  },
+  {
+    "id": "food-026",
+    "english": "portion",
+    "ipa": "/ˈpɔːrʃən/",
+    "pos": "명사 · Noun",
+    "korean": "(음식의) 1인분, 양",
+    "nuance": "식당에서 나오는 음식의 양이 많거나 적을 때 'generous portion(푸짐한 양)', 'small portion(적은 양)'처럼 씁니다. quantity보다 훨씬 자연스럽습니다.",
+    "sentences": [
+      {
+        "en": "The portions here are huge, so we might want to share an appetizer.",
+        "ko": "여기 음식 양이 엄청 많아서 애피타이저는 나눠 먹는 게 좋겠어요.",
+        "context": "식당 / 주문 상의"
+      },
+      {
+        "en": "Each course comes in a small portion, so you won't feel overly stuffed.",
+        "ko": "코스마다 양이 아담하게 나와서 너무 과하게 배부르지는 않을 거예요.",
+        "context": "파인 다이닝"
+      },
+      {
+        "en": "They're known for serving generous portions at reasonable prices.",
+        "ko": "그 집은 합리적인 가격에 양을 푸짐하게 주기로 유명해요.",
+        "context": "맛집 소개"
+      }
+    ]
+  },
+  {
+    "id": "food-027",
+    "english": "filling",
+    "ipa": "/ˈfɪlɪŋ/",
+    "pos": "형용사 · Adjective",
+    "korean": "배가 금방 차는, 든든한",
+    "nuance": "내가 배부르다는 'I'm full'과 달리, 음식 자체가 포만감이 크고 든든하다는 성질을 나타낼 때 씁니다. 'It's very filling'은 아주 자주 쓰는 표현입니다.",
+    "sentences": [
+      {
+        "en": "The avocado toast looks light, but it's surprisingly filling.",
+        "ko": "아보카도 토스트가 가벼워 보이는데 생각보다 꽤 든든하네요.",
+        "context": "브런치 / 대화"
+      },
+      {
+        "en": "Let's not order too many sides—the pasta alone is pretty filling.",
+        "ko": "사이드 메뉴를 너무 많이 시키지 말아요, 파스타만으로도 꽤 배부르거든요.",
+        "context": "식당 / 주문"
+      },
+      {
+        "en": "I need something quick and filling between meetings.",
+        "ko": "회의 사이에 빠르고 든든하게 먹을 만한 게 필요해요.",
+        "context": "직장 / 일상"
+      }
+    ]
+  },
+  {
+    "id": "food-028",
+    "english": "pairing",
+    "ipa": "/ˈperɪŋ/",
+    "pos": "명사 · Noun",
+    "korean": "페어링, 음식과 술(음료)의 조화",
+    "nuance": "와인, 사케, 전통주, 차 등을 요리와 어울리게 매칭하는 것을 말합니다. 소믈리에나 서버에게 추천을 받을 때 자연스럽게 쓸 수 있습니다.",
+    "sentences": [
+      {
+        "en": "Could you recommend a good wine pairing for the grilled sea bass?",
+        "ko": "농어 구이에 잘 어울리는 와인 페어링을 추천해 주실 수 있나요?",
+        "context": "파인 다이닝 / 주문"
+      },
+      {
+        "en": "We opted for the tasting menu with the traditional liquor pairing.",
+        "ko": "우리는 전통주 페어링이 포함된 테이스팅 메뉴로 선택했어요.",
+        "context": "비즈니스 다이닝"
+      },
+      {
+        "en": "Crispy savory pancakes and cold makgeolli are a classic Korean pairing.",
+        "ko": "바삭한 전과 시원한 막걸리는 한국의 대표적인 찰떡궁합이에요.",
+        "context": "한식 설명"
+      }
+    ]
+  },
+  {
+    "id": "food-029",
+    "english": "go easy on",
+    "ipa": "/ɡoʊ ˈiːzi ɑːn/",
+    "pos": "동사구 · Phrasal Verb",
+    "korean": "~을 조금만 넣다, ~을 덜 먹다(자제하다)",
+    "nuance": "요리할 때나 주문할 때 특정 재료(소금, 얼음, 매운맛 등)를 약하게 해 달라고 하거나, 스스로 특정 음식을 줄이고 있다고 말할 때 씁니다.",
+    "sentences": [
+      {
+        "en": "Could you go easy on the chili? I'm not great with spicy food.",
+        "ko": "고추는 조금만 넣어 주실 수 있을까요? 제가 매운 걸 잘 못 먹어서요.",
+        "context": "식당 / 주문"
+      },
+      {
+        "en": "I'm trying to go easy on carbs during the week.",
+        "ko": "평일에는 탄수화물을 좀 줄여 보려고 노력 중이에요.",
+        "context": "일상 / 식단 관리"
+      },
+      {
+        "en": "Go easy on the bread basket—the main course is massive.",
+        "ko": "식전 빵은 조금만 드세요, 메인 요리가 엄청 푸짐하게 나와요.",
+        "context": "식사 대화"
+      }
+    ]
+  },
+  {
+    "id": "food-030",
+    "english": "dig in",
+    "ipa": "/dɪɡ ɪn/",
+    "pos": "동사구 · Phrasal Verb",
+    "korean": "맛있게 먹기 시작하다, 자, 드세요!",
+    "nuance": "음식이 다 나왔을 때 호스트가 손님들에게 편하게 먹기 시작하라고 권하거나, 다 같이 식사를 시작할 때 쓰는 가장 자연스러운 표현입니다.",
+    "sentences": [
+      {
+        "en": "Everything looks amazing—please, dig in before it gets cold!",
+        "ko": "음식이 다 너무 맛있어 보이네요. 식기 전에 어서 드세요!",
+        "context": "식사 호스팅"
+      },
+      {
+        "en": "Don't wait for my drink to arrive; go ahead and dig in.",
+        "ko": "제 음료 나올 때까지 기다리지 마시고 먼저 드세요.",
+        "context": "비즈니스 점심"
+      },
+      {
+        "en": "We were starving after the flight, so we immediately dug in.",
+        "ko": "비행 후에 너무 배가 고파서 바로 허겁지겁 먹기 시작했어요.",
+        "context": "여행 / 일상"
+      }
+    ]
+  },
+  {
+    "id": "food-031",
+    "english": "box up",
+    "ipa": "/bɑːks ʌp/",
+    "pos": "동사구 · Phrasal Verb",
+    "korean": "(남은 음식을) 포장해 주다, 싸다",
+    "nuance": "식당에서 남은 음식을 집에 가져가고 싶을 때 'wrap it'보다 미국·영어권 식당에서 훨씬 자연스럽고 세련되게 쓰이는 표현입니다.",
+    "sentences": [
+      {
+        "en": "Could we get the rest of this boxed up to go?",
+        "ko": "남은 음식 좀 포장해 주실 수 있을까요?",
+        "context": "식당 / 마무리"
+      },
+      {
+        "en": "The server kindly offered to box up our leftover pizza.",
+        "ko": "직원분이 친절하게 남은 피자를 포장해 주겠다고 하셨어요.",
+        "context": "식당 / 경험"
+      },
+      {
+        "en": "I'll box this up—it'll make a great lunch tomorrow.",
+        "ko": "이건 싸 갈래요. 내일 점심으로 먹으면 딱 좋겠어요.",
+        "context": "일상 / 식사"
+      }
+    ]
+  },
+  {
+    "id": "food-032",
+    "english": "pick up the tab",
+    "ipa": "/pɪk ʌp ðə tæb/",
+    "pos": "관용구 · Idiom",
+    "korean": "계산을 맡다, 밥값을 내다, 한턱내다",
+    "nuance": "비즈니스 접대나 모임에서 누군가 전체 식사 비용을 계산할 때 쓰는 아주 자연스러운 성인 영어 표현입니다. 'pay for everyone'보다 훨씬 세련됩니다.",
+    "sentences": [
+      {
+        "en": "Please put your wallet away—I'm picking up the tab tonight.",
+        "ko": "지갑 넣으세요. 오늘 저녁은 제가 계산하겠습니다.",
+        "context": "비즈니스 접대"
+      },
+      {
+        "en": "Since you traveled all this way to meet us, let us pick up the tab.",
+        "ko": "저희를 만나러 먼 길 와 주셨으니 식사는 저희가 대접할게요.",
+        "context": "비즈니스 다이닝"
+      },
+      {
+        "en": "My manager picked up the tab for the whole team after the product launch.",
+        "ko": "제품 출시 후에 팀장님이 팀 전체 회식비를 내주셨어요.",
+        "context": "직장 / 회식"
+      }
+    ]
+  },
+  {
+    "id": "food-033",
+    "english": "split the bill",
+    "ipa": "/splɪt ðə bɪl/",
+    "pos": "동사구 · Verb Phrase",
+    "korean": "계산을 나누다, 더치페이하다",
+    "nuance": "한국에서 흔히 쓰는 'Dutch pay'는 콩글리시입니다. 원어민은 'split the bill' 또는 'go Dutch'를 쓰며, 식당에서 카드를 나눠 결제할 때도 'split the bill'이 가장 자연스럽습니다.",
+    "sentences": [
+      {
+        "en": "Excuse me, would it be okay if we split the bill three ways?",
+        "ko": "실례지만, 계산을 세 명이서 나눠서 결제해도 괜찮을까요?",
+        "context": "식당 / 결제"
+      },
+      {
+        "en": "Let's just split the bill evenly to keep things simple.",
+        "ko": "간단하게 그냥 똑같이 나눠서 계산하죠.",
+        "context": "모임 / 정산"
+      },
+      {
+        "en": "Do you want to split the bill, or should I put it on my card and you can Venmo me?",
+        "ko": "카드를 나눠서 긁을까요, 아니면 제가 결제하고 나중에 송금해 주실래요?",
+        "context": "일상 / 결제"
+      }
+    ]
+  },
+  {
+    "id": "food-034",
+    "english": "ambiance",
+    "ipa": "/ˈæmbiəns/",
+    "pos": "명사 · Noun",
+    "korean": "(식당·공간의) 분위기, 무드",
+    "nuance": "조명, 음악, 인테리어, 소음 수준 등 레스토랑의 전반적인 분위기를 품격 있게 표현할 때 씁니다. ambience로 철자하기도 합니다.",
+    "sentences": [
+      {
+        "en": "The restaurant has a warm, intimate ambiance that's perfect for client dinners.",
+        "ko": "그 식당은 따뜻하고 아늑한 분위기라 고객사 저녁 식사 자리에 딱이에요.",
+        "context": "비즈니스 다이닝"
+      },
+      {
+        "en": "Honestly, we go there as much for the ambiance as for the food.",
+        "ko": "솔직히 음식도 음식이지만 분위기 때문에 그곳에 가는 비중도 커요.",
+        "context": "맛집 리뷰"
+      },
+      {
+        "en": "Dim lighting and soft jazz gave the lounge a relaxed ambiance.",
+        "ko": "은은한 조명과 잔잔한 재즈 음악 덕분에 라운지가 아주 편안한 분위기였어요.",
+        "context": "다이닝 / 묘사"
+      }
+    ]
+  },
+  {
+    "id": "food-035",
+    "english": "attentive",
+    "ipa": "/əˈtentɪv/",
+    "pos": "형용사 · Adjective",
+    "korean": "세심한, 잘 챙겨주는 (서비스가 좋은)",
+    "nuance": "레스토랑 서비스가 부담스럽지 않으면서도 물 잔을 제때 채워주거나 필요한 것을 먼저 알아차려 주는 훌륭한 응대를 칭찬할 때 쓰는 표현입니다.",
+    "sentences": [
+      {
+        "en": "The staff was attentive without ever feeling intrusive.",
+        "ko": "직원분들이 부담스럽지 않으면서도 아주 세심하게 잘 챙겨 주셨어요.",
+        "context": "식당 / 리뷰"
+      },
+      {
+        "en": "We had a wonderful server who was super attentive to our table all evening.",
+        "ko": "저녁 내내 우리 테이블을 정말 세심하게 신경 써 주신 훌륭한 서버분을 만났어요.",
+        "context": "다이닝 / 후기"
+      },
+      {
+        "en": "For a formal business dinner, attentive service makes all the difference.",
+        "ko": "격식 있는 비즈니스 저녁 자리에서는 세심한 서비스가 정말 큰 차이를 만듭니다.",
+        "context": "비즈니스 에티켓"
+      }
+    ]
+  },
+  {
+    "id": "food-036",
+    "english": "hidden gem",
+    "ipa": "/ˌhɪdən ˈdʒem/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "숨은 맛집, 나만 알고 싶은 보석 같은 곳",
+    "nuance": "대중적으로 크게 알려지지는 않았지만 음식과 분위기가 훌륭한 레스토랑이나 카페를 소개할 때 쓰는 가장 인기 있는 표현입니다.",
+    "sentences": [
+      {
+        "en": "There's a hidden gem of a noodle shop tucked away in that alley.",
+        "ko": "저 골목 안쪽에 숨은 맛집 같은 국숫집이 하나 있어요.",
+        "context": "맛집 추천"
+      },
+      {
+        "en": "A colleague introduced me to this hidden gem near the office.",
+        "ko": "동료가 회사 근처에 있는 이 숨은 맛집을 소개해 줬어요.",
+        "context": "직장 / 일상"
+      },
+      {
+        "en": "It used to be a hidden gem, but now you have to book weeks in advance.",
+        "ko": "예전에는 숨은 맛집이었는데, 이제는 몇 주 전에 예약해야 갈 수 있어요.",
+        "context": "식당 / 대화"
+      }
+    ]
+  },
+  {
+    "id": "food-037",
+    "english": "hole-in-the-wall",
+    "ipa": "/ˌhoʊl ɪn ðə ˈwɔːl/",
+    "pos": "명사/형용사 · Noun / Adjective",
+    "korean": "허름하지만 맛있는 작은 식당, 노포 느낌의 맛집",
+    "nuance": "인테리어는 소박하고 작지만 맛 하나만큼은 진짜배기인 로컬 식당을 애정 어리게 부를 때 씁니다. 한국어로 '허름한 노포 맛집'에 가장 가깝습니다.",
+    "sentences": [
+      {
+        "en": "The best dumplings in town are at a tiny hole-in-the-wall near the market.",
+        "ko": "이 동네에서 제일 맛있는 만두는 시장 근처의 작고 허름한 노포에서 팔아요.",
+        "context": "맛집 추천"
+      },
+      {
+        "en": "Don't judge it by the exterior—it's a classic hole-in-the-wall with incredible food.",
+        "ko": "겉모습만 보고 판단하지 마세요. 음식이 기가 막힌 진짜배기 노포 맛집이에요.",
+        "context": "로컬 식당 안내"
+      },
+      {
+        "en": "When I travel, I always look for local hole-in-the-wall spots rather than tourist traps.",
+        "ko": "여행할 때는 관광객 대상 식당보다 현지인들이 가는 작고 소박한 맛집을 꼭 찾아요.",
+        "context": "여행 / 취향"
+      }
+    ]
+  },
+  {
+    "id": "food-038",
+    "english": "hit the spot",
+    "ipa": "/hɪt ðə spɑːt/",
+    "pos": "관용구 · Idiom",
+    "korean": "딱 원하던 맛이다, 속이 확 풀리다, 최고다",
+    "nuance": "배고프거나 지쳤을 때, 혹은 특정 음식이 간절히 당길 때 그 갈증을 완벽하게 채워 주며 만족감을 줄 때 씁니다. '크, 이 맛이지!' 같은 뉘앙스입니다.",
+    "sentences": [
+      {
+        "en": "An iced Americano really hits the spot after a heavy lunch.",
+        "ko": "기름진 점심 먹고 나서 아이스 아메리카노 한 잔 마시면 딱 좋죠.",
+        "context": "직장 / 일상"
+      },
+      {
+        "en": "That hot spicy soup really hit the spot in this chilly weather.",
+        "ko": "쌀쌀한 날씨에 뜨끈하고 얼큰한 국물 먹으니까 속이 확 풀리네요.",
+        "context": "식사 감상"
+      },
+      {
+        "en": "I wasn't sure what I was craving, but these tacos totally hit the spot.",
+        "ko": "뭐가 당기는지 딱 떠오르지 않았는데, 이 타코가 완전히 정답이었어요.",
+        "context": "식당 / 만족"
+      }
+    ]
+  },
+  {
+    "id": "food-039",
+    "english": "food coma",
+    "ipa": "/ˈfuːd ˌkoʊmə/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "식곤증, 배불리 먹은 뒤 쏟아지는 졸음",
+    "nuance": "과식하거나 든든한 식사를 마친 직후에 눈꺼풀이 무거워지고 멍해지는 상태를 유머러스하고 자연스럽게 표현할 때 씁니다.",
+    "sentences": [
+      {
+        "en": "I'm fighting off a serious food coma during this 2 p.m. meeting.",
+        "ko": "오후 2시 회의 내내 지독한 식곤증과 싸우고 있어요.",
+        "context": "직장 / 일상"
+      },
+      {
+        "en": "After that massive Korean BBQ feast, we all went straight into a food coma.",
+        "ko": "고기를 그렇게 푸짐하게 먹고 나니 다들 바로 식곤증이 몰려왔어요.",
+        "context": "모임 / 일상"
+      },
+      {
+        "en": "Let's take a quick walk around the block to avoid a post-lunch food coma.",
+        "ko": "점심 먹고 식곤증 오지 않게 건물 주변 한 바퀴만 잠깐 걸어요.",
+        "context": "직장 / 점심"
+      }
+    ]
+  },
+  {
+    "id": "food-040",
+    "english": "have a sweet tooth",
+    "ipa": "/hæv ə ˈswiːt tuːθ/",
+    "pos": "관용구 · Idiom",
+    "korean": "단것을 아주 좋아하다, 디저트 마니아다",
+    "nuance": "케이크, 초콜릿, 달달한 디저트를 유독 좋아하는 성향을 자연스럽게 말할 때 쓰는 대표적인 관용구입니다.",
+    "sentences": [
+      {
+        "en": "I have a huge sweet tooth, so I always save room for dessert.",
+        "ko": "저는 단걸 엄청 좋아해서 디저트 배는 항상 남겨 둬요.",
+        "context": "식당 / 디저트"
+      },
+      {
+        "en": "I don't really have a sweet tooth, so I'll just have an espresso.",
+        "ko": "저는 단 음식을 그다지 즐기지 않아서 에스프레소만 한 잔 마실게요.",
+        "context": "비즈니스 다이닝"
+      },
+      {
+        "en": "If you have a sweet tooth, you have to try the salted caramel tart here.",
+        "ko": "단것 좋아하시면 여기 솔티드 캐러멜 타르트는 꼭 드셔 보셔야 해요.",
+        "context": "카페 / 추천"
+      }
+    ]
+  }
+]

@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#f4f6fa" media="(prefers-color-scheme: light)" />
+  <title>Fluent Vocab — 실전 영어 어휘 스튜디오</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <button type="button" id="brand-home-btn" class="brand-btn" aria-label="카테고리 홈으로 이동">
+        <span class="brand-mark" aria-hidden="true">En</span>
+        <span class="brand-text">
+          <span class="brand-title">Fluent Vocab</span>
+          <span class="brand-sub">실전 영어 어휘</span>
+        </span>
+      </button>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          id="tts-speed-btn"
+          class="header-pill-btn"
+          aria-label="영어 음성 재생 속도 전환"
+          title="영어 발음 속도 전환 (1.0x / 0.8x)"
+        >
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+          </svg>
+          <span id="tts-speed-label">1.0x</span>
+        </button>
+
+        <button
+          type="button"
+          id="export-btn"
+          class="header-btn"
+          aria-label="학습 기록을 JSON 파일로 내보내기"
+          title="학습 기록 내보내기 (.json)"
+        >
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span class="btn-label-desktop">내보내기</span>
+        </button>
+
+        <button
+          type="button"
+          id="import-btn"
+          class="header-btn"
+          aria-label="JSON 파일에서 학습 기록 가져오기"
+          title="학습 기록 가져오기 (.json)"
+        >
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="17 8 12 3 7 8"></polyline>
+            <line x1="12" y1="3" x2="12" y2="15"></line>
+          </svg>
+          <span class="btn-label-desktop">가져오기</span>
+        </button>
+        <input type="file" id="import-file-input" accept=".json,application/json" hidden />
+
+        <button
+          type="button"
+          id="theme-toggle-btn"
+          class="header-icon-btn"
+          aria-label="다크 모드 및 라이트 모드 전환"
+          title="다크 / 라이트 모드 전환"
+        >
+          <svg id="theme-icon-sun" class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg id="theme-icon-moon" class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <!-- HOME VIEW -->
+    <section id="home-view" class="view">
+      <div class="hero-card">
+        <div class="hero-copy">
+          <h1 class="hero-title">실전 성인 영어 어휘 스튜디오</h1>
+          <p class="hero-subtitle">비즈니스, 일상 대화, 미묘한 뉘앙스까지 — 20개씩 나눠 익히는 살아있는 영어 표현.</p>
+        </div>
+        <div class="hero-stats" id="overall-stats">
+          <div class="hero-stat-row">
+            <span class="hero-stat-label">전체 학습률</span>
+            <span class="hero-stat-value" id="overall-mastery-text">0 / 0 암기 완료</span>
+          </div>
+          <div class="progress-track progress-track-lg" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="overall-progress-track">
+            <div class="progress-fill" id="overall-progress-fill" style="width: 0%;"></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="category-grid" class="category-grid" aria-live="polite"></div>
+    </section>
+
+    <!-- STUDY VIEW -->
+    <section id="study-view" class="view hidden">
+      <div class="study-header">
+        <button type="button" id="back-home-btn" class="back-btn">
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+          <span>카테고리</span>
+        </button>
+
+        <div class="study-title-block">
+          <div class="study-title-row">
+            <span id="study-cat-icon" class="study-cat-icon" aria-hidden="true"></span>
+            <h1 id="study-cat-ko" class="study-cat-primary"></h1>
+            <span id="study-cat-en" class="study-cat-secondary"></span>
+          </div>
+          <div class="study-mastery-inline">
+            <span id="study-cat-progress-text">0 / 40 암기 완료</span>
+            <div class="progress-track progress-track-sm">
+              <div class="progress-fill" id="study-cat-progress-fill" style="width: 0%;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 20-Word Sub-Decks -->
+      <div class="subdeck-bar" id="subdeck-bar" role="tablist" aria-label="20개 단위 학습 세트"></div>
+
+      <!-- Mode & Filter Controls -->
+      <div class="study-toolbar">
+        <div class="segmented-control" role="tablist" aria-label="학습 모드">
+          <button type="button" id="mode-flashcards-btn" class="segment-btn active" role="tab" aria-selected="true">
+            플래시카드
+          </button>
+          <button type="button" id="mode-list-btn" class="segment-btn" role="tab" aria-selected="false">
+            단어장
+          </button>
+        </div>
+
+        <div class="toolbar-right">
+          <div class="search-wrap hidden" id="list-search-wrap">
+            <svg class="search-icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              type="search"
+              id="vocab-search-input"
+              class="search-input"
+              placeholder="영어, 한국어 뜻, 예문 검색..."
+              autocomplete="off"
+              spellcheck="false"
+            />
+            <button type="button" id="search-clear-btn" class="search-clear-btn hidden" aria-label="검색어 지우기">&times;</button>
+          </div>
+
+          <button type="button" id="shuffle-btn" class="filter-chip" aria-pressed="false" title="현재 세트 순서 섞기">
+            <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="16 3 21 3 21 8"></polyline>
+              <line x1="4" y1="20" x2="21" y2="3"></line>
+              <polyline points="21 16 21 21 16 21"></polyline>
+              <line x1="15" y1="15" x2="21" y2="21"></line>
+              <line x1="4" y1="4" x2="9" y2="9"></line>
+            </svg>
+            <span>섞기</span>
+          </button>
+
+          <label class="filter-chip toggle-chip" for="hide-mastered-checkbox">
+            <input type="checkbox" id="hide-mastered-checkbox" />
+            <span>암기 숨기기</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- FLASHCARD MODE -->
+      <div id="flashcard-mode" class="study-panel">
+        <div class="deck-status-row">
+          <span id="card-counter" class="deck-counter">1 / 20</span>
+          <div class="progress-track progress-track-xs deck-mini-track">
+            <div class="progress-fill" id="card-position-fill" style="width: 5%;"></div>
+          </div>
+          <span id="subdeck-mastered-badge" class="deck-mastered-pill">0 / 20 암기 완료</span>
+        </div>
+
+        <div id="flashcard-stage" class="flashcard-stage">
+          <div id="flashcard" class="flashcard" tabindex="0" role="button" aria-label="플래시카드. 탭하거나 스페이스바를 눌러 뒤집으세요.">
+            <div class="flashcard-inner">
+              <!-- FRONT FACE -->
+              <div class="flashcard-face flashcard-front">
+                <div class="card-top-bar">
+                  <div class="card-meta-badges">
+                    <span id="fc-front-id" class="id-badge"></span>
+                    <span id="fc-front-pos" class="pos-badge"></span>
+                  </div>
+                  <button type="button" id="fc-front-master-btn" class="master-toggle-btn" aria-label="암기 완료 전환">
+                    <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                    <span class="master-btn-text">암기 표시</span>
+                  </button>
+                </div>
+
+                <div class="card-front-body">
+                  <div class="front-word-stack">
+                    <div id="fc-front-english" class="fc-english-word"></div>
+                    <div id="fc-front-ipa" class="fc-ipa"></div>
+                  </div>
+                  <button type="button" id="fc-front-audio-btn" class="audio-btn audio-btn-lg" aria-label="영어 표현 발음 듣기">
+                    <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                      <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                      <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+                    </svg>
+                    <span>듣기</span>
+                  </button>
+                </div>
+
+                <div class="card-flip-hint">카드를 탭하거나 <kbd>Space</kbd>를 눌러 뜻과 예문 보기</div>
+              </div>
+
+              <!-- BACK FACE -->
+              <div class="flashcard-face flashcard-back">
+                <div class="card-top-bar">
+                  <div class="card-back-head">
+                    <span id="fc-back-english" class="fc-back-english"></span>
+                    <span id="fc-back-pos" class="pos-badge"></span>
+                    <button type="button" id="fc-back-audio-btn" class="audio-btn audio-btn-icon" aria-label="영어 표현 발음 듣기">
+                      <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                        <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                      </svg>
+                    </button>
+                  </div>
+                  <button type="button" id="fc-back-master-btn" class="master-toggle-btn" aria-label="암기 완료 전환">
+                    <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                    <span class="master-btn-text">암기 표시</span>
+                  </button>
+                </div>
+
+                <div class="card-back-body">
+                  <div class="meaning-block">
+                    <div id="fc-back-korean" class="fc-korean-meaning"></div>
+                    <p id="fc-back-nuance" class="fc-nuance"></p>
+                  </div>
+
+                  <div class="sentences-heading">실전 예문</div>
+                  <div id="fc-back-sentences" class="sentences-list"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Flashcard Empty State -->
+        <div id="flashcard-empty" class="empty-state hidden">
+          <div class="empty-icon" aria-hidden="true">🎉</div>
+          <h2 class="empty-title">이 세트의 모든 표현을 암기했습니다!</h2>
+          <p class="empty-desc">다시 복습하려면 "암기 숨기기"를 해제하거나 위에서 다른 세트를 선택하세요.</p>
+          <button type="button" id="fc-show-all-btn" class="primary-btn">암기한 표현 모두 보기</button>
+        </div>
+
+        <!-- Flashcard Navigation Controls -->
+        <div id="flashcard-controls" class="flashcard-controls">
+          <button type="button" id="prev-card-btn" class="nav-btn" aria-label="이전 카드">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+            <span>이전</span>
+          </button>
+
+          <button type="button" id="flip-card-btn" class="nav-btn nav-btn-accent">
+            뒤집기
+          </button>
+
+          <button type="button" id="controls-master-btn" class="nav-btn nav-btn-master" aria-label="암기 완료 전환">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span id="controls-master-label">암기</span>
+          </button>
+
+          <button type="button" id="next-card-btn" class="nav-btn" aria-label="다음 카드">
+            <span>다음</span>
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+
+        <div class="shortcuts-legend" aria-hidden="true">
+          <span><kbd>←</kbd> <kbd>→</kbd> 이동</span>
+          <span><kbd>Space</kbd> 뒤집기</span>
+          <span><kbd>S</kbd> 발음 듣기</span>
+          <span><kbd>M</kbd> 암기 표시</span>
+        </div>
+      </div>
+
+      <!-- VOCABULARY LIST MODE -->
+      <div id="list-mode" class="study-panel hidden">
+        <div class="list-meta-bar">
+          <span id="list-count-label" class="list-count-label">표현 20개 표시 중</span>
+        </div>
+        <div id="vocab-list-container" class="vocab-list"></div>
+        <div id="list-empty" class="empty-state hidden">
+          <div class="empty-icon" aria-hidden="true">🔍</div>
+          <h2 id="list-empty-title" class="empty-title">일치하는 표현이 없습니다</h2>
+          <p id="list-empty-desc" class="empty-desc">검색어를 지우거나 "암기 숨기기"를 해제해 보세요.</p>
+          <button type="button" id="list-reset-filters-btn" class="primary-btn">필터 초기화</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Import Progress Modal -->
+  <div id="import-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="import-modal-title">
+    <div class="modal-card">
+      <h2 id="import-modal-title" class="modal-title">학습 기록 가져오기</h2>
+      <p id="import-modal-summary" class="modal-body"></p>
+      <div class="modal-actions">
+        <button type="button" id="import-merge-btn" class="primary-btn">현재 기록에 병합</button>
+        <button type="button" id="import-replace-btn" class="secondary-btn">기존 기록 덮어쓰기</button>
+        <button type="button" id="import-cancel-btn" class="ghost-btn">취소</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
