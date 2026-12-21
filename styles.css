@@ -873,8 +873,22 @@ input:focus-visible,
   }
 }
 
+.flashcard-front {
+  transform: rotateY(0deg);
+  pointer-events: auto;
+}
+
 .flashcard-back {
   transform: rotateY(180deg);
+  pointer-events: none;
+}
+
+.flashcard.is-flipped .flashcard-front {
+  pointer-events: none;
+}
+
+.flashcard.is-flipped .flashcard-back {
+  pointer-events: auto;
 }
 
 .card-top-bar {
@@ -1386,12 +1400,16 @@ kbd {
   background: rgba(15, 23, 42, 0.58);
   display: grid;
   place-items: center;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
   padding: calc(16px + env(safe-area-inset-top, 0px)) calc(16px + env(safe-area-inset-right, 0px)) calc(16px + env(safe-area-inset-bottom, 0px)) calc(16px + env(safe-area-inset-left, 0px));
 }
 
 .modal-card {
   width: 100%;
   max-width: 420px;
+  max-height: calc(100dvh - 32px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+  overflow-y: auto;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
@@ -1434,4 +1452,523 @@ kbd {
   box-shadow: var(--shadow-lg);
   max-width: calc(100vw - 32px);
   text-align: center;
+}
+
+/* ==========================================================================
+   Mobile Compact Top Chrome & Full-Viewport 100dvh Flashcard Layout
+   ========================================================================== */
+
+@media (max-width: 767px) {
+  /* 1. Compact App Header */
+  .header-inner {
+    padding: 5px calc(12px + env(safe-area-inset-right, 0px)) 5px calc(12px + env(safe-area-inset-left, 0px));
+    gap: 8px;
+  }
+
+  .brand-btn {
+    min-height: 36px;
+    padding: 2px 4px 2px 0;
+    gap: 7px;
+  }
+
+  .brand-mark {
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    font-size: 0.78rem;
+  }
+
+  .brand-title {
+    font-size: 0.94rem;
+  }
+
+  .brand-sub {
+    display: none;
+  }
+
+  .header-actions {
+    gap: 5px;
+  }
+
+  .header-pill-btn,
+  .header-btn,
+  .header-icon-btn {
+    min-height: 34px;
+    min-width: 34px;
+    padding: 0 8px;
+    font-size: 0.78rem;
+    gap: 4px;
+  }
+
+  .header-icon-btn {
+    padding: 0;
+  }
+
+  .header-actions .icon-sm {
+    width: 16px;
+    height: 16px;
+  }
+
+  /* 2. Compact Study Header (Single Row) */
+  .study-header {
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+
+  .back-btn {
+    min-height: 34px;
+    padding: 0 9px;
+    gap: 4px;
+    font-size: 0.78rem;
+    flex-shrink: 0;
+  }
+
+  .back-btn .icon-sm {
+    width: 15px;
+    height: 15px;
+  }
+
+  .study-title-block {
+    flex: 1;
+    min-width: 0;
+    gap: 2px;
+  }
+
+  .study-title-row {
+    flex-wrap: nowrap;
+    gap: 5px;
+    min-width: 0;
+  }
+
+  .study-cat-icon {
+    font-size: 1rem;
+    flex-shrink: 0;
+  }
+
+  .study-cat-primary {
+    font-size: 0.92rem;
+    line-height: 1.2;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .study-cat-secondary {
+    display: none;
+  }
+
+  .study-mastery-inline {
+    gap: 6px;
+    font-size: 0.72rem;
+    line-height: 1.2;
+  }
+
+  .study-mastery-inline .progress-track-sm {
+    height: 5px;
+    flex: 1;
+    max-width: 110px;
+  }
+
+  /* 3. Slim Sub-Deck Pills */
+  .subdeck-bar {
+    gap: 6px;
+    padding: 0 0 2px;
+    margin-bottom: 6px;
+    scrollbar-width: none;
+  }
+
+  .subdeck-bar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .subdeck-btn {
+    min-height: 32px;
+    padding: 4px 10px;
+    gap: 5px;
+    font-size: 0.78rem;
+  }
+
+  .subdeck-count {
+    font-size: 0.7rem;
+    padding: 1px 6px;
+  }
+
+  /* 4. Compact Study Toolbar */
+  .study-toolbar {
+    gap: 6px;
+    margin-bottom: 8px;
+  }
+
+  body.flashcard-screen-active .study-toolbar {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    margin-bottom: 6px;
+  }
+
+  .segmented-control {
+    padding: 2px;
+    gap: 2px;
+    flex-shrink: 0;
+  }
+
+  .segment-btn {
+    min-height: 30px;
+    padding: 0 9px;
+    font-size: 0.76rem;
+    white-space: nowrap;
+  }
+
+  body.flashcard-screen-active .toolbar-right {
+    flex-wrap: nowrap;
+    gap: 5px;
+    justify-content: flex-end;
+  }
+
+  .filter-chip {
+    min-height: 34px;
+    padding: 0 8px;
+    gap: 4px;
+    font-size: 0.76rem;
+    white-space: nowrap;
+  }
+
+  .filter-chip .icon-xs {
+    width: 14px;
+    height: 14px;
+  }
+
+  .toggle-chip input[type="checkbox"] {
+    width: 14px;
+    height: 14px;
+  }
+
+  /* 5. Compact Deck Status Row */
+  .deck-status-row {
+    width: 100%;
+    margin: 0 auto 6px;
+    gap: 8px;
+  }
+
+  .deck-counter {
+    font-size: 0.78rem;
+  }
+
+  .progress-track-xs {
+    height: 5px;
+  }
+
+  .deck-mastered-pill {
+    font-size: 0.72rem;
+    padding: 2px 8px;
+  }
+
+  /* Hide desktop keyboard shortcuts legend on mobile viewports */
+  .shortcuts-legend {
+    display: none;
+  }
+}
+
+/* Full-Viewport 100dvh Locked Flex Layout for Mobile Flashcard View
+   (min-height: 480px ensures portrait phones & Capacitor iOS lock to 100dvh
+   while ultra-short landscape phones remain comfortably usable) */
+@media (max-width: 767px) and (min-height: 480px) {
+  html.flashcard-screen-active {
+    height: 100dvh;
+    max-height: 100dvh;
+    overflow: hidden;
+    overscroll-behavior: none;
+  }
+
+  body.flashcard-screen-active {
+    display: flex;
+    flex-direction: column;
+    height: 100dvh;
+    max-height: 100dvh;
+    min-height: 0;
+    overflow: hidden;
+    overscroll-behavior: none;
+    padding-bottom: 0;
+  }
+
+  body.flashcard-screen-active .app-header {
+    position: relative;
+    flex-shrink: 0;
+  }
+
+  body.flashcard-screen-active .app-main {
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 6px calc(12px + env(safe-area-inset-right, 0px)) calc(10px + env(safe-area-inset-bottom, 0px)) calc(12px + env(safe-area-inset-left, 0px));
+  }
+
+  body.flashcard-screen-active #study-view {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+  }
+
+  body.flashcard-screen-active .study-header,
+  body.flashcard-screen-active .subdeck-bar,
+  body.flashcard-screen-active .study-toolbar {
+    flex-shrink: 0;
+  }
+
+  body.flashcard-screen-active #flashcard-mode {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+  }
+
+  body.flashcard-screen-active .deck-status-row {
+    flex-shrink: 0;
+  }
+
+  /* Fluid, Centered Flashcard Wrapper */
+  body.flashcard-screen-active .flashcard-stage {
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  body.flashcard-screen-active .flashcard {
+    width: 100%;
+    height: 100%;
+    max-height: 100%;
+  }
+
+  body.flashcard-screen-active .flashcard-inner {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  body.flashcard-screen-active .flashcard-face {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    overflow: hidden;
+    padding: clamp(12px, 2dvh, 22px) clamp(14px, 4vw, 22px);
+    box-shadow: var(--shadow-md);
+  }
+
+  /* Responsive Card Chrome & Front Face Typography */
+  body.flashcard-screen-active .card-top-bar {
+    flex-shrink: 0;
+    gap: 6px;
+    margin-bottom: clamp(6px, 1.2dvh, 14px);
+    align-items: flex-start;
+  }
+
+  body.flashcard-screen-active .card-meta-badges,
+  body.flashcard-screen-active .card-back-head {
+    flex: 1;
+    min-width: 0;
+    gap: 5px;
+  }
+
+  body.flashcard-screen-active .id-badge,
+  body.flashcard-screen-active .pos-badge {
+    font-size: clamp(0.68rem, 1.9vw, 0.74rem);
+    padding: 3px 8px;
+  }
+
+  body.flashcard-screen-active .master-toggle-btn {
+    min-height: 32px;
+    padding: 0 9px;
+    gap: 4px;
+    font-size: 0.76rem;
+  }
+
+  body.flashcard-screen-active .master-toggle-btn .icon-sm {
+    width: 14px;
+    height: 14px;
+  }
+
+  body.flashcard-screen-active .card-front-body {
+    flex: 1;
+    min-height: 0;
+    gap: clamp(12px, 2.4dvh, 22px);
+    padding: clamp(6px, 1.2dvh, 16px) 4px;
+    overflow-y: auto;
+  }
+
+  body.flashcard-screen-active .front-word-stack {
+    gap: clamp(4px, 0.9dvh, 8px);
+    max-width: 100%;
+  }
+
+  body.flashcard-screen-active .fc-english-word {
+    font-size: clamp(1.48rem, 6.4vw, 2.45rem);
+    line-height: 1.18;
+    word-break: normal;
+    overflow-wrap: break-word;
+  }
+
+  body.flashcard-screen-active .fc-ipa {
+    font-size: clamp(0.84rem, 2.5vw, 0.98rem);
+  }
+
+  body.flashcard-screen-active .audio-btn-lg {
+    min-height: clamp(40px, 5.6dvh, 48px);
+    padding: 0 clamp(18px, 5vw, 24px);
+    font-size: clamp(0.86rem, 2.5vw, 0.96rem);
+    gap: 6px;
+  }
+
+  body.flashcard-screen-active .audio-btn-lg .icon-md {
+    width: 19px;
+    height: 19px;
+  }
+
+  body.flashcard-screen-active .card-flip-hint {
+    flex-shrink: 0;
+    font-size: clamp(0.72rem, 2.1vw, 0.8rem);
+    padding-top: clamp(8px, 1.2dvh, 12px);
+  }
+
+  /* Responsive Back Face with Contained Internal Scroll Fallback */
+  body.flashcard-screen-active .card-back-head {
+    align-items: center;
+    gap: 5px;
+  }
+
+  body.flashcard-screen-active .fc-back-english {
+    font-size: clamp(0.98rem, 3.8vw, 1.28rem);
+    line-height: 1.2;
+    word-break: normal;
+    overflow-wrap: anywhere;
+  }
+
+  body.flashcard-screen-active .flashcard-back .pos-badge {
+    font-size: clamp(0.64rem, 1.7vw, 0.72rem);
+    padding: 2px 7px;
+  }
+
+  body.flashcard-screen-active .flashcard-back .card-top-bar .audio-btn-icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  body.flashcard-screen-active .audio-btn-icon {
+    width: 34px;
+    height: 34px;
+  }
+
+  body.flashcard-screen-active .audio-btn-icon .icon-sm {
+    width: 16px;
+    height: 16px;
+  }
+
+  body.flashcard-screen-active .card-back-body {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
+    gap: clamp(8px, 1.2dvh, 12px);
+    padding-right: 2px;
+  }
+
+  body.flashcard-screen-active .meaning-block {
+    gap: 5px;
+  }
+
+  body.flashcard-screen-active .fc-korean-meaning {
+    font-size: clamp(0.96rem, 3.6vw, 1.14rem);
+    line-height: 1.32;
+  }
+
+  body.flashcard-screen-active .fc-nuance {
+    font-size: clamp(0.79rem, 2.6vw, 0.88rem);
+    padding: clamp(7px, 1dvh, 10px) 10px;
+    line-height: 1.45;
+  }
+
+  body.flashcard-screen-active .sentences-heading {
+    font-size: 0.72rem;
+    margin-top: 0;
+  }
+
+  body.flashcard-screen-active .sentences-list {
+    gap: clamp(6px, 1dvh, 9px);
+  }
+
+  body.flashcard-screen-active .sentence-item {
+    padding: clamp(8px, 1.1dvh, 10px) 10px;
+    gap: 8px;
+  }
+
+  body.flashcard-screen-active .sentence-context {
+    font-size: 0.68rem;
+    padding: 1px 7px;
+    margin-bottom: 4px;
+  }
+
+  body.flashcard-screen-active .sentence-en {
+    font-size: clamp(0.84rem, 2.8vw, 0.94rem);
+    line-height: 1.38;
+    margin-bottom: 2px;
+  }
+
+  body.flashcard-screen-active .sentence-ko {
+    font-size: clamp(0.78rem, 2.5vw, 0.85rem);
+    line-height: 1.4;
+  }
+
+  /* Empty State Centered in Remaining Space */
+  body.flashcard-screen-active #flashcard-empty {
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 18px;
+  }
+
+  /* Pinned Bottom Navigation Controls */
+  body.flashcard-screen-active .flashcard-controls {
+    flex-shrink: 0;
+    width: 100%;
+    margin: 8px auto 0;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.18fr) minmax(0, 1fr);
+    gap: 6px;
+  }
+
+  body.flashcard-screen-active .nav-btn {
+    min-height: 44px;
+    padding: 0 6px;
+    gap: 3px;
+    font-size: clamp(0.76rem, 2.5vw, 0.88rem);
+    white-space: nowrap;
+  }
+
+  body.flashcard-screen-active .nav-btn .icon-sm {
+    width: 15px;
+    height: 15px;
+  }
+
+  body.flashcard-screen-active .toast {
+    bottom: calc(64px + env(safe-area-inset-bottom, 0px));
+  }
 }

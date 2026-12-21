@@ -103,6 +103,7 @@
     fcBackKorean: document.getElementById('fc-back-korean'),
     fcBackNuance: document.getElementById('fc-back-nuance'),
     fcBackSentences: document.getElementById('fc-back-sentences'),
+    cardBackBody: document.querySelector('.card-back-body'),
 
     flashcardEmpty: document.getElementById('flashcard-empty'),
     fcShowAllBtn: document.getElementById('fc-show-all-btn'),
@@ -674,6 +675,12 @@
     window.scrollTo({ top: 0, behavior: 'instant' });
   }
 
+  function syncViewportLayoutClass() {
+    const isFlashcardScreen = state.view === 'study' && state.studyMode === 'flashcards';
+    document.documentElement.classList.toggle('flashcard-screen-active', isFlashcardScreen);
+    document.body.classList.toggle('flashcard-screen-active', isFlashcardScreen);
+  }
+
   function returnHome() {
     stopSpeech();
     state.view = 'home';
@@ -681,6 +688,7 @@
 
     dom.studyView.classList.add('hidden');
     dom.homeView.classList.remove('hidden');
+    syncViewportLayoutClass();
 
     renderHome();
     window.scrollTo({ top: 0, behavior: 'instant' });
@@ -771,6 +779,7 @@
     dom.listSearchWrap.classList.toggle('hidden', isFlashcards);
     dom.shuffleBtn.classList.toggle('hidden', !isFlashcards);
     dom.hideMasteredCheckbox.checked = state.hideMastered;
+    syncViewportLayoutClass();
   }
 
   /* ========================================================================
@@ -826,6 +835,9 @@
     dom.fcBackSentences.innerHTML = '';
     for (const sentence of word.sentences || []) {
       dom.fcBackSentences.appendChild(createSentenceElement(sentence));
+    }
+    if (dom.cardBackBody) {
+      dom.cardBackBody.scrollTop = 0;
     }
 
     // Mastered buttons
