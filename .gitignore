@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Android build artifacts & local config
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+android/.idea/
+android/capacitor-cordova-android-plugins/build/
+
+# iOS build artifacts & CocoaPods
+ios/App/Pods/
+ios/DerivedData/
+ios/App/build/
+*.xcuserdata
+*.xcworkspace/xcuserdata/

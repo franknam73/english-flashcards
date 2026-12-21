@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#f4f6fa" media="(prefers-color-scheme: light)" />
+  <title>Privacy Policy — VocabVibe (영어조교 실전 어휘)</title>
+  <style>
+    :root {
+      --bg: #f4f6fa;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #64748b;
+      --border: #d8e0ec;
+      --accent: #4f46e5;
+      --accent-soft: #eef2ff;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --surface: #131c2e;
+        --text: #f8fafc;
+        --text-secondary: #cbd5e1;
+        --text-muted: #94a3b8;
+        --border: #273654;
+        --accent: #818cf8;
+        --accent-soft: rgba(129, 140, 248, 0.16);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Noto Sans KR', 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: calc(24px + env(safe-area-inset-top, 0px)) calc(16px + env(safe-area-inset-right, 0px)) calc(48px + env(safe-area-inset-bottom, 0px)) calc(16px + env(safe-area-inset-left, 0px));
+      -webkit-font-smoothing: antialiased;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 24px;
+    }
+
+    @media (min-width: 640px) {
+      main {
+        padding: 40px 44px;
+      }
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.75rem;
+      letter-spacing: -0.02em;
+    }
+
+    .meta {
+      margin: 0 0 28px;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 1.15rem;
+      color: var(--text);
+    }
+
+    p, li {
+      color: var(--text-secondary);
+      font-size: 0.96rem;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li + li {
+      margin-top: 6px;
+    }
+
+    .callout {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      border-radius: 0 12px 12px 0;
+      padding: 14px 16px;
+      margin: 20px 0;
+      color: var(--text);
+      font-size: 0.94rem;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 32px 0;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 24px;
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">VocabVibe · 영어조교 실전 어휘</span>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective Date: December 21, 2026 &middot; App ID: com.franknam73.vocabvibe</p>
+
+    <div class="callout">
+      <strong>Summary:</strong> VocabVibe is a local-first vocabulary study app. Your vocabulary progress and any optional Gemini API keys are stored strictly on your device and are never sent to any developer server.
+    </div>
+
+    <h2>1. Local Storage of Vocabulary Progress</h2>
+    <p>
+      VocabVibe stores your learning data — including mastered vocabulary IDs, display theme preference (light/dark mode), and text-to-speech playback speed — locally on your device using standard browser/WebView storage (<code>localStorage</code>).
+    </p>
+    <ul>
+      <li>You do not need to create an account or sign in to use VocabVibe.</li>
+      <li>Optional progress export and import (<code>.json</code>) operate entirely on your device at your request.</li>
+      <li>Deleting the app or clearing app storage permanently removes your locally stored progress.</li>
+    </ul>
+
+    <h2>2. Optional Gemini API Keys</h2>
+    <p>
+      If you choose to enter an optional Google Gemini API key for AI-assisted features, that key is stored strictly locally on your device.
+    </p>
+    <ul>
+      <li>Your API key is <strong>never</strong> collected, transmitted to, logged by, or stored on any server operated by the developer.</li>
+      <li>When optional AI features are invoked by you, requests go directly from your device to Google's Gemini API under your own key and are subject to Google's privacy policy and terms.</li>
+    </ul>
+
+    <h2>3. Data Collection, Analytics, and Third Parties</h2>
+    <p>
+      VocabVibe does not collect, sell, rent, or share personal information, location data, device identifiers, or usage analytics. The app contains no advertising SDKs or behavioral tracking.
+    </p>
+    <p>
+      Audio pronunciation uses your operating system's built-in Text-to-Speech (TTS) engine on-device. When connected to the internet, standard web fonts (Google Fonts) may be fetched for typography display; no personal study data is included in those requests.
+    </p>
+
+    <h2>4. Children's Privacy</h2>
+    <p>
+      Because VocabVibe does not collect any personal information from any users, it does not knowingly collect personal data from children under 13 (or the applicable age of digital consent in your jurisdiction).
+    </p>
+
+    <h2>5. Changes to This Policy</h2>
+    <p>
+      If VocabVibe's data practices change in future updates, this Privacy Policy will be updated with a new effective date before those changes take effect.
+    </p>
+
+    <h2>6. Contact</h2>
+    <p>
+      If you have questions about this Privacy Policy, please reach out via the project repository at
+      <a href="https://github.com/franknam73/english-flashcards" rel="noopener noreferrer">github.com/franknam73/english-flashcards</a>.
+    </p>
+
+    <hr />
+
+    <h2>개인정보처리방침 요약 (한국어)</h2>
+    <p>
+      <strong>VocabVibe (영어조교 실전 어휘)</strong>는 사용자의 개인정보를 수집하거나 외부 개발자 서버로 전송하지 않습니다.
+    </p>
+    <ul>
+      <li><strong>로컬 학습 기록 저장:</strong> 암기 완료 단어, 테마 설정, 발음 재생 속도 등 모든 학습 기록은 사용자 기기 내부(<code>localStorage</code>)에만 저장됩니다.</li>
+      <li><strong>선택적 Gemini API 키:</strong> 사용자가 선택적으로 입력하는 Gemini API 키는 오직 사용자 기기 내부에만 저장되며, 개발자 서버로 전송되거나 수집되지 않습니다.</li>
+      <li><strong>계정 및 추적 없음:</strong> 별도의 회원가입, 광고 SDK, 사용자 행동 분석 도구를 사용하지 않습니다.</li>
+    </ul>
+
+    <a class="back-link" href="./index.html">&larr; Back to VocabVibe</a>
+  </main>
+</body>
+</html>

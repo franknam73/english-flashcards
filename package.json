@@ -1,0 +1,20 @@
+{
+  "name": "vocabvibe-english-flashcards",
+  "version": "1.0.0",
+  "description": "VocabVibe (영어조교 실전 어휘) — Korean-to-English real-world vocabulary flashcards app packaged for web, Android, and iOS with Capacitor.",
+  "private": true,
+  "scripts": {
+    "copy:web": "node scripts/copy-web.mjs",
+    "sync": "npm run copy:web && npx cap sync",
+    "open:android": "npx cap open android",
+    "open:ios": "npx cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/core": "^9.2.0",
+    "@capacitor/ios": "^9.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.0"
+  }
+}

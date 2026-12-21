@@ -1,0 +1,90 @@
+[
+  {
+    "id": "business",
+    "titleKo": "비즈니스 · 미팅 · 업무",
+    "titleEn": "Business, Meetings & Work",
+    "icon": "💼",
+    "description": "협상, 임원 보고, 일정 조율, 협업 등 글로벌 업무 현장에서 바로 쓰는 핵심 표현.",
+    "file": "./data/business.json"
+  },
+  {
+    "id": "connectors",
+    "titleKo": "연결 표현 · 뉘앙스",
+    "titleEn": "Conversational Connectors & Nuance",
+    "icon": "💬",
+    "description": "원어민처럼 자연스럽게 화제를 전환하고 완곡하게 의견을 전하는 연결어와 추임새.",
+    "file": "./data/connectors.json"
+  },
+  {
+    "id": "emotions",
+    "titleKo": "감정과 기분",
+    "titleEn": "Emotions & Feelings",
+    "icon": "💭",
+    "description": "단순한 happy/sad를 넘어 안도감, 부담감, 씁쓸함 등 섬세한 감정을 표현하는 어휘.",
+    "file": "./data/emotions.json"
+  },
+  {
+    "id": "smalltalk",
+    "titleKo": "스몰토크 · 문화 · 여가",
+    "titleEn": "Small Talk, Media & Weekend Plans",
+    "icon": "☕",
+    "description": "전시, 영화, 여행, 날씨, 주말 계획 등 부담 없이 대화를 이어가는 표현.",
+    "file": "./data/smalltalk.json"
+  },
+  {
+    "id": "relationships",
+    "titleKo": "인간관계 · 소통 · 성향",
+    "titleEn": "Relationships & Communication",
+    "icon": "🤝",
+    "description": "신뢰 형성, 성격 묘사, 거리 두기, 연애와 사교 상황에서 쓰이는 자연스러운 표현.",
+    "file": "./data/relationships.json"
+  },
+  {
+    "id": "food",
+    "titleKo": "맛 · 음식 · 식당",
+    "titleEn": "Taste, Food & Dining",
+    "icon": "🍲",
+    "description": "식감과 풍미 묘사, 주문과 추천, 비즈니스 다이닝과 맛집 대화에 필요한 어휘.",
+    "file": "./data/food.json"
+  },
+  {
+    "id": "time",
+    "titleKo": "시간 · 기간 · 일정",
+    "titleEn": "Time & Scheduling",
+    "icon": "🗓️",
+    "description": "마감 기한, 일정 변경, 빈도와 루틴, 바쁜 스케줄을 조율할 때 쓰는 표현.",
+    "file": "./data/time.json"
+  },
+  {
+    "id": "transit",
+    "titleKo": "대중교통 · 운전 · 약속",
+    "titleEn": "Transit, Travel & Meeting Up",
+    "icon": "🚇",
+    "description": "길 안내, 교통 체증, 출장 이동, 약속 장소와 시간을 맞출 때 쓰는 실전 표현.",
+    "file": "./data/transit.json"
+  },
+  {
+    "id": "health",
+    "titleKo": "건강 · 컨디션 · 회복",
+    "titleEn": "Health, Conditioning & Recovery",
+    "icon": "🩺",
+    "description": "컨디션 난조, 수면, 통증, 병원 진료, 에너지 회복에 관한 성인 일상 어휘.",
+    "file": "./data/health.json"
+  },
+  {
+    "id": "sports",
+    "titleKo": "스포츠 · 코칭 · 운동",
+    "titleEn": "Sports, Coaching & Athletics",
+    "icon": "🏃",
+    "description": "운동 루틴, 팀워크, 기술, 체력 관리, 동료나 팀원을 격려할 때 쓰는 표현.",
+    "file": "./data/sports.json"
+  },
+  {
+    "id": "housing",
+    "titleKo": "주거 · 생활 · 심부름",
+    "titleEn": "Housing & Everyday Errands",
+    "icon": "🏙️",
+    "description": "계약과 집 관리, 은행·배송·수리 등 일상 생활과 심부름을 해결하는 어휘.",
+    "file": "./data/housing.json"
+  }
+]

@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "health-001",
+    "english": "under the weather",
+    "ipa": "/ˌʌndər ðə ˈweðər/",
+    "pos": "관용구 · Idiom",
+    "korean": "몸이 좀 안 좋은, 컨디션이 안 좋은",
+    "nuance": "심하게 아픈 건 아니지만 감기 기운이 있거나 컨디션이 떨어져서 개운치 않을 때 'sick'보다 훨씬 자연스럽고 완곡하게 쓰는 표현입니다.",
+    "sentences": [
+      {
+        "en": "I'm feeling a bit under the weather today, so I'll work from home.",
+        "ko": "오늘 컨디션이 좀 안 좋아서 재택근무하려고 합니다.",
+        "context": "직장 / 공지"
+      },
+      {
+        "en": "He's been under the weather since getting back from his London trip.",
+        "ko": "런던 출장 다녀온 뒤로 계속 몸 상태가 안 좋대요.",
+        "context": "동료 / 안부"
+      },
+      {
+        "en": "Get some rest if you're feeling under the weather—don't push yourself.",
+        "ko": "몸 안 좋으면 무리하지 말고 좀 쉬세요.",
+        "context": "일상 / 배려"
+      }
+    ]
+  },
+  {
+    "id": "health-002",
+    "english": "come down with",
+    "ipa": "/kʌm daʊn wɪð/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "(감기·병 등에) 걸리다, 앓기 시작하다",
+    "nuance": "감기, 독감, 장염처럼 비교적 가벼운 병의 증상이 막 시작되거나 걸렸을 때 'catch' 대신 원어민이 아주 자주 쓰는 표현입니다.",
+    "sentences": [
+      {
+        "en": "I think I'm coming down with something—my throat has been scratchy all morning.",
+        "ko": "아무래도 감기 걸린 것 같아요. 아침 내내 목이 칼칼하네요.",
+        "context": "일상 / 증상"
+      },
+      {
+        "en": "Half the office came down with the flu right after the holiday.",
+        "ko": "연휴 직후에 사무실 직원 절반이 독감에 걸렸어요.",
+        "context": "직장 / 대화"
+      },
+      {
+        "en": "She had to cancel dinner because her son came down with a fever.",
+        "ko": "아들이 열이 나기 시작해서 그녀는 저녁 약속을 취소해야 했어요.",
+        "context": "약속 / 취소"
+      }
+    ]
+  },
+  {
+    "id": "health-003",
+    "english": "fight off",
+    "ipa": "/faɪt ɔːf/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "(병·피로 등을) 이겨내다, 물리치다",
+    "nuance": "감기 기운이나 감염, 졸음 등이 본격적으로 심해지지 않도록 몸이나 의지로 버티고 물리친다는 뉘앙스입니다.",
+    "sentences": [
+      {
+        "en": "I've been drinking ginger tea all day to fight off a cold.",
+        "ko": "감기 기운을 떨쳐내려고 하루 종일 생강차를 마시고 있어요.",
+        "context": "일상 / 회복"
+      },
+      {
+        "en": "Getting enough sleep helps your body fight off infections more effectively.",
+        "ko": "충분히 자야 몸이 감염을 더 효과적으로 이겨낼 수 있어요.",
+        "context": "건강 / 조언"
+      },
+      {
+        "en": "I had to fight off the urge to nap during the afternoon meeting.",
+        "ko": "오후 회의 중에 쏟아지는 졸음을 참느라 애썼어요.",
+        "context": "직장 / 컨디션"
+      }
+    ]
+  },
+  {
+    "id": "health-004",
+    "english": "run down",
+    "ipa": "/ˌrʌn ˈdaʊn/",
+    "pos": "형용사 · Adjective",
+    "korean": "기력이 쇠한, 몸이 많이 지친",
+    "nuance": "과로나 수면 부족이 누적되어 면역력과 체력이 바닥난 상태를 뜻합니다. 'tired'보다 훨씬 만성적이고 체력이 고갈된 느낌입니다.",
+    "sentences": [
+      {
+        "en": "You've been working late every night—no wonder you feel run down.",
+        "ko": "매일 밤늦게까지 일했으니 몸이 축나는 것도 당연하죠.",
+        "context": "동료 / 걱정"
+      },
+      {
+        "en": "Whenever I get run down, I immediately catch a cold.",
+        "ko": "저는 체력이 좀 떨어졌다 싶으면 바로 감기에 걸려요.",
+        "context": "건강 / 체질"
+      },
+      {
+        "en": "Take a quiet weekend to rest; you look a little run down lately.",
+        "ko": "요즘 좀 지쳐 보이는데 주말에는 조용히 쉬세요.",
+        "context": "일상 / 배려"
+      }
+    ]
+  },
+  {
+    "id": "health-005",
+    "english": "out of sorts",
+    "ipa": "/ˌaʊt əv ˈsɔːrts/",
+    "pos": "관용구 · Idiom",
+    "korean": "컨디션이 영 안 좋은, 기분이 찌뿌둥한",
+    "nuance": "몸이 살짝 불편하거나 기분이 가라앉아 평소 같지 않고 찌뿌둥할 때 씁니다. 신체적·정신적 컨디션 모두에 두루 어울립니다.",
+    "sentences": [
+      {
+        "en": "I've been feeling a bit out of sorts all week without any clear reason.",
+        "ko": "이번 주 내내 딱히 이유도 없이 몸도 기분도 영 찌뿌둥하네요.",
+        "context": "일상 / 컨디션"
+      },
+      {
+        "en": "Poor sleep always leaves me out of sorts the next morning.",
+        "ko": "잠을 설친 다음 날 아침에는 늘 컨디션이 영 안 좋아요.",
+        "context": "수면 / 일상"
+      },
+      {
+        "en": "Sorry if I seemed quiet earlier—I'm just a little out of sorts today.",
+        "ko": "아까 말이 좀 없었다면 미안해요. 오늘 컨디션이 별로라서요.",
+        "context": "직장 / 양해"
+      }
+    ]
+  },
+  {
+    "id": "health-006",
+    "english": "congested",
+    "ipa": "/kənˈdʒestɪd/",
+    "pos": "형용사 · Adjective",
+    "korean": "코가 막힌, (기도·가슴이) 답답하게 막힌",
+    "nuance": "감기나 알레르기로 코가 꽉 막혔을 때 씁니다. 'stuffy nose'보다 조금 더 의학적·격식 있는 표현이라 병원이나 약국에서도 아주 유용합니다.",
+    "sentences": [
+      {
+        "en": "I'm really congested this morning, so my voice sounds a bit weird.",
+        "ko": "오늘 아침에 코가 꽉 막혀서 목소리가 좀 이상하게 들릴 거예요.",
+        "context": "통화 / 컨디션"
+      },
+      {
+        "en": "A hot shower usually helps when my sinuses feel congested.",
+        "ko": "코와 부비동이 막혀 답답할 때는 뜨거운 물로 샤워하면 좀 나아져요.",
+        "context": "일상 / 대처"
+      },
+      {
+        "en": "Do you have anything for a congested chest and a mild cough?",
+        "ko": "가슴이 답답하고 가벼운 기침이 날 때 먹는 약이 있을까요?",
+        "context": "약국 / 상담"
+      }
+    ]
+  },
+  {
+    "id": "health-007",
+    "english": "nauseous",
+    "ipa": "/ˈnɔːʃəs/",
+    "pos": "형용사 · Adjective",
+    "korean": "메스꺼운, 속이 울렁거리는",
+    "nuance": "체했거나 멀미를 하거나 약 부작용으로 속이 울렁거리고 토할 것 같은 느낌을 정확하게 표현하는 단어입니다.",
+    "sentences": [
+      {
+        "en": "I felt nauseous after eating that heavy lunch too quickly.",
+        "ko": "기름진 점심을 너무 급하게 먹었더니 속이 울렁거리네요.",
+        "context": "식사 / 증상"
+      },
+      {
+        "en": "Some antibiotics can make you feel nauseous if taken on an empty stomach.",
+        "ko": "항생제 중에는 빈속에 먹으면 메스꺼움을 유발하는 것도 있어요.",
+        "context": "약국 / 복약"
+      },
+      {
+        "en": "Reading in the back seat always makes me nauseous.",
+        "ko": "뒷좌석에서 글을 읽으면 늘 멀미가 나서 속이 안 좋아요.",
+        "context": "이동 / 일상"
+      }
+    ]
+  },
+  {
+    "id": "health-008",
+    "english": "chills",
+    "ipa": "/tʃɪlz/",
+    "pos": "명사 · Noun",
+    "korean": "오한, 으슬으슬한 한기",
+    "nuance": "보통 복수형으로 'have the chills' 또는 'get chills' 형태로 쓰며, 열이 오르기 전 몸이 으슬으슬 떨리는 오한 증상을 말합니다.",
+    "sentences": [
+      {
+        "en": "I woke up with body aches and the chills, so I checked my temperature.",
+        "ko": "몸살 기운이랑 오한이 있어서 깨자마자 체온을 재 봤어요.",
+        "context": "일상 / 증상"
+      },
+      {
+        "en": "The doctor asked if I had been experiencing fever or chills overnight.",
+        "ko": "의사 선생님이 밤사이 열이나 오한이 있었는지 물어보셨어요.",
+        "context": "병원 / 진료"
+      },
+      {
+        "en": "If you start getting chills, wrap up warm and hydrate right away.",
+        "ko": "으슬으슬 오한이 들기 시작하면 따뜻하게 덮고 수분부터 섭취하세요.",
+        "context": "건강 / 조언"
+      }
+    ]
+  },
+  {
+    "id": "health-009",
+    "english": "flare up",
+    "ipa": "/flɛər ʌp/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "(지병·염증·알레르기 등이) 갑자기 도지다, 악화되다",
+    "nuance": "잠잠하던 알레르기, 피부염, 허리 통증, 위염 같은 만성 증상이 갑자기 다시 심해질 때 쓰는 아주 정확한 표현입니다.",
+    "sentences": [
+      {
+        "en": "My allergies always flare up in April when the pollen count spikes.",
+        "ko": "꽃가루 수치가 치솟는 4월만 되면 제 알레르기가 꼭 도져요.",
+        "context": "계절 / 건강"
+      },
+      {
+        "en": "His lower back pain flared up after sitting on a ten-hour flight.",
+        "ko": "10시간 비행을 하고 났더니 그의 허리 통증이 다시 심해졌어요.",
+        "context": "여행 / 통증"
+      },
+      {
+        "en": "Stress tends to make my eczema flare up.",
+        "ko": "스트레스를 받으면 습진이 다시 올라오는 편이에요.",
+        "context": "병원 / 상담"
+      }
+    ]
+  },
+  {
+    "id": "health-010",
+    "english": "contagious",
+    "ipa": "/kənˈteɪdʒəs/",
+    "pos": "형용사 · Adjective",
+    "korean": "전염성이 있는, 옮는",
+    "nuance": "감기, 독감, 결막염 등이 다른 사람에게 옮을 수 있는지 묻거나 알릴 때 꼭 쓰는 단어입니다. 비유적으로 웃음이나 에너지가 전염될 때도 씁니다.",
+    "sentences": [
+      {
+        "en": "The doctor said I'm no longer contagious, so I can return to the office tomorrow.",
+        "ko": "의사 선생님이 이제 전염성은 없다고 하셔서 내일부터 출근해도 돼요.",
+        "context": "직장 / 복귀"
+      },
+      {
+        "en": "I'll wear a mask just in case I'm still contagious.",
+        "ko": "혹시 아직 옮길 수도 있으니까 마스크를 쓰고 있을게요.",
+        "context": "일상 / 배려"
+      },
+      {
+        "en": "Is pink eye contagious even after you start using the drops?",
+        "ko": "안약을 넣기 시작한 뒤에도 결막염은 전염성이 있나요?",
+        "context": "병원 / 질문"
+      }
+    ]
+  },
+  {
+    "id": "health-011",
+    "english": "groggy",
+    "ipa": "/ˈɡrɑːɡi/",
+    "pos": "형용사 · Adjective",
+    "korean": "몽롱한, 비몽사몽인, 정신이 덜 깬",
+    "nuance": "잠에서 막 깨어났거나, 수면 부족, 감기약 복용 등으로 머리가 멍하고 몸이 무겁게 가라앉은 상태를 묘사합니다.",
+    "sentences": [
+      {
+        "en": "That cold medicine left me feeling groggy for the rest of the afternoon.",
+        "ko": "그 감기약을 먹었더니 오후 내내 정신이 몽롱하더라고요.",
+        "context": "직장 / 복약"
+      },
+      {
+        "en": "I'm always a little groggy until I've had my first cup of coffee.",
+        "ko": "첫 잔의 커피를 마시기 전까지는 늘 좀 비몽사몽이에요.",
+        "context": "아침 / 일상"
+      },
+      {
+        "en": "Taking a nap longer than thirty minutes just makes me feel groggy.",
+        "ko": "낮잠을 30분 넘게 자면 오히려 더 몽롱하고 개운하지 않아요.",
+        "context": "수면 / 습관"
+      }
+    ]
+  },
+  {
+    "id": "health-012",
+    "english": "sleep-deprived",
+    "ipa": "/ˈsliːp dɪˌpraɪvd/",
+    "pos": "형용사 · Adjective",
+    "korean": "수면이 부족한, 잠이 모자란",
+    "nuance": "단순히 하루 늦게 잔 정도가 아니라, 필요한 수면 시간을 제대로 채우지 못해 만성적으로 잠이 부족한 상태를 정확하게 표현합니다.",
+    "sentences": [
+      {
+        "en": "I've been so sleep-deprived this week that I can barely focus.",
+        "ko": "이번 주에 너무 잠을 못 자서 집중이 거의 안 돼요.",
+        "context": "직장 / 컨디션"
+      },
+      {
+        "en": "New parents are often chronically sleep-deprived for the first few months.",
+        "ko": "초보 부모들은 처음 몇 달 동안 만성적인 수면 부족에 시달리는 경우가 많아요.",
+        "context": "일상 / 대화"
+      },
+      {
+        "en": "Driving while severely sleep-deprived can be just as dangerous as drunk driving.",
+        "ko": "극심한 수면 부족 상태에서 운전하는 건 음주운전만큼 위험할 수 있어요.",
+        "context": "안전 / 건강"
+      }
+    ]
+  },
+  {
+    "id": "health-013",
+    "english": "toss and turn",
+    "ipa": "/tɔːs ənd tɜːrn/",
+    "pos": "관용구 · Idiom",
+    "korean": "잠을 못 이루고 뒤척이다",
+    "nuance": "밤에 잠이 안 오거나 생각이 많아 침대에서 이리저리 몸을 뒤척이며 잠을 설칠 때 쓰는 가장 자연스러운 표현입니다.",
+    "sentences": [
+      {
+        "en": "I tossed and turned all night thinking about today's presentation.",
+        "ko": "오늘 발표 생각하느라 밤새 잠을 못 자고 뒤척였어요.",
+        "context": "직장 / 수면"
+      },
+      {
+        "en": "If I drink espresso after 4 p.m., I'll just toss and turn in bed.",
+        "ko": "오후 4시 넘어서 에스프레소를 마시면 침대에서 뒤척이기만 해요.",
+        "context": "일상 / 습관"
+      },
+      {
+        "en": "Instead of tossing and turning, try getting up and reading for ten minutes.",
+        "ko": "계속 뒤척이지 말고 일어나서 10분 정도 책을 읽어 보세요.",
+        "context": "수면 / 조언"
+      }
+    ]
+  },
+  {
+    "id": "health-014",
+    "english": "sluggish",
+    "ipa": "/ˈslʌɡɪʃ/",
+    "pos": "형용사 · Adjective",
+    "korean": "나른한, 둔하고 활력이 없는",
+    "nuance": "몸과 머리가 평소보다 느릿느릿하고 무거우며 에너지가 돌지 않는 상태를 말합니다. 과식 후나 운동 부족일 때 자주 씁니다.",
+    "sentences": [
+      {
+        "en": "A heavy pasta lunch always makes me feel sluggish at two o'clock.",
+        "ko": "점심에 파스타를 무겁게 먹으면 오후 2시쯤 꼭 몸이 나른하고 처져요.",
+        "context": "식사 / 컨디션"
+      },
+      {
+        "en": "I felt sluggish all morning until I went out for a brisk walk.",
+        "ko": "오전 내내 몸이 무겁고 둔했는데 빠르게 걷고 나니 좀 풀렸어요.",
+        "context": "운동 / 회복"
+      },
+      {
+        "en": "Dehydration is a surprisingly common reason people feel sluggish.",
+        "ko": "사람들이 무기력하고 처지는 의외로 흔한 원인이 수분 부족이에요.",
+        "context": "건강 / 정보"
+      }
+    ]
+  },
+  {
+    "id": "health-015",
+    "english": "drained",
+    "ipa": "/dreɪnd/",
+    "pos": "형용사 · Adjective",
+    "korean": "기운이 쏙 빠진, 완전히 지친",
+    "nuance": "배터리나 물이 쫙 빠져나가듯 신체적·정신적 에너지가 완전히 바닥났을 때 씁니다. 'exhausted'보다 에너지가 빨려 나간 느낌이 강합니다.",
+    "sentences": [
+      {
+        "en": "After six hours of back-to-back meetings, I feel completely drained.",
+        "ko": "6시간 연달아 회의를 했더니 기운이 쏙 빠졌어요.",
+        "context": "직장 / 피로"
+      },
+      {
+        "en": "Emotional stress can leave you just as drained as physical labor.",
+        "ko": "정신적인 스트레스도 육체노동만큼이나 사람을 완전히 지치게 해요.",
+        "context": "대화 / 공감"
+      },
+      {
+        "en": "I'm too drained to cook tonight—let's just order something light.",
+        "ko": "오늘 요리할 기력이 전혀 없는데 그냥 가벼운 거 시켜 먹자.",
+        "context": "일상 / 저녁"
+      }
+    ]
+  },
+  {
+    "id": "health-016",
+    "english": "burnout",
+    "ipa": "/ˈbɜːrnaʊt/",
+    "pos": "명사 · Noun",
+    "korean": "번아웃, 극심한 심신 소진",
+    "nuance": "장기간의 과도한 업무나 스트레스로 신체적·정서적 에너지가 고갈되고 의욕마저 잃은 상태를 뜻합니다. 직장인 대화에서 매우 빈번하게 쓰입니다.",
+    "sentences": [
+      {
+        "en": "Taking regular days off is essential for preventing burnout.",
+        "ko": "번아웃을 예방하려면 정기적으로 휴가를 쓰는 게 필수예요.",
+        "context": "직장 / 건강"
+      },
+      {
+        "en": "He took a month-long sabbatical to recover from severe burnout.",
+        "ko": "그는 심한 번아웃에서 회복하려고 한 달간 안식 휴가를 냈어요.",
+        "context": "동료 / 회복"
+      },
+      {
+        "en": "One early sign of burnout is feeling cynical about work you used to enjoy.",
+        "ko": "번아웃의 초기 신호 중 하나는 예전에 즐기던 일에 냉소적으로 변하는 거예요.",
+        "context": "멘탈 / 관리"
+      }
+    ]
+  },
+  {
+    "id": "health-017",
+    "english": "second wind",
+    "ipa": "/ˌsekənd ˈwɪnd/",
+    "pos": "관용구 · Idiom",
+    "korean": "다시 솟아나는 기운, 제2의 활력",
+    "nuance": "몹시 피곤하거나 지쳐 있다가 갑자기 에너지나 집중력이 다시 살아날 때 'get a second wind' 형태로 씁니다.",
+    "sentences": [
+      {
+        "en": "I was ready to call it a night, but I suddenly got a second wind around ten.",
+        "ko": "이제 자려고 했는데 10시쯤 갑자기 다시 기운이 솟아났어요.",
+        "context": "일상 / 에너지"
+      },
+      {
+        "en": "A short walk and some fresh air gave me a second wind for the afternoon.",
+        "ko": "잠깐 걸으면서 바깥바람을 쐬었더니 오후에 다시 힘이 나더라고요.",
+        "context": "직장 / 회복"
+      },
+      {
+        "en": "Wait until you hit your second wind—the second half of the run feels much easier.",
+        "ko": "숨이 한 번 트이고 기운이 다시 올라올 때까지만 버텨 보세요. 후반부 달리기가 훨씬 수월해요.",
+        "context": "운동 / 러닝"
+      }
+    ]
+  },
+  {
+    "id": "health-018",
+    "english": "recharge",
+    "ipa": "/ˌriːˈtʃɑːrdʒ/",
+    "pos": "동사 · Verb",
+    "korean": "재충전하다, 기력을 회복하다",
+    "nuance": "휴식이나 취미 활동을 통해 바닥난 체력과 정신적 에너지를 다시 채운다는 뜻으로, 'recharge my batteries' 형태로도 자주 씁니다.",
+    "sentences": [
+      {
+        "en": "I'm turning off work notifications this weekend so I can properly recharge.",
+        "ko": "이번 주말엔 제대로 재충전하려고 업무 알림을 다 꺼 두려고요.",
+        "context": "주말 / 휴식"
+      },
+      {
+        "en": "Introverts often need quiet alone time to recharge after social events.",
+        "ko": "내향적인 사람들은 모임 후에 에너지를 회복하려면 조용히 혼자 있는 시간이 필요해요.",
+        "context": "일상 / 성향"
+      },
+      {
+        "en": "Even a twenty-minute break away from screens helps me recharge.",
+        "ko": "화면에서 눈을 떼고 20분만 쉬어도 꽤 재충전이 되더라고요.",
+        "context": "직장 / 습관"
+      }
+    ]
+  },
+  {
+    "id": "health-019",
+    "english": "crash",
+    "ipa": "/kræʃ/",
+    "pos": "동사 · Verb",
+    "korean": "(에너지가) 급격히 떨어지다; 곯아떨어지다",
+    "nuance": "카페인이나 당분 효과가 끝난 뒤 에너지가 뚝 떨어질 때, 또는 너무 피곤해서 집에 오자마자 침대에 쓰러져 잠들 때 쓰는 아주 일상적인 동사입니다.",
+    "sentences": [
+      {
+        "en": "If I have a sugary snack at lunch, I always crash around three o'clock.",
+        "ko": "점심에 달달한 간식을 먹으면 오후 3시쯤 꼭 에너지가 확 떨어져요.",
+        "context": "식사 / 컨디션"
+      },
+      {
+        "en": "I was so exhausted after the flight that I crashed as soon as I hit the bed.",
+        "ko": "비행 후에 너무 피곤해서 침대에 눕자마자 그대로 곯아떨어졌어요.",
+        "context": "여행 / 수면"
+      },
+      {
+        "en": "Switching to green tea helped me avoid that mid-afternoon caffeine crash.",
+        "ko": "녹차로 바꿨더니 오후 중반에 오는 카페인 급락 현상을 피할 수 있었어요.",
+        "context": "건강 / 습관"
+      }
+    ]
+  },
+  {
+    "id": "health-020",
+    "english": "alert",
+    "ipa": "/əˈlɜːrt/",
+    "pos": "형용사 · Adjective",
+    "korean": "정신이 또렷한, 기민한, 깨어 있는",
+    "nuance": "졸리거나 멍하지 않고 머리가 맑고 집중력이 살아 있는 상태를 뜻합니다. 'stay alert'는 운전이나 업무 중 정신을 바짝 차린다는 의미로 자주 씁니다.",
+    "sentences": [
+      {
+        "en": "Getting seven hours of sleep keeps me sharp and alert throughout the day.",
+        "ko": "7시간을 자면 하루 종일 머리가 맑고 또렷하게 유지돼요.",
+        "context": "수면 / 컨디션"
+      },
+      {
+        "en": "I do my most demanding tasks in the morning when I'm most alert.",
+        "ko": "정신이 가장 또렷한 오전에 제일 까다로운 업무를 처리해요.",
+        "context": "직장 / 생산성"
+      },
+      {
+        "en": "Open a window if you need help staying alert on a long drive.",
+        "ko": "장거리 운전 중에 정신을 차리려면 창문을 좀 열어 두세요.",
+        "context": "운전 / 안전"
+      }
+    ]
+  },
+  {
+    "id": "health-021",
+    "english": "sore",
+    "ipa": "/sɔːr/",
+    "pos": "형용사 · Adjective",
+    "korean": "쑤시는, 알이 배긴, (목 등이) 따갑고 아픈",
+    "nuance": "운동 후 근육통(알 배김)이나 감기로 목이 따가울 때 쓰는 핵심 형용사입니다. 날카로운 통증보다는 뻐근하고 욱신거리는 통증에 잘 맞습니다.",
+    "sentences": [
+      {
+        "en": "My legs are super sore after yesterday's leg workout.",
+        "ko": "어제 하체 운동을 했더니 다리에 알이 단단히 배겼어요.",
+        "context": "운동 / 근육통"
+      },
+      {
+        "en": "I woke up with a sore throat and a mild headache.",
+        "ko": "아침에 일어났더니 목이 따갑고 가벼운 두통이 있어요.",
+        "context": "일상 / 증상"
+      },
+      {
+        "en": "Gentle stretching helps when your shoulders feel sore from typing all day.",
+        "ko": "하루 종일 타이핑해서 어깨가 쑤실 때는 가볍게 스트레칭하면 도움이 돼요.",
+        "context": "직장 / 관리"
+      }
+    ]
+  },
+  {
+    "id": "health-022",
+    "english": "stiff",
+    "ipa": "/stɪf/",
+    "pos": "형용사 · Adjective",
+    "korean": "뻣뻣한, 뻐근하게 굳은",
+    "nuance": "잠을 잘못 잤거나 오래 앉아 있어서 목, 어깨, 허리, 관절이 부드럽게 움직이지 않고 뻣뻣하게 굳었을 때 씁니다.",
+    "sentences": [
+      {
+        "en": "I slept on a strange pillow and woke up with a stiff neck.",
+        "ko": "익숙지 않은 베개를 베고 잤더니 목이 뻣뻣하게 담이 왔어요.",
+        "context": "아침 / 통증"
+      },
+      {
+        "en": "My knees always feel a little stiff when the weather turns cold.",
+        "ko": "날씨가 추워지면 무릎이 꼭 좀 뻣뻣하게 굳는 느낌이 들어요.",
+        "context": "계절 / 건강"
+      },
+      {
+        "en": "Try standing up every hour so your lower back doesn't get stiff.",
+        "ko": "허리가 뻣뻣해지지 않게 한 시간마다 한 번씩 일어나 보세요.",
+        "context": "직장 / 조언"
+      }
+    ]
+  },
+  {
+    "id": "health-023",
+    "english": "migraine",
+    "ipa": "/ˈmaɪɡreɪn/",
+    "pos": "명사 · Noun",
+    "korean": "편두통",
+    "nuance": "단순한 두통(headache)보다 훨씬 강도가 세고 빛·소리에 민감해지거나 메스꺼움을 동반하는 심한 두통을 가리킵니다.",
+    "sentences": [
+      {
+        "en": "I had to lie down in a dark room until my migraine subsided.",
+        "ko": "편두통이 가라앉을 때까지 어두운 방에 누워 있어야 했어요.",
+        "context": "일상 / 증상"
+      },
+      {
+        "en": "Skipping meals is one of my biggest migraine triggers.",
+        "ko": "끼니를 거르는 게 제 편두통을 유발하는 가장 큰 원인 중 하나예요.",
+        "context": "건강 / 체질"
+      },
+      {
+        "en": "She keeps prescription migraine medication in her bag at all times.",
+        "ko": "그녀는 처방받은 편두통약을 가방에 항상 넣어 다녀요.",
+        "context": "일상 / 대비"
+      }
+    ]
+  },
+  {
+    "id": "health-024",
+    "english": "pull a muscle",
+    "ipa": "/pʊl ə ˈmʌsəl/",
+    "pos": "관용구 · Idiom",
+    "korean": "근육을 삐끗하다, 근육이 늘어나다",
+    "nuance": "준비운동 없이 움직이거나 무거운 걸 들다가 근육이 삐끗하거나 살짝 다쳤을 때 가장 흔하게 쓰는 표현입니다.",
+    "sentences": [
+      {
+        "en": "I think I pulled a muscle in my back while lifting that suitcase.",
+        "ko": "그 캐리어를 들다가 허리 근육을 좀 삐끗한 것 같아요.",
+        "context": "일상 / 부상"
+      },
+      {
+        "en": "Make sure to warm up properly so you don't pull a muscle.",
+        "ko": "근육 다치지 않게 준비운동을 꼭 제대로 하세요.",
+        "context": "운동 / 주의"
+      },
+      {
+        "en": "He pulled a hamstring during soccer and has to rest for two weeks.",
+        "ko": "그는 축구하다가 햄스트링 근육이 늘어나서 2주간 쉬어야 해요.",
+        "context": "스포츠 / 회복"
+      }
+    ]
+  },
+  {
+    "id": "health-025",
+    "english": "inflammation",
+    "ipa": "/ˌɪnfləˈmeɪʃən/",
+    "pos": "명사 · Noun",
+    "korean": "염증",
+    "nuance": "관절, 목, 피부, 장 등에 염증이 생겨 붓거나 아플 때 쓰는 필수 건강 어휘입니다. 소염제는 'anti-inflammatory'라고 합니다.",
+    "sentences": [
+      {
+        "en": "The doctor prescribed medication to reduce the inflammation in my wrist.",
+        "ko": "의사 선생님이 손목 염증을 가라앉히는 약을 처방해 주셨어요.",
+        "context": "병원 / 치료"
+      },
+      {
+        "en": "Applying an ice pack for fifteen minutes can help calm inflammation.",
+        "ko": "15분 정도 냉찜질을 하면 염증을 진정시키는 데 도움이 돼요.",
+        "context": "부상 / 대처"
+      },
+      {
+        "en": "Chronic stress and poor sleep can contribute to inflammation in the body.",
+        "ko": "만성 스트레스와 수면 부족은 체내 염증을 유발할 수 있어요.",
+        "context": "건강 / 정보"
+      }
+    ]
+  },
+  {
+    "id": "health-026",
+    "english": "cramp",
+    "ipa": "/kræmp/",
+    "pos": "명사 · Noun",
+    "korean": "쥐(근육 경련); 복통, 생리통",
+    "nuance": "다리에 쥐가 날 때(leg cramp), 배가 쥐어짜듯 아플 때(stomach cramps), 생리통(period cramps) 등 근육이 꽉 수축하며 아픈 증상에 폭넓게 씁니다.",
+    "sentences": [
+      {
+        "en": "I woke up in the middle of the night with a sharp cramp in my calf.",
+        "ko": "한밤중에 종아리에 심하게 쥐가 나서 잠에서 깼어요.",
+        "context": "수면 / 통증"
+      },
+      {
+        "en": "Drinking electrolytes during long runs helps prevent muscle cramps.",
+        "ko": "장거리 달리기 중에 전해질을 마시면 근육 경련을 예방하는 데 도움이 돼요.",
+        "context": "운동 / 관리"
+      },
+      {
+        "en": "She stayed home today because she was dealing with bad stomach cramps.",
+        "ko": "그녀는 배가 심하게 아파서 오늘 집에서 쉬었어요.",
+        "context": "직장 / 병가"
+      }
+    ]
+  },
+  {
+    "id": "health-027",
+    "english": "tension headache",
+    "ipa": "/ˈtenʃən ˈhedeɪk/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "긴장성 두통",
+    "nuance": "스트레스, 눈의 피로, 목·어깨 뭉침 때문에 머리가 조이듯 지끈거리는 직장인에게 가장 흔한 유형의 두통을 말합니다.",
+    "sentences": [
+      {
+        "en": "Staring at spreadsheets all day gave me a dull tension headache.",
+        "ko": "하루 종일 스프레드시트를 들여다봤더니 묵직한 긴장성 두통이 왔어요.",
+        "context": "직장 / 증상"
+      },
+      {
+        "en": "Massaging the back of my neck usually eases a tension headache.",
+        "ko": "뒷목을 마사지해 주면 긴장성 두통이 대개 좀 풀려요.",
+        "context": "일상 / 완화"
+      },
+      {
+        "en": "Unlike a migraine, a tension headache usually feels like a tight band around your head.",
+        "ko": "편두통과 달리 긴장성 두통은 보통 머리를 띠로 꽉 조이는 느낌이 들어요.",
+        "context": "건강 / 설명"
+      }
+    ]
+  },
+  {
+    "id": "health-028",
+    "english": "annual checkup",
+    "ipa": "/ˈænjuəl ˈtʃekʌp/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "정기 건강검진, 연례 검진",
+    "nuance": "아파서 가는 진료가 아니라 매년 건강 상태를 점검하기 위해 받는 정기 검진을 뜻합니다. 'physical' 또는 'health screening'이라고도 합니다.",
+    "sentences": [
+      {
+        "en": "I scheduled my annual checkup for next Friday morning.",
+        "ko": "다음 주 금요일 오전으로 정기 건강검진을 예약했어요.",
+        "context": "직장 / 일정"
+      },
+      {
+        "en": "Everything came back normal on my annual checkup, except for low vitamin D.",
+        "ko": "정기 검진에서 비타민 D가 부족한 것 빼고는 다 정상으로 나왔어요.",
+        "context": "건강 / 결과"
+      },
+      {
+        "en": "Remember to fast for at least eight hours before your annual checkup.",
+        "ko": "건강검진 전에는 최소 8시간 금식하는 걸 잊지 마세요.",
+        "context": "병원 / 안내"
+      }
+    ]
+  },
+  {
+    "id": "health-029",
+    "english": "prescription",
+    "ipa": "/prɪˈskrɪpʃən/",
+    "pos": "명사 · Noun",
+    "korean": "처방전; 처방약",
+    "nuance": "의사의 진단 후 약국에서 약을 받기 위해 내는 처방전을 뜻합니다. 'fill a prescription'(처방전으로 약을 짓다), 'refill'(추가 처방받다)과 함께 쓰면 매우 자연스럽습니다.",
+    "sentences": [
+      {
+        "en": "I need to swing by the pharmacy to pick up my prescription.",
+        "ko": "처방약을 찾으러 약국에 잠깐 들러야 해요.",
+        "context": "일상 / 약국"
+      },
+      {
+        "en": "You'll need a doctor's prescription to buy those antibiotics.",
+        "ko": "그 항생제를 사려면 의사 처방전이 필요해요.",
+        "context": "약국 / 안내"
+      },
+      {
+        "en": "Can I get a refill on my allergy prescription online?",
+        "ko": "알레르기 처방약 재처방을 온라인으로 신청할 수 있나요?",
+        "context": "병원 / 문의"
+      }
+    ]
+  },
+  {
+    "id": "health-030",
+    "english": "over-the-counter",
+    "ipa": "/ˌoʊvər ðə ˈkaʊntər/",
+    "pos": "형용사 · Adjective",
+    "korean": "처방전 없이 살 수 있는 (일반의약품의)",
+    "nuance": "줄여서 'OTC'라고도 하며, 의사 처방 없이 약국이나 마트에서 바로 살 수 있는 해열제·진통제·감기약 등을 가리킬 때 씁니다.",
+    "sentences": [
+      {
+        "en": "Is there an over-the-counter pain reliever you'd recommend for backaches?",
+        "ko": "허리 통증에 추천해 주실 만한 일반 진통제가 있을까요?",
+        "context": "약국 / 질문"
+      },
+      {
+        "en": "Most mild colds can be managed with rest and over-the-counter medicine.",
+        "ko": "가벼운 감기는 대부분 휴식과 일반 감기약으로 관리할 수 있어요.",
+        "context": "건강 / 정보"
+      },
+      {
+        "en": "Even over-the-counter supplements can interact with prescription drugs.",
+        "ko": "처방전 없이 사는 영양제도 처방약과 상호작용을 일으킬 수 있어요.",
+        "context": "병원 / 주의"
+      }
+    ]
+  },
+  {
+    "id": "health-031",
+    "english": "side effect",
+    "ipa": "/ˈsaɪd ɪˌfekt/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "부작용",
+    "nuance": "약물 복용이나 치료 과정에서 나타나는 의도치 않은 반응(졸음, 속쓰림 등)을 말합니다. 병원·약국에서 반드시 물어보게 되는 표현입니다.",
+    "sentences": [
+      {
+        "en": "Drowsiness is the most common side effect of this allergy medication.",
+        "ko": "졸음이 이 알레르기약의 가장 흔한 부작용이에요.",
+        "context": "약국 / 설명"
+      },
+      {
+        "en": "Are there any side effects I should watch out for when starting this?",
+        "ko": "이 약을 처음 먹기 시작할 때 주의해야 할 부작용이 있나요?",
+        "context": "병원 / 질문"
+      },
+      {
+        "en": "Thankfully, I didn't experience any noticeable side effects from the vaccine.",
+        "ko": "다행히 백신을 맞고 나서 눈에 띄는 부작용은 전혀 없었어요.",
+        "context": "일상 / 후기"
+      }
+    ]
+  },
+  {
+    "id": "health-032",
+    "english": "dosage",
+    "ipa": "/ˈdoʊsɪdʒ/",
+    "pos": "명사 · Noun",
+    "korean": "복용량, 투여량",
+    "nuance": "약을 한 번에 얼마나, 하루에 몇 번 먹어야 하는지 정해진 양을 말합니다. 'recommended dosage'(권장 복용량)처럼 자주 쓰입니다.",
+    "sentences": [
+      {
+        "en": "Always check the label to make sure you're taking the right dosage.",
+        "ko": "정확한 복용량을 지키는지 항상 라벨을 확인하세요.",
+        "context": "복약 / 주의"
+      },
+      {
+        "en": "My doctor adjusted the dosage after reviewing my latest blood work.",
+        "ko": "의사 선생님이 최근 혈액검사 결과를 보고 약 용량을 조절해 주셨어요.",
+        "context": "병원 / 진료"
+      },
+      {
+        "en": "Don't exceed the maximum daily dosage even if the pain lingers.",
+        "ko": "통증이 남아 있더라도 하루 최대 복용량을 넘기면 안 돼요.",
+        "context": "약국 / 안내"
+      }
+    ]
+  },
+  {
+    "id": "health-033",
+    "english": "preventive",
+    "ipa": "/prɪˈventɪv/",
+    "pos": "형용사 · Adjective",
+    "korean": "예방의, 예방 차원의",
+    "nuance": "병이 난 뒤 치료하기보다 미리 막기 위한 검진, 습관, 관리 등을 말할 때 씁니다. 'preventive care'(예방 진료)는 보험이나 병원에서도 자주 등장합니다.",
+    "sentences": [
+      {
+        "en": "My insurance covers most preventive care, including vaccines and screenings.",
+        "ko": "제 보험은 백신과 검진을 포함한 대부분의 예방 진료를 보장해 줘요.",
+        "context": "보험 / 병원"
+      },
+      {
+        "en": "Regular exercise is one of the best preventive measures against heart disease.",
+        "ko": "규칙적인 운동은 심장 질환을 막는 최고의 예방책 중 하나예요.",
+        "context": "건강 / 관리"
+      },
+      {
+        "en": "She takes a preventive approach to health rather than waiting until something hurts.",
+        "ko": "그녀는 어디가 아플 때까지 기다리지 않고 예방 차원에서 건강을 관리해요.",
+        "context": "일상 / 대화"
+      }
+    ]
+  },
+  {
+    "id": "health-034",
+    "english": "back on one's feet",
+    "ipa": "/bæk ɑːn wʌnz fiːt/",
+    "pos": "관용구 · Idiom",
+    "korean": "건강을 회복한, 다시 기운을 차린",
+    "nuance": "병이나 부상, 수술, 심한 피로로 누워 지내다가 다시 일상생활을 할 수 있을 만큼 회복했을 때 쓰는 따뜻하고 자연스러운 표현입니다.",
+    "sentences": [
+      {
+        "en": "After a few days of rest, I'm finally back on my feet.",
+        "ko": "며칠 푹 쉬었더니 드디어 다시 기운을 차렸어요.",
+        "context": "일상 / 회복"
+      },
+      {
+        "en": "Hope you're back on your feet soon—take all the time you need.",
+        "ko": "얼른 회복하시길 바랄게요. 필요한 만큼 충분히 쉬세요.",
+        "context": "동료 / 안부"
+      },
+      {
+        "en": "Physical therapy helped him get back on his feet much faster than expected.",
+        "ko": "물리치료 덕분에 그가 예상보다 훨씬 빨리 회복했어요.",
+        "context": "치료 / 경과"
+      }
+    ]
+  },
+  {
+    "id": "health-035",
+    "english": "on the mend",
+    "ipa": "/ɑːn ðə mend/",
+    "pos": "관용구 · Idiom",
+    "korean": "회복 중인, 점점 나아지고 있는",
+    "nuance": "아직 완전히 다 나은 건 아니지만 고비를 넘기고 확실히 호전되고 있을 때 씁니다. 'getting better'보다 한층 세련되고 자연스럽습니다.",
+    "sentences": [
+      {
+        "en": "I'm still coughing a bit, but I'm definitely on the mend.",
+        "ko": "아직 기침은 조금 남았지만 확실히 점점 나아지고 있어요.",
+        "context": "일상 / 안부"
+      },
+      {
+        "en": "Glad to hear your dad is on the mend after his surgery.",
+        "ko": "아버님이 수술 후 회복 중이시라니 정말 다행이에요.",
+        "context": "대화 / 위로"
+      },
+      {
+        "en": "My ankle is finally on the mend, so I should be able to hike next month.",
+        "ko": "발목이 드디어 나아지고 있어서 다음 달에는 등산할 수 있을 것 같아요.",
+        "context": "부상 / 회복"
+      }
+    ]
+  },
+  {
+    "id": "health-036",
+    "english": "unwind",
+    "ipa": "/ʌnˈwaɪnd/",
+    "pos": "동사 · Verb",
+    "korean": "긴장을 풀다, 마음을 느긋하게 쉬다",
+    "nuance": "하루 종일 팽팽하게 감겨 있던 긴장이나 스트레스를 퇴근 후나 주말에 천천히 풀어낸다는 뉘앙스입니다. 'relax'보다 훨씬 생생합니다.",
+    "sentences": [
+      {
+        "en": "I like to take a warm bath and listen to jazz to unwind after work.",
+        "ko": "퇴근 후에는 따뜻한 물에 몸을 담그고 재즈를 들으며 긴장을 풀어요.",
+        "context": "퇴근 / 휴식"
+      },
+      {
+        "en": "It takes me at least a day on vacation to truly unwind.",
+        "ko": "휴가를 가도 진짜로 긴장이 풀리기까지는 최소 하루는 걸려요.",
+        "context": "여행 / 일상"
+      },
+      {
+        "en": "Putting your phone away an hour before bed helps your mind unwind.",
+        "ko": "자기 한 시간 전에 휴대폰을 멀리 두면 머리가 편안하게 이완돼요.",
+        "context": "수면 / 습관"
+      }
+    ]
+  },
+  {
+    "id": "health-037",
+    "english": "stay hydrated",
+    "ipa": "/steɪ ˈhaɪdreɪtɪd/",
+    "pos": "동사구 · Verb Phrase",
+    "korean": "수분을 충분히 섭취하다, 수분 상태를 유지하다",
+    "nuance": "단순히 'drink water'보다 건강·컨디션 관리 차원에서 몸에 수분이 부족하지 않게 꾸준히 챙긴다는 현대적이고 자연스러운 표현입니다.",
+    "sentences": [
+      {
+        "en": "Make sure to stay hydrated when you're recovering from a fever.",
+        "ko": "열이 난 뒤 회복할 때는 수분을 꼭 충분히 섭취하세요.",
+        "context": "건강 / 회복"
+      },
+      {
+        "en": "I keep a large water bottle on my desk to remind myself to stay hydrated.",
+        "ko": "수분을 챙겨 마시려고 책상에 큰 물병을 두고 있어요.",
+        "context": "직장 / 습관"
+      },
+      {
+        "en": "Long flights dry you out fast, so try to stay hydrated throughout.",
+        "ko": "장거리 비행은 몸이 금방 건조해지니까 내내 수분을 잘 챙겨 드세요.",
+        "context": "여행 / 팁"
+      }
+    ]
+  },
+  {
+    "id": "health-038",
+    "english": "immune system",
+    "ipa": "/ɪˈmjuːn ˌsɪstəm/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "면역 체계, 면역력",
+    "nuance": "한국어로 '면역력'을 말할 때 영어에서는 'boost/strengthen/weaken my immune system'처럼 'immune system'을 주어나 목적어로 쓰는 게 가장 자연스럽습니다.",
+    "sentences": [
+      {
+        "en": "Chronic lack of sleep can seriously weaken your immune system.",
+        "ko": "만성적인 수면 부족은 면역력을 크게 떨어뜨릴 수 있어요.",
+        "context": "건강 / 정보"
+      },
+      {
+        "en": "Eating balanced meals and managing stress go a long way toward supporting your immune system.",
+        "ko": "균형 잡힌 식사와 스트레스 관리는 면역력을 지키는 데 큰 도움이 돼요.",
+        "context": "일상 / 관리"
+      },
+      {
+        "en": "I always catch bugs when traveling because my immune system takes a hit.",
+        "ko": "여행만 가면 면역력이 떨어져서 꼭 잔병치레를 해요.",
+        "context": "여행 / 체질"
+      }
+    ]
+  },
+  {
+    "id": "health-039",
+    "english": "sedentary",
+    "ipa": "/ˈsedənteri/",
+    "pos": "형용사 · Adjective",
+    "korean": "주로 앉아서 생활하는, 신체 활동이 적은",
+    "nuance": "사무직처럼 하루 대부분을 의자에 앉아 보내는 생활 습관을 묘사할 때 씁니다. 'sedentary lifestyle'(좌식 생활)이 대표 연어입니다.",
+    "sentences": [
+      {
+        "en": "Having a sedentary job makes it even more important to stretch during the day.",
+        "ko": "주로 앉아서 일하는 직업일수록 낮에 스트레칭을 해 주는 게 더 중요해요.",
+        "context": "직장 / 건강"
+      },
+      {
+        "en": "A sedentary lifestyle is linked to higher risks of back pain and fatigue.",
+        "ko": "좌식 생활 습관은 허리 통증과 피로 위험 증가와 관련이 있어요.",
+        "context": "건강 / 기사"
+      },
+      {
+        "en": "I got a standing desk because my routine had become way too sedentary.",
+        "ko": "생활 패턴이 너무 앉아만 있는 쪽으로 굳어져서 스탠딩 데스크를 들였어요.",
+        "context": "일상 / 변화"
+      }
+    ]
+  },
+  {
+    "id": "health-040",
+    "english": "pace oneself",
+    "ipa": "/peɪs wʌnˈself/",
+    "pos": "동사구 · Verb Phrase",
+    "korean": "페이스를 조절하다, 무리하지 않고 완급을 조절하다",
+    "nuance": "운동할 때뿐만 아니라 업무, 회복 기간, 바쁜 일정 속에서 지치지 않도록 에너지와 속도를 조절한다는 뜻으로 성인 회화에서 아주 유용합니다.",
+    "sentences": [
+      {
+        "en": "It's going to be a long quarter, so make sure to pace yourself.",
+        "ko": "긴 분기가 될 테니까 지치지 않게 페이스 조절 잘하세요.",
+        "context": "직장 / 조언"
+      },
+      {
+        "en": "When you're returning to exercise after an injury, it's crucial to pace yourself.",
+        "ko": "부상 후 운동을 다시 시작할 때는 무리하지 않고 페이스를 조절하는 게 중요해요.",
+        "context": "운동 / 회복"
+      },
+      {
+        "en": "I'm learning to pace myself instead of trying to finish everything in one day.",
+        "ko": "하루에 다 끝내려 하지 않고 완급을 조절하는 법을 배우고 있어요.",
+        "context": "일상 / 관리"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "relationships-001",
+    "english": "hit it off",
+    "ipa": "/hɪt ɪt ɒf/",
+    "pos": "관용구 · Idiom",
+    "korean": "처음 만나자마자 죽이 잘 맞다, 금방 친해지다",
+    "nuance": "소개팅, 네트워킹, 새 동료 등 첫 만남에서 대화가 술술 풀리고 케미가 좋을 때 씁니다.",
+    "sentences": [
+      {
+        "en": "We met at a conference in Seoul and hit it off immediately.",
+        "ko": "서울 컨퍼런스에서 만났는데 첫날부터 바로 죽이 잘 맞았어요.",
+        "context": "네트워킹 / 친구"
+      },
+      {
+        "en": "I'm glad you and the new product lead hit it off so well.",
+        "ko": "새 프로덕트 리드 분이랑 금방 잘 맞으셨다니 다행이네요.",
+        "context": "직장 / 동료"
+      },
+      {
+        "en": "They didn't hit it off at first, but now they're inseparable.",
+        "ko": "처음엔 별로 안 친했는데 지금은 둘도 없는 사이가 됐어요.",
+        "context": "일상 / 관계"
+      }
+    ]
+  },
+  {
+    "id": "relationships-002",
+    "english": "build rapport",
+    "ipa": "/bɪld ræˈpɔːr/",
+    "pos": "동사구 · Verb Phrase",
+    "korean": "라포를 형성하다, 신뢰감 있는 유대 관계를 쌓다",
+    "nuance": "단순히 친해지는 것을 넘어, 클라이언트·팀원·면접관 등과 상호 이해와 신뢰를 바탕으로 한 좋은 관계를 구축할 때 씁니다. rapport의 끝 t는 묵음입니다.",
+    "sentences": [
+      {
+        "en": "She has a real talent for building rapport with new clients quickly.",
+        "ko": "그녀는 새 고객들과 빠르게 라포를 형성하는 데 정말 재능이 있어요.",
+        "context": "비즈니스 / 영업"
+      },
+      {
+        "en": "Spending a few minutes on casual conversation helps build rapport before a negotiation.",
+        "ko": "협상 전에 몇 분 정도 가벼운 대화를 나누면 유대감을 쌓는 데 도움이 됩니다.",
+        "context": "협상 / 미팅"
+      },
+      {
+        "en": "It took a few months to build rapport with the engineering team.",
+        "ko": "엔지니어링 팀과 신뢰 관계를 쌓는 데 몇 달이 걸렸어요.",
+        "context": "직장 / 협업"
+      }
+    ]
+  },
+  {
+    "id": "relationships-003",
+    "english": "read the room",
+    "ipa": "/riːd ðə ruːm/",
+    "pos": "관용구 · Idiom",
+    "korean": "눈치를 보다, 분위기를 파악하다",
+    "nuance": "그 자리의 공기나 사람들의 감정을 재빨리 캐치하고 상황에 맞게 행동할 때 씁니다. 부정문으로 '눈치 없다'를 표현할 때도 아주 자주 쓰입니다.",
+    "sentences": [
+      {
+        "en": "He started joking right after the layoff announcement—he really needs to read the room.",
+        "ko": "구조조정 발표 직후에 농담을 하더라고요. 진짜 분위기 파악 좀 해야 해요.",
+        "context": "직장 / 회의"
+      },
+      {
+        "en": "Good facilitators know how to read the room and adjust the pace.",
+        "ko": "훌륭한 진행자는 분위기를 파악해서 속도를 조절할 줄 압니다.",
+        "context": "리더십 / 진행"
+      },
+      {
+        "en": "I could tell everyone was exhausted, so I read the room and wrapped up early.",
+        "ko": "다들 지친 게 보여서 눈치껏 일찍 마무리했어요.",
+        "context": "일상 / 모임"
+      }
+    ]
+  },
+  {
+    "id": "relationships-004",
+    "english": "set boundaries",
+    "ipa": "/sɛt ˈbaʊndəriz/",
+    "pos": "동사구 · Verb Phrase",
+    "korean": "선을 긋다, 경계를 설정하다",
+    "nuance": "건강한 인간관계를 유지하기 위해 자신이 감당할 수 있는 범위와 안 되는 선을 분명히 정할 때 쓰는 현대적이고 긍정적인 표현입니다.",
+    "sentences": [
+      {
+        "en": "Learning to set boundaries at work saved me from burning out.",
+        "ko": "직장에서 선을 긋는 법을 배우고 나서 번아웃을 피할 수 있었어요.",
+        "context": "직장 / 워라밸"
+      },
+      {
+        "en": "It's hard to set boundaries with family, especially when you're close.",
+        "ko": "가족 사이에서는, 특히 가까울수록 경계를 세우기가 어렵죠.",
+        "context": "가족 / 관계"
+      },
+      {
+        "en": "She politely set boundaries about not answering messages after 8 p.m.",
+        "ko": "그녀는 저녁 8시 이후에는 메시지에 답하지 않겠다고 정중하게 선을 그었어요.",
+        "context": "소통 / 매너"
+      }
+    ]
+  },
+  {
+    "id": "relationships-005",
+    "english": "on the same wavelength",
+    "ipa": "/ɒn ðə seɪm ˈweɪvlɛŋθ/",
+    "pos": "관용구 · Idiom",
+    "korean": "코드가 잘 맞다, 생각이 통하다",
+    "nuance": "라디오 주파수가 맞듯 가치관, 유머 감각, 일하는 방식 등이 자연스럽게 통하는 사이를 묘사할 때 씁니다.",
+    "sentences": [
+      {
+        "en": "Working with Minjun is effortless because we're always on the same wavelength.",
+        "ko": "민준 씨랑은 항상 코드가 잘 맞아서 같이 일하기가 정말 편해요.",
+        "context": "직장 / 팀워크"
+      },
+      {
+        "en": "I realized we weren't on the same wavelength about what we wanted in a relationship.",
+        "ko": "연애에서 원하는 방향이 서로 다르다는 걸 깨달았어요.",
+        "context": "연애 / 가치관"
+      },
+      {
+        "en": "It's rare to find a co-founder who is completely on the same wavelength.",
+        "ko": "완벽하게 생각이 통하는 공동 창업자를 찾기는 드물죠.",
+        "context": "스타트업 / 파트너십"
+      }
+    ]
+  },
+  {
+    "id": "relationships-006",
+    "english": "rub someone the wrong way",
+    "ipa": "/rʌb ˈsʌmwʌn ðə rɒŋ weɪ/",
+    "pos": "관용구 · Idiom",
+    "korean": "~의 비위를 거스르다, 묘하게 신경을 긁다",
+    "nuance": "큰 잘못을 한 건 아니지만 말투나 태도가 괜히 거슬리고 기분을 상하게 할 때 씁니다. 고양이 털을 거꾸로 쓰다듬는 이미지에서 유래했습니다.",
+    "sentences": [
+      {
+        "en": "I don't know why, but his constant bragging really rubs me the wrong way.",
+        "ko": "왜인지는 모르겠는데 그 사람이 계속 자랑하는 게 묘하게 거슬려요.",
+        "context": "일상 / 대인관계"
+      },
+      {
+        "en": "Her blunt comment rubbed a few people in the meeting the wrong way.",
+        "ko": "그녀의 직설적인 발언이 회의에 있던 몇몇 사람의 심기를 건드렸어요.",
+        "context": "직장 / 회의"
+      },
+      {
+        "en": "I didn't mean to rub you the wrong way—I was just trying to help.",
+        "ko": "기분 나쁘게 하려던 건 아니었어요. 그냥 도와주려던 것뿐이에요.",
+        "context": "사과 / 소통"
+      }
+    ]
+  },
+  {
+    "id": "relationships-007",
+    "english": "down-to-earth",
+    "ipa": "/ˌdaʊn tuː ˈɜːrθ/",
+    "pos": "형용사 · Adjective",
+    "korean": "소탈한, 현실적이고 격의 없는",
+    "nuance": "지위나 성공 여부와 상관없이 허세 없고 겸손하며 편하게 대화할 수 있는 사람을 칭찬할 때 쓰는 아주 좋은 표현입니다.",
+    "sentences": [
+      {
+        "en": "Despite being a famous CEO, she's surprisingly down-to-earth.",
+        "ko": "유명한 CEO인데도 의외로 정말 소탈하시더라고요.",
+        "context": "인물 묘사 / 비즈니스"
+      },
+      {
+        "en": "I appreciate how down-to-earth and practical his advice always is.",
+        "ko": "그분의 조언은 늘 허황되지 않고 현실적이라 좋아요.",
+        "context": "멘토링 / 대화"
+      },
+      {
+        "en": "He's the kind of down-to-earth guy anyone can feel comfortable around.",
+        "ko": "누구든 옆에 있으면 편해지는 그런 소탈한 사람이에요.",
+        "context": "연애 / 친구"
+      }
+    ]
+  },
+  {
+    "id": "relationships-008",
+    "english": "passive-aggressive",
+    "ipa": "/ˌpæsɪv əˈɡrɛsɪv/",
+    "pos": "형용사 · Adjective",
+    "korean": "수동 공격적인, 겉으론 괜찮은 척하며 돌려 까는",
+    "nuance": "불만을 직접 말하지 않고 빈정대는 말투, 차가운 침묵, 'Per my last email' 같은 은근한 비꼼으로 드러내는 태도를 가리킵니다.",
+    "sentences": [
+      {
+        "en": "Leaving a sticky note instead of talking to me felt a bit passive-aggressive.",
+        "ko": "직접 말하지 않고 포스트잇만 붙여 둔 건 좀 수동 공격적으로 느껴졌어요.",
+        "context": "직장 / 갈등"
+      },
+      {
+        "en": "Saying 'fine, do whatever you want' in that tone is classic passive-aggressive behavior.",
+        "ko": "그런 말투로 '알았어, 네 마음대로 해'라고 하는 건 전형적인 수동 공격적 태도죠.",
+        "context": "연애 / 다툼"
+      },
+      {
+        "en": "Let's be direct with our feedback instead of sending passive-aggressive emails.",
+        "ko": "돌려 까는 이메일 보내지 말고 피드백은 솔직하고 직접적으로 주고받읍시다.",
+        "context": "팀 문화 / 소통"
+      }
+    ]
+  },
+  {
+    "id": "relationships-009",
+    "english": "tactful",
+    "ipa": "/ˈtæktfəl/",
+    "pos": "형용사 · Adjective",
+    "korean": "눈치 있고 배려심 있는, 말센스가 있는",
+    "nuance": "민감하거나 거북할 수 있는 상황에서도 상대의 기분을 상하지 않게 센스 있고 부드럽게 말하는 능력을 뜻합니다. 반대말은 tactless입니다.",
+    "sentences": [
+      {
+        "en": "There has to be a tactful way to tell him his presentation is too long.",
+        "ko": "발표가 너무 길다고 기분 안 상하게 잘 말해줄 방법이 있을 거예요.",
+        "context": "직장 / 피드백"
+      },
+      {
+        "en": "She was very tactful when declining the invitation so no one felt awkward.",
+        "ko": "그녀가 초대를 아주 센스 있게 거절해서 아무도 민망하지 않았어요.",
+        "context": "사교 / 매너"
+      },
+      {
+        "en": "Being honest doesn't mean you can't also be tactful.",
+        "ko": "솔직하다고 해서 배려 없이 말해도 되는 건 아니에요.",
+        "context": "소통 / 태도"
+      }
+    ]
+  },
+  {
+    "id": "relationships-010",
+    "english": "blunt",
+    "ipa": "/blʌnt/",
+    "pos": "형용사 · Adjective",
+    "korean": "직설적인, 돌직구인",
+    "nuance": "돌려 말하지 않고 팩트를 그대로 말하는 성향이나 화법을 뜻합니다. 맥락에 따라 '속 시원하게 솔직한'일 수도, '조금 무뚝뚝하고 거친' 뉘앙스일 수도 있습니다.",
+    "sentences": [
+      {
+        "en": "To be blunt, I don't think this timeline is realistic at all.",
+        "ko": "솔직히 직설적으로 말하면, 이 일정은 전혀 현실적이지 않은 것 같아요.",
+        "context": "직장 / 회의"
+      },
+      {
+        "en": "My dad is pretty blunt, so don't take his comments too personally.",
+        "ko": "우리 아빠가 워낙 돌직구 스타일이라서 하신 말씀 너무 상처받지 마세요.",
+        "context": "가족 / 성향"
+      },
+      {
+        "en": "I actually prefer blunt feedback over vague compliments.",
+        "ko": "저는 애매한 칭찬보다 차라리 직설적인 피드백이 더 좋아요.",
+        "context": "커리어 / 성장"
+      }
+    ]
+  },
+  {
+    "id": "relationships-011",
+    "english": "drift apart",
+    "ipa": "/drɪft əˈpɑːrt/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "(사이가) 서서히 멀어지다, 소원해지다",
+    "nuance": "큰 싸움이나 사건이 있어서가 아니라 시간, 거리, 생활 환경 변화 등으로 자연스럽게 연락이 뜸해지고 멀어질 때 씁니다.",
+    "sentences": [
+      {
+        "en": "We used to be best friends in college, but we gradually drifted apart after graduating.",
+        "ko": "대학 때는 제일 친한 친구였는데 졸업하고 나니 서서히 멀어졌어요.",
+        "context": "우정 / 일상"
+      },
+      {
+        "en": "Long-distance relationships can work, though it's easy to drift apart without regular check-ins.",
+        "ko": "장거리 연애도 가능은 하지만 자주 안부를 나누지 않으면 쉽게 소원해질 수 있어요.",
+        "context": "연애 / 관계"
+      },
+      {
+        "en": "Nobody did anything wrong; our lives just went in different directions and we drifted apart.",
+        "ko": "누가 잘못한 건 없고, 각자 사는 방향이 달라지면서 자연스럽게 멀어졌어요.",
+        "context": "인간관계 / 회고"
+      }
+    ]
+  },
+  {
+    "id": "relationships-012",
+    "english": "fall out with",
+    "ipa": "/fɔːl aʊt wɪð/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "~와 사이가 틀어지다, 다투고 멀어지다",
+    "nuance": "drift apart와 달리, 명확한 갈등이나 다툼 때문에 관계가 깨지거나 연락을 끊게 될 때 씁니다. 명사형은 a falling-out입니다.",
+    "sentences": [
+      {
+        "en": "He fell out with his business partner over how to split the equity.",
+        "ko": "그는 지분 분배 문제로 동업자와 사이가 틀어졌어요.",
+        "context": "비즈니스 / 갈등"
+      },
+      {
+        "en": "I really don't want to fall out with my sister over something so trivial.",
+        "ko": "이렇게 사소한 일로 언니랑 사이가 틀어지고 싶지는 않아요.",
+        "context": "가족 / 다툼"
+      },
+      {
+        "en": "They fell out years ago and still avoid each other at reunions.",
+        "ko": "둘이 몇 년 전에 크게 틀어져서 지금도 동창회에서 서로 피해 다녀요.",
+        "context": "친구 / 모임"
+      }
+    ]
+  },
+  {
+    "id": "relationships-013",
+    "english": "clear the air",
+    "ipa": "/klɪər ði ɛər/",
+    "pos": "관용구 · Idiom",
+    "korean": "오해를 풀다, 어색한 공기를 털어내다",
+    "nuance": "둘 사이에 쌓인 앙금, 오해, 불편한 긴장감을 솔직한 대화를 통해 시원하게 해소할 때 씁니다.",
+    "sentences": [
+      {
+        "en": "Can we grab coffee later? I'd really like to clear the air about yesterday's meeting.",
+        "ko": "이따 커피 한잔할까요? 어제 회의 일에 대해 오해를 좀 풀고 싶어서요.",
+        "context": "직장 / 화해"
+      },
+      {
+        "en": "Having an honest talk finally cleared the air between the two teams.",
+        "ko": "솔직하게 대화를 나누고 나니 두 팀 사이의 어색한 기류가 마침내 풀렸어요.",
+        "context": "팀워크 / 갈등 해결"
+      },
+      {
+        "en": "I'm glad we spoke up and cleared the air instead of letting resentment build.",
+        "ko": "속으로 곪게 두지 않고 솔직하게 얘기해서 오해를 풀어 다행이에요.",
+        "context": "연애 / 친구"
+      }
+    ]
+  },
+  {
+    "id": "relationships-014",
+    "english": "meet halfway",
+    "ipa": "/miːt ˈhæfweɪ/",
+    "pos": "관용구 · Idiom",
+    "korean": "서로 한 발씩 양보하다, 타협점을 찾다",
+    "nuance": "의견이나 조건이 엇갈릴 때 어느 한쪽만 양보하지 않고 중간 지점에서 합의할 때 씁니다. 'meet someone halfway' 형태로 자주 씁니다.",
+    "sentences": [
+      {
+        "en": "I know we have different priorities, so let's try to meet each other halfway.",
+        "ko": "서로 우선순위가 다른 건 알지만, 한 발씩 양보해서 타협점을 찾아봐요.",
+        "context": "협상 / 협업"
+      },
+      {
+        "en": "She wanted to stay in and I wanted to go out, so we met halfway and ordered takeout at a friend's place.",
+        "ko": "그녀는 집에 있고 싶어 하고 저는 나가고 싶어 해서, 타협점으로 친구 집에서 배달 시켜 먹었어요.",
+        "context": "연애 / 일상"
+      },
+      {
+        "en": "A good compromise only works if both sides are willing to meet halfway.",
+        "ko": "좋은 타협은 양쪽 모두 반쯤 양보할 의지가 있어야 가능하죠.",
+        "context": "관계 / 소통"
+      }
+    ]
+  },
+  {
+    "id": "relationships-015",
+    "english": "see eye to eye",
+    "ipa": "/siː aɪ tuː aɪ/",
+    "pos": "관용구 · Idiom",
+    "korean": "의견이 일치하다, 생각이 같다",
+    "nuance": "주로 부정문(don't see eye to eye)으로 '의견이 안 맞는다'는 뜻을 부드럽고 세련되게 말할 때 많이 쓰입니다.",
+    "sentences": [
+      {
+        "en": "My manager and I don't always see eye to eye, but we respect each other's perspective.",
+        "ko": "팀장님과 항상 의견이 일치하는 건 아니지만 서로의 관점은 존중해요.",
+        "context": "직장 / 상사"
+      },
+      {
+        "en": "It's important for parents to see eye to eye on how to discipline their kids.",
+        "ko": "부모가 아이 훈육 방식에 대해서는 생각이 일치하는 게 중요해요.",
+        "context": "가족 / 육아"
+      },
+      {
+        "en": "We finally saw eye to eye on the design direction after the user testing.",
+        "ko": "사용자 테스트를 거친 뒤에야 디자인 방향에 대해 의견이 일치했어요.",
+        "context": "프로젝트 / 협업"
+      }
+    ]
+  },
+  {
+    "id": "relationships-016",
+    "english": "take someone for granted",
+    "ipa": "/teɪk ˈsʌmwʌn fər ˈɡræntɪd/",
+    "pos": "관용구 · Idiom",
+    "korean": "~를 당연하게 여기다, 고마움을 모르다",
+    "nuance": "가까운 사람(연인, 가족, 오래 함께한 동료)의 배려나 존재를 너무 당연시해서 소중함을 잊을 때 쓰는 핵심 표현입니다.",
+    "sentences": [
+      {
+        "en": "You often don't realize you're taking someone for granted until they're gone.",
+        "ko": "상대가 떠나고 나서야 그동안 너무 당연하게 여겼다는 걸 깨닫곤 하죠.",
+        "context": "연애 / 인간관계"
+      },
+      {
+        "en": "Good employees leave when they feel their hard work is being taken for granted.",
+        "ko": "유능한 직원들은 자기 노력이 당연시된다고 느끼면 회사를 떠납니다.",
+        "context": "직장 / 리더십"
+      },
+      {
+        "en": "I try to thank my parents often so they never feel taken for granted.",
+        "ko": "부모님이 서운해하시지 않게 자주 감사하다고 표현하려고 해요.",
+        "context": "가족 / 일상"
+      }
+    ]
+  },
+  {
+    "id": "relationships-017",
+    "english": "walk on eggshells",
+    "ipa": "/wɔːk ɒn ˈɛɡʃɛlz/",
+    "pos": "관용구 · Idiom",
+    "korean": "살얼음판을 걷듯 조심하다, 눈치를 심하게 보다",
+    "nuance": "상대가 언제 화를 내거나 예민하게 반응할지 몰라서 말 한마디, 행동 하나까지 극도로 조심하며 긴장하는 상태를 생생하게 표현합니다.",
+    "sentences": [
+      {
+        "en": "Everyone in the office has been walking on eggshells around him all week.",
+        "ko": "이번 주 내내 사무실 사람들이 다 그 사람 눈치를 살얼음판 걷듯 보고 있어요.",
+        "context": "직장 / 분위기"
+      },
+      {
+        "en": "You shouldn't have to walk on eggshells in your own relationship.",
+        "ko": "자기 연애에서까지 그렇게 눈치 보며 살얼음판 걸을 필요는 없어요.",
+        "context": "연애 / 경계"
+      },
+      {
+        "en": "Since the argument, we've been walking on eggshells whenever that topic comes up.",
+        "ko": "그 다툼 이후로 그 주제만 나오면 서로 엄청 조심스러워져요.",
+        "context": "가족 / 갈등"
+      }
+    ]
+  },
+  {
+    "id": "relationships-018",
+    "english": "open up",
+    "ipa": "/ˈoʊpən ʌp/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "마음을 열다, 속마음을 털어놓다",
+    "nuance": "평소 조용하거나 방어적이던 사람이 경계를 풀고 진솔한 감정이나 개인적인 이야기를 꺼낼 때 씁니다.",
+    "sentences": [
+      {
+        "en": "It took him a while to open up, but once he did, we talked for hours.",
+        "ko": "마음을 여는 데 시간이 좀 걸렸지만, 한번 열더니 몇 시간이나 얘기했어요.",
+        "context": "친구 / 데이트"
+      },
+      {
+        "en": "Creating a safe environment makes team members more willing to open up about challenges.",
+        "ko": "안전한 분위기를 만들어 주면 팀원들이 어려움을 더 편하게 털어놓습니다.",
+        "context": "직장 / 심리적 안전감"
+      },
+      {
+        "en": "She finally opened up to me about how stressed she's been lately.",
+        "ko": "그녀가 요즘 얼마나 스트레스를 받고 있는지 마침내 저한테 속마음을 털어놓았어요.",
+        "context": "일상 / 위로"
+      }
+    ]
+  },
+  {
+    "id": "relationships-019",
+    "english": "confide in",
+    "ipa": "/kənˈfaɪd ɪn/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "~에게 비밀이나 속내를 털어놓다",
+    "nuance": "open up보다 신뢰의 무게가 더 실린 표현으로, 남에게 쉽게 말하지 못할 비밀이나 고민을 믿는 사람에게만 맡기듯 털어놓을 때 씁니다.",
+    "sentences": [
+      {
+        "en": "I'm lucky to have a close friend I can confide in without being judged.",
+        "ko": "판단받지 않고 속내를 털어놓을 수 있는 친한 친구가 있어서 다행이에요.",
+        "context": "우정 / 신뢰"
+      },
+      {
+        "en": "He confided in me that he's thinking about quitting his job next spring.",
+        "ko": "그가 내년 봄에 퇴사할 생각이라고 저한테만 슬쩍 털어놓았어요.",
+        "context": "직장 / 비밀"
+      },
+      {
+        "en": "When someone confides in you, keeping it confidential is the bare minimum.",
+        "ko": "누군가 당신을 믿고 속얘기를 꺼냈다면 비밀을 지켜주는 게 기본 예의죠.",
+        "context": "관계 / 매너"
+      }
+    ]
+  },
+  {
+    "id": "relationships-020",
+    "english": "vouch for",
+    "ipa": "/vaʊtʃ fɔːr/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "~를 보증하다, 믿을 만하다고 추천하다",
+    "nuance": "자신의 경험과 신뢰를 걸고 어떤 사람의 인품, 실력, 혹은 말의 진실성을 대신 보장해 줄 때 씁니다.",
+    "sentences": [
+      {
+        "en": "I've worked with Jisu for three years, so I can personally vouch for her work ethic.",
+        "ko": "지수 씨랑 3년이나 같이 일해서 그분의 성실함은 제가 개인적으로 보증할 수 있어요.",
+        "context": "채용 / 추천"
+      },
+      {
+        "en": "Would you vouch for him if he asks to join our study group?",
+        "ko": "그 사람이 우리 스터디 그룹에 들어오고 싶다고 하면 보증해 줄 수 있어요?",
+        "context": "모임 / 신뢰"
+      },
+      {
+        "en": "I can't vouch for the restaurant's service, but the food is definitely worth trying.",
+        "ko": "서비스까지는 장담 못 하지만 음식은 확실히 먹어볼 만해요.",
+        "context": "일상 / 추천"
+      }
+    ]
+  },
+  {
+    "id": "relationships-021",
+    "english": "click with",
+    "ipa": "/klɪk wɪð/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "~와 통하다, 결이 잘 맞다",
+    "nuance": "자석이나 퍼즐 조각이 '딱' 맞물리듯 억지로 노력하지 않아도 자연스럽게 통하는 느낌이 들 때 쓰는 구어체 표현입니다.",
+    "sentences": [
+      {
+        "en": "I just didn't really click with anyone at the networking event last night.",
+        "ko": "어젯밤 네트워킹 행사에서는 딱히 결이 맞는 사람이 없었어요.",
+        "context": "네트워킹 / 사교"
+      },
+      {
+        "en": "She clicked with the design team right away and felt at home.",
+        "ko": "그녀는 디자인 팀이랑 금세 마음이 통해 금방 적응했어요.",
+        "context": "직장 / 온보딩"
+      },
+      {
+        "en": "Sometimes you meet someone and instantly click, even if you have opposite personalities.",
+        "ko": "성격이 정반대인데도 만나자마자 딱 통하는 사람이 있더라고요.",
+        "context": "연애 / 우정"
+      }
+    ]
+  },
+  {
+    "id": "relationships-022",
+    "english": "charismatic",
+    "ipa": "/ˌkærɪzˈmætɪk/",
+    "pos": "형용사 · Adjective",
+    "korean": "카리스마 있는, 사람을 끌어당기는 매력이 있는",
+    "nuance": "한국어의 '카리스마(무섭고 강압적인)'와 달리, 영어에서는 자연스러운 매력과 설득력으로 사람들을 사로잡고 호감을 얻는 긍정적 성향을 뜻합니다.",
+    "sentences": [
+      {
+        "en": "He's a charismatic speaker who can hold an entire room's attention effortlessly.",
+        "ko": "그는 힘들이지 않고 청중 전체의 시선을 사로잡는 매력적인 연사예요.",
+        "context": "발표 / 리더십"
+      },
+      {
+        "en": "Being charismatic doesn't mean being the loudest person in the room.",
+        "ko": "카리스마가 있다는 게 꼭 그 자리에서 목소리가 제일 크다는 뜻은 아니에요.",
+        "context": "성향 / 소통"
+      },
+      {
+        "en": "Her warm, charismatic personality made everyone feel welcome at the dinner.",
+        "ko": "그녀의 따뜻하고 매력적인 성격 덕분에 저녁 자리의 모두가 환영받는 기분이 들었어요.",
+        "context": "모임 / 인물 묘사"
+      }
+    ]
+  },
+  {
+    "id": "relationships-023",
+    "english": "approachable",
+    "ipa": "/əˈproʊtʃəbəl/",
+    "pos": "형용사 · Adjective",
+    "korean": "다가가기 쉬운, 친근하고 편한",
+    "nuance": "벽이 느껴지지 않아 질문하거나 말을 걸기 편한 사람(특히 상사, 선배, 첫인상)을 묘사할 때 매우 자주 씁니다.",
+    "sentences": [
+      {
+        "en": "Our VP is super approachable—you can message her anytime with questions.",
+        "ko": "우리 부사장님은 엄청 친근해서 궁금한 게 있으면 언제든 편하게 메시지해도 돼요.",
+        "context": "직장 / 리더십"
+      },
+      {
+        "en": "A simple smile makes you seem much more approachable at social events.",
+        "ko": "가볍게 미소 짓는 것만으로도 모임에서 훨씬 다가가기 쉬운 인상을 줘요.",
+        "context": "사교 / 첫인상"
+      },
+      {
+        "en": "He looks a bit intimidating at first, but he's actually very approachable.",
+        "ko": "처음엔 좀 다가가기 어려워 보이는데 막상 얘기해 보면 정말 편한 사람이에요.",
+        "context": "일상 / 인물 묘사"
+      }
+    ]
+  },
+  {
+    "id": "relationships-024",
+    "english": "reserved",
+    "ipa": "/rɪˈzɜːrvd/",
+    "pos": "형용사 · Adjective",
+    "korean": "내성적인, 속을 잘 드러내지 않는, 조용한",
+    "nuance": "shy(수줍음이 많은)보다 성숙하고 중립적인 어감으로, 감정이나 사생활을 쉽게 드러내지 않고 차분하게 거리를 두는 성향을 말합니다.",
+    "sentences": [
+      {
+        "en": "She's a bit reserved around strangers, so give her some time to warm up.",
+        "ko": "낯선 사람들 앞에서는 좀 조용한 편이라 마음을 열 때까지 시간을 좀 주세요.",
+        "context": "성향 / 모임"
+      },
+      {
+        "en": "People often mistake his reserved nature for aloofness, but he's actually very kind.",
+        "ko": "사람들이 그의 조용한 성격을 차갑다고 오해하곤 하는데 실제로는 정말 다정해요.",
+        "context": "인물 묘사 / 관계"
+      },
+      {
+        "en": "In formal meetings, he tends to be reserved and listens carefully before speaking.",
+        "ko": "공식 회의에서는 말을 아끼고 신중하게 들은 뒤에 발언하는 편이에요.",
+        "context": "직장 / 소통"
+      }
+    ]
+  },
+  {
+    "id": "relationships-025",
+    "english": "empathetic",
+    "ipa": "/ˌɛmpəˈθɛtɪk/",
+    "pos": "형용사 · Adjective",
+    "korean": "공감 능력이 뛰어난, 남의 입장을 잘 헤아리는",
+    "nuance": "sympathetic(동정하는)과 달리, 상대방의 신발을 신어보듯 그 사람의 감정과 입장을 깊이 이해하고 함께 느껴주는 성향을 뜻합니다.",
+    "sentences": [
+      {
+        "en": "She's such an empathetic listener—I always feel genuinely heard after talking to her.",
+        "ko": "그녀는 공감을 정말 잘해줘서 대화하고 나면 늘 내 이야기를 진심으로 들어줬다는 느낌이 들어요.",
+        "context": "우정 / 소통"
+      },
+      {
+        "en": "Empathetic leadership is essential when a team is going through major changes.",
+        "ko": "팀이 큰 변화를 겪을 때는 공감 능력이 있는 리더십이 꼭 필요합니다.",
+        "context": "리더십 / 직장"
+      },
+      {
+        "en": "Trying to be more empathetic helped me handle difficult customer calls calmly.",
+        "ko": "상대 입장에서 더 공감하려고 노력하니까 까다로운 고객 응대도 차분하게 할 수 있었어요.",
+        "context": "비즈니스 / 고객 응대"
+      }
+    ]
+  },
+  {
+    "id": "relationships-026",
+    "english": "flaky",
+    "ipa": "/ˈfleɪki/",
+    "pos": "형용사 · Adjective",
+    "korean": "약속을 잘 깨는, 믿음이 안 가는 (구어)",
+    "nuance": "약속 직전에 취소하거나 연락이 두절되는 등 변덕스럽고 신뢰하기 어려운 사람을 말할 때 일상에서 매우 자주 쓰는 구어체 표현입니다.",
+    "sentences": [
+      {
+        "en": "I like hanging out with him, but he's a bit flaky when it comes to making plans.",
+        "ko": "같이 놀면 재밌는데 약속 잡을 때는 좀 믿음이 안 가는 편이에요.",
+        "context": "친구 / 약속"
+      },
+      {
+        "en": "Sorry for being flaky lately—work has been completely unpredictable this month.",
+        "ko": "요즘 자꾸 약속 깨서 미안해요. 이번 달에 일이 너무 들쑥날쑥해서요.",
+        "context": "일상 / 사과"
+      },
+      {
+        "en": "Canceling last minute three times in a row is pretty flaky behavior.",
+        "ko": "세 번 연속으로 직전에 취소하는 건 좀 너무 무책임한 행동이죠.",
+        "context": "연애 / 매너"
+      }
+    ]
+  },
+  {
+    "id": "relationships-027",
+    "english": "genuine",
+    "ipa": "/ˈdʒɛnjuɪn/",
+    "pos": "형용사 · Adjective",
+    "korean": "진정성 있는, 가식 없는",
+    "nuance": "사람의 태도, 관심, 사과, 칭찬 등이 겉치레가 아니라 진심에서 우러나온 것임을 강조할 때 쓰는 품격 있는 표현입니다.",
+    "sentences": [
+      {
+        "en": "What I love about her is that she's completely genuine—there's nothing fake about her.",
+        "ko": "그녀의 좋은 점은 정말 가식이 없다는 거예요. 꾸밈이 전혀 없어요.",
+        "context": "인물 묘사 / 관계"
+      },
+      {
+        "en": "A genuine apology acknowledges the mistake without making excuses.",
+        "ko": "진정성 있는 사과는 변명하지 않고 잘못을 인정하는 거예요.",
+        "context": "소통 / 사과"
+      },
+      {
+        "en": "He showed genuine interest in my career goals during the coffee chat.",
+        "ko": "커피챗 동안 제 커리어 목표에 진심으로 관심을 가져주셨어요.",
+        "context": "네트워킹 / 멘토링"
+      }
+    ]
+  },
+  {
+    "id": "relationships-028",
+    "english": "condescending",
+    "ipa": "/ˌkɒndɪˈsɛndɪŋ/",
+    "pos": "형용사 · Adjective",
+    "korean": "거만한, 남을 내려다보며 말하는",
+    "nuance": "겉으로는 친절하거나 가르쳐주는 척하지만 은근히 상대를 깔보고 우월감을 드러내는 말투나 태도를 지적할 때 씁니다.",
+    "sentences": [
+      {
+        "en": "I don't mind getting advice, as long as it doesn't come across as condescending.",
+        "ko": "조언을 듣는 건 상관없는데, 가르치려 들거나 내려다보는 말투만 아니면 돼요.",
+        "context": "직장 / 피드백"
+      },
+      {
+        "en": "He explained basic concepts to her in a really condescending tone.",
+        "ko": "그가 그녀에게 기본 개념을 아주 무시하는 듯한 말투로 설명했어요.",
+        "context": "회의 / 갈등"
+      },
+      {
+        "en": "Try not to sound condescending when correcting someone's mistake.",
+        "ko": "남의 실수를 바로잡아 줄 때는 잘난 체하는 것처럼 들리지 않게 조심해야 해요.",
+        "context": "소통 / 매너"
+      }
+    ]
+  },
+  {
+    "id": "relationships-029",
+    "english": "diplomatic",
+    "ipa": "/ˌdɪpləˈmætɪk/",
+    "pos": "형용사 · Adjective",
+    "korean": "외교적인, 완곡하고 노련하게 대처하는",
+    "nuance": "갈등이 생길 수 있는 상황에서 어느 한쪽을 자극하지 않고 매끄럽고 세련되게 중재하거나 거절할 때 쓰는 표현입니다.",
+    "sentences": [
+      {
+        "en": "That was a very diplomatic way of saying the proposal needs a complete overhaul.",
+        "ko": "제안서를 전면 수정해야 한다는 말을 아주 외교적으로 돌려 말하셨네요.",
+        "context": "비즈니스 / 회의"
+      },
+      {
+        "en": "You have to be diplomatic when managing stakeholders with competing goals.",
+        "ko": "이해관계가 충돌하는 담당자들을 조율할 때는 노련하게 대처해야 해요.",
+        "context": "협업 / 리더십"
+      },
+      {
+        "en": "I tried to stay diplomatic instead of taking sides in their argument.",
+        "ko": "두 사람 싸움에서 어느 한쪽 편을 들지 않고 중립적으로 잘 넘기려고 했어요.",
+        "context": "인간관계 / 중재"
+      }
+    ]
+  },
+  {
+    "id": "relationships-030",
+    "english": "ghost",
+    "ipa": "/ɡoʊst/",
+    "pos": "동사 · Verb",
+    "korean": "잠수 타다, 갑자기 연락을 끊다",
+    "nuance": "아무 설명도 없이 메시지나 전화를 씹고 사라지는 행동을 뜻합니다. 연애뿐 아니라 채용 과정이나 비즈니스 연락 두절에도 널리 쓰입니다.",
+    "sentences": [
+      {
+        "en": "We went on three great dates, and then he completely ghosted me.",
+        "ko": "데이트 세 번이나 잘해 놓고 그 뒤로 완전히 잠수를 탔어요.",
+        "context": "연애 / 데이팅"
+      },
+      {
+        "en": "Getting ghosted by a recruiter after the final interview is so frustrating.",
+        "ko": "최종 면접까지 보고 나서 리크루터한테 연락 두절당하면 진짜 허탈하죠.",
+        "context": "채용 / 이직"
+      },
+      {
+        "en": "Even if you're not interested, a short text is much better than ghosting someone.",
+        "ko": "마음이 없더라도 잠수 타는 것보다 짧게라도 연락해 주는 게 훨씬 나아요.",
+        "context": "관계 / 매너"
+      }
+    ]
+  },
+  {
+    "id": "relationships-031",
+    "english": "lead someone on",
+    "ipa": "/liːd ˈsʌmwʌn ɒn/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "어장관리하다, 희망 고문하다",
+    "nuance": "실제로는 사귈 마음이나 진지한 의도가 없으면서 상대가 기대하게끔 여지를 계속 주는 행동을 뜻합니다. 연애나 비즈니스 제안 모두에 씁니다.",
+    "sentences": [
+      {
+        "en": "If you don't see a future with him, be honest instead of leading him on.",
+        "ko": "그 사람과 미래가 안 보인다면 희망 고문하지 말고 솔직하게 말해요.",
+        "context": "연애 / 솔직함"
+      },
+      {
+        "en": "She felt hurt because she realized he had been leading her on for months.",
+        "ko": "그가 몇 달 동안 자기한테 어장관리만 했다는 걸 깨닫고 크게 상처받았어요.",
+        "context": "연애 / 갈등"
+      },
+      {
+        "en": "I hate it when companies lead candidates on without a real budget to hire.",
+        "ko": "채용 예산도 없으면서 지원자한테 희망 고문하는 회사들은 정말 별로예요.",
+        "context": "채용 / 직장"
+      }
+    ]
+  },
+  {
+    "id": "relationships-032",
+    "english": "chemistry",
+    "ipa": "/ˈkɛmɪstri/",
+    "pos": "명사 · Noun",
+    "korean": "케미, 서로 통하는 끌림·궁합",
+    "nuance": "연인 사이의 설레는 끌림뿐 아니라, 팀원·진행자·공동 창업자 사이의 자연스러운 호흡과 시너지를 말할 때도 자주 씁니다.",
+    "sentences": [
+      {
+        "en": "He's great on paper, but there just wasn't any romantic chemistry between us.",
+        "ko": "조건은 정말 좋은데 우리 사이에 연애 감정의 케미가 전혀 없었어요.",
+        "context": "소개팅 / 연애"
+      },
+      {
+        "en": "The two podcast hosts have amazing chemistry, which makes the show so fun to listen to.",
+        "ko": "두 팟캐스트 진행자 케미가 엄청 좋아서 방송 듣는 게 너무 재밌어요.",
+        "context": "미디어 / 협업"
+      },
+      {
+        "en": "Team chemistry matters just as much as individual skill.",
+        "ko": "개인의 실력만큼이나 팀의 호흡과 케미도 중요합니다.",
+        "context": "직장 / 팀워크"
+      }
+    ]
+  },
+  {
+    "id": "relationships-033",
+    "english": "red flag",
+    "ipa": "/rɛd flæɡ/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "위험 신호, 걸러야 할 신호",
+    "nuance": "연애, 인간관계, 면접 등에서 '이 사람(또는 이 회사)은 문제가 있을 수 있다'고 알려주는 경고 신호를 뜻하는 필수 현대 표현입니다.",
+    "sentences": [
+      {
+        "en": "Being rude to waitstaff on a first date is a huge red flag for me.",
+        "ko": "첫 데이트에서 식당 직원에게 무례하게 구는 건 저한테 완전 거를 신호예요.",
+        "context": "연애 / 데이팅"
+      },
+      {
+        "en": "High turnover on the team was a major red flag during my job interviews.",
+        "ko": "면접 때 보니까 팀 이직률이 너무 높은 게 큰 위험 신호였어요.",
+        "context": "이직 / 면접"
+      },
+      {
+        "en": "Looking back, I ignored way too many red flags early in the relationship.",
+        "ko": "돌이켜보면 관계 초반에 위험 신호를 너무 많이 무시했던 것 같아요.",
+        "context": "인간관계 / 회고"
+      }
+    ]
+  },
+  {
+    "id": "relationships-034",
+    "english": "green flag",
+    "ipa": "/ɡriːn flæɡ/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "좋은 신호, 호감·신뢰 포인트",
+    "nuance": "red flag의 반대말로, 상대방이 건강하고 믿을 만한 사람임을 보여주는 긍정적인 행동이나 성향을 가리킵니다.",
+    "sentences": [
+      {
+        "en": "The way he remembers little details from our conversations is such a green flag.",
+        "ko": "대화 중에 나온 사소한 디테일까지 기억해 주는 게 진짜 호감 포인트예요.",
+        "context": "연애 / 호감"
+      },
+      {
+        "en": "A manager who openly admits their own mistakes is a massive green flag.",
+        "ko": "자기 실수를 솔직하게 인정하는 매니저는 정말 믿음직한 좋은 신호죠.",
+        "context": "직장 / 리더십"
+      },
+      {
+        "en": "Respecting your boundaries without getting defensive is the biggest green flag.",
+        "ko": "기분 나빠하지 않고 상대의 경계를 존중해 주는 게 최고의 좋은 신호예요.",
+        "context": "인간관계 / 성숙함"
+      }
+    ]
+  },
+  {
+    "id": "relationships-035",
+    "english": "break the ice",
+    "ipa": "/breɪk ði aɪs/",
+    "pos": "관용구 · Idiom",
+    "korean": "어색한 분위기를 깨다, 첫 말문을 트다",
+    "nuance": "처음 만난 사람들이나 긴장된 회의 초반에 가벼운 농담이나 질문으로 딱딱한 공기를 부드럽게 풀어줄 때 씁니다.",
+    "sentences": [
+      {
+        "en": "She told a quick story about her commute to break the ice at the start of the workshop.",
+        "ko": "그녀가 워크숍 시작할 때 출근길 에피소드를 짧게 들려줘서 어색한 분위기가 풀렸어요.",
+        "context": "워크숍 / 미팅"
+      },
+      {
+        "en": "Bringing a small snack to share is an easy way to break the ice with new coworkers.",
+        "ko": "나눠 먹을 작은 간식을 챙겨 가는 게 새 동료들과 말문을 트기 쉬운 방법이죠.",
+        "context": "직장 / 첫 출근"
+      },
+      {
+        "en": "I'm terrible at breaking the ice at parties where I don't know anyone.",
+        "ko": "아는 사람이 하나도 없는 파티에서 먼저 말 걸고 분위기 푸는 게 제일 어려워요.",
+        "context": "사교 / 모임"
+      }
+    ]
+  },
+  {
+    "id": "relationships-036",
+    "english": "small talk",
+    "ipa": "/smɔːl tɔːk/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "스몰토크, 가벼운 안부·일상 대화",
+    "nuance": "날씨, 주말 계획, 요즘 본 드라마 등 본론에 들어가기 전이나 엘리베이터·모임에서 나누는 부담 없는 대화를 뜻합니다. 동사 make와 함께 'make small talk'로 자주 씁니다.",
+    "sentences": [
+      {
+        "en": "I used to dread making small talk, but asking curious questions makes it much easier.",
+        "ko": "예전엔 스몰토크하는 게 너무 부담스러웠는데, 호기심을 갖고 질문하니까 훨씬 쉬워졌어요.",
+        "context": "사교 / 소통"
+      },
+      {
+        "en": "Let's skip the small talk and dive straight into the agenda since we're short on time.",
+        "ko": "시간이 부족하니 가벼운 인사는 생략하고 바로 안건으로 들어가죠.",
+        "context": "비즈니스 / 회의"
+      },
+      {
+        "en": "In many Western workplaces, a bit of small talk before a call is expected.",
+        "ko": "서구권 직장에서는 화상 회의 전에 가벼운 스몰토크를 조금 나누는 게 자연스러운 문화예요.",
+        "context": "글로벌 업무 / 문화"
+      }
+    ]
+  },
+  {
+    "id": "relationships-037",
+    "english": "read between the lines",
+    "ipa": "/riːd bɪˈtwiːn ðə laɪnz/",
+    "pos": "관용구 · Idiom",
+    "korean": "행간을 읽다, 숨은 의도를 파악하다",
+    "nuance": "겉으로 드러난 말이나 이메일 문구 너머에 담긴 진짜 속뜻, 망설임, 완곡한 거절 등을 눈치채고 이해할 때 씁니다.",
+    "sentences": [
+      {
+        "en": "If you read between the lines of his email, he's clearly hesitant about the budget.",
+        "ko": "그 사람 이메일의 행간을 읽어보면 예산에 대해 확실히 망설이고 있어요.",
+        "context": "비즈니스 / 이메일"
+      },
+      {
+        "en": "She said she was 'just a little tired,' but reading between the lines, something is bothering her.",
+        "ko": "그냥 좀 피곤하다고는 했지만 속뜻을 보면 뭔가 마음에 걸리는 일이 있는 것 같아요.",
+        "context": "친구 / 배려"
+      },
+      {
+        "en": "Working across cultures often requires reading between the lines of polite feedback.",
+        "ko": "다문화 환경에서 일할 때는 정중한 피드백 속에 숨은 의도를 파악해야 할 때가 많아요.",
+        "context": "글로벌 협업 / 소통"
+      }
+    ]
+  },
+  {
+    "id": "relationships-038",
+    "english": "sugarcoat",
+    "ipa": "/ˈʃʊɡərkoʊt/",
+    "pos": "동사 · Verb",
+    "korean": "미화하다, 듣기 좋게 돌려 말하다",
+    "nuance": "쓴 약에 설탕을 입히듯, 듣기 거북한 사실이나 나쁜 소식을 억지로 좋게 포장할 때 씁니다. 'I'm not going to sugarcoat it(돌려 말하지 않을게요)' 형태로 아주 자주 쓰입니다.",
+    "sentences": [
+      {
+        "en": "I'm not going to sugarcoat it—the next quarter is going to be tough for all of us.",
+        "ko": "듣기 좋게 포장하지 않을게요. 다음 분기는 우리 모두에게 꽤 힘들 겁니다.",
+        "context": "직장 / 리더십"
+      },
+      {
+        "en": "Please don't sugarcoat your feedback; I really want to know what needs fixing.",
+        "ko": "돌려 말하지 말아 주세요. 고쳐야 할 부분을 진짜 솔직하게 알고 싶어요.",
+        "context": "피드백 / 성장"
+      },
+      {
+        "en": "He tried to sugarcoat the bad news, which only made everyone more anxious.",
+        "ko": "그가 나쁜 소식을 애써 포장하려다 보니 다들 오히려 더 불안해졌어요.",
+        "context": "소통 / 위기 대응"
+      }
+    ]
+  },
+  {
+    "id": "relationships-039",
+    "english": "hold a grudge",
+    "ipa": "/hoʊld ə ɡrʌdʒ/",
+    "pos": "관용구 · Idiom",
+    "korean": "앙금을 품다, 뒤끝이 있다",
+    "nuance": "과거의 서운함이나 갈등을 잊지 못하고 오래도록 마음에 담아두며 원망하는 태도를 표현합니다.",
+    "sentences": [
+      {
+        "en": "Life is too short to hold a grudge over a misunderstanding from five years ago.",
+        "ko": "5년 전 오해 때문에 계속 앙금을 품고 살기엔 인생이 너무 짧죠.",
+        "context": "인간관계 / 화해"
+      },
+      {
+        "en": "She apologized sincerely, and I'm not the type to hold a grudge.",
+        "ko": "진심으로 사과했고 저도 뒤끝 있게 마음에 담아두는 성격은 아니에요.",
+        "context": "일상 / 성향"
+      },
+      {
+        "en": "Holding a grudge against a coworker only makes your own workday more stressful.",
+        "ko": "동료에게 앙금을 품고 있으면 결국 본인 직장 생활만 더 피곤해져요.",
+        "context": "직장 / 갈등"
+      }
+    ]
+  },
+  {
+    "id": "relationships-040",
+    "english": "have someone's back",
+    "ipa": "/hæv ˈsʌmwʌnz bæk/",
+    "pos": "관용구 · Idiom",
+    "korean": "~의 든든한 편이 되어주다, 뒤를 봐주다",
+    "nuance": "어려운 상황이나 위기 속에서도 변함없이 나를 지지하고 지켜줄 것이라는 깊은 신뢰와 의리를 표현하는 따뜻한 구어체 관용구입니다.",
+    "sentences": [
+      {
+        "en": "Don't worry about the presentation tomorrow—I've got your back if any tough questions come up.",
+        "ko": "내일 발표 걱정 마세요. 까다로운 질문 나오면 제가 든든하게 지원해 드릴게요.",
+        "context": "직장 / 팀워크"
+      },
+      {
+        "en": "True friends have your back even when you're not in the room.",
+        "ko": "진짜 친구는 내가 그 자리에 없을 때도 내 편을 들어주는 사람이에요.",
+        "context": "우정 / 신뢰"
+      },
+      {
+        "en": "It means a lot to know my manager has my back when things get hectic.",
+        "ko": "바쁘고 정신없을 때 팀장님이 내 뒤를 든든히 받쳐준다는 걸 알면 큰 힘이 돼요.",
+        "context": "리더십 / 지지"
+      }
+    ]
+  }
+]

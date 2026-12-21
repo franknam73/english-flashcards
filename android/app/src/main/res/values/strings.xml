@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">VocabVibe</string>
+    <string name="title_activity_main">VocabVibe</string>
+    <string name="package_name">com.franknam73.vocabvibe</string>
+    <string name="custom_url_scheme">com.franknam73.vocabvibe</string>
+</resources>

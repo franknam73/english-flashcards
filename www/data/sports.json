@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "sports-001",
+    "english": "hit a wall",
+    "ipa": "/hɪt ə wɔːl/",
+    "pos": "관용구 · Idiom",
+    "korean": "한계에 부딪히다, 갑자기 체력·진전이 뚝 떨어지다",
+    "nuance": "마라톤이나 강도 높은 운동 중 에너지가 급격히 고갈되는 순간을 뜻하며, 업무나 공부에서 슬럼프·정체기가 올 때도 널리 씁니다.",
+    "sentences": [
+      {
+        "en": "I felt great for the first 30 kilometers, then I suddenly hit a wall.",
+        "ko": "처음 30킬로미터까지는 컨디션이 좋았는데 갑자기 한계가 확 왔어요.",
+        "context": "러닝 / 마라톤"
+      },
+      {
+        "en": "Remember to pace yourself early so you don't hit a wall in the second half.",
+        "ko": "후반에 체력이 바닥나지 않도록 초반에 페이스 조절을 잘하세요.",
+        "context": "코칭 / 전략"
+      },
+      {
+        "en": "Whenever I hit a wall with a workout routine, I switch things up for a week.",
+        "ko": "운동 루틴에서 정체기가 올 때마다 일주일 정도 방식을 바꿔봐요.",
+        "context": "운동 / 습관"
+      }
+    ]
+  },
+  {
+    "id": "sports-002",
+    "english": "pace yourself",
+    "ipa": "/peɪs jərˈself/",
+    "pos": "동사구 · Verb Phrase",
+    "korean": "페이스를 조절하다, 체력을 안배하다",
+    "nuance": "초반에 너무 무리해서 힘을 다 빼지 않도록 속도와 에너지를 조절하라는 뜻으로, 운동뿐 아니라 장기 프로젝트나 발표 준비에서도 자주 씁니다.",
+    "sentences": [
+      {
+        "en": "It's a ten-kilometer run, so pace yourself during the first two miles.",
+        "ko": "10킬로미터 달리기니까 처음 2마일 동안은 페이스를 잘 조절하세요.",
+        "context": "러닝 / 코칭"
+      },
+      {
+        "en": "You have five matches this weekend—make sure you pace yourself.",
+        "ko": "이번 주말에 경기가 다섯 개나 있으니까 체력 안배를 꼭 잘해야 해.",
+        "context": "대회 / 전략"
+      },
+      {
+        "en": "This quarter is going to be intense, so we all need to pace ourselves.",
+        "ko": "이번 분기는 꽤 빡셀 테니까 다들 완급 조절을 잘해야 합니다.",
+        "context": "업무 / 팀 관리"
+      }
+    ]
+  },
+  {
+    "id": "sports-003",
+    "english": "get a second wind",
+    "ipa": "/ɡet ə ˈsekənd wɪnd/",
+    "pos": "관용구 · Idiom",
+    "korean": "다시 기운을 차리다, 제2의 활력을 얻다",
+    "nuance": "운동 중 숨이 턱까지 차오르다가 어느 순간 호흡이 편해지며 에너지가 되살아나는 현상에서 유래했습니다. 일상에서 피곤하다가 갑자기 정신이 번쩍 들 때도 씁니다.",
+    "sentences": [
+      {
+        "en": "I almost walked off the trail, but I got a second wind right before the summit.",
+        "ko": "등산로에서 포기할 뻔했는데 정상 직전에 다시 힘이 솟았어요.",
+        "context": "등산 / 체력"
+      },
+      {
+        "en": "After a quick water break, the team seemed to get a second wind.",
+        "ko": "잠깐 물 마시고 쉬고 나니 팀원들이 다시 활력을 되찾은 것 같았어요.",
+        "context": "경기 / 팀워크"
+      },
+      {
+        "en": "I was exhausted at 8 p.m., then I got a second wind and finished the report.",
+        "ko": "저녁 8시에 완전히 녹초였는데 갑자기 기운이 나서 보고서를 끝냈어요.",
+        "context": "일상 / 업무"
+      }
+    ]
+  },
+  {
+    "id": "sports-004",
+    "english": "burn out",
+    "ipa": "/bɜːrn aʊt/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "번아웃되다, 체력·의욕이 완전히 소진되다",
+    "nuance": "과도한 훈련이나 스트레스로 신체적·정신적 에너지가 고갈된 상태를 말합니다. 명사형 'burnout'도 매우 흔하게 쓰입니다.",
+    "sentences": [
+      {
+        "en": "If you train hard seven days a week without rest, you'll burn out fast.",
+        "ko": "휴식 없이 일주일 내내 고강도로 훈련하면 금방 번아웃이 와요.",
+        "context": "훈련 / 회복"
+      },
+      {
+        "en": "The coach rotated the starters so nobody would burn out before the playoffs.",
+        "ko": "감독은 플레이오프 전에 아무도 지치지 않도록 주전 선수들을 로테이션으로 돌렸어요.",
+        "context": "코칭 / 시즌 관리"
+      },
+      {
+        "en": "Taking a light recovery week helps prevent burnout in both sports and work.",
+        "ko": "가벼운 회복 주간을 가지면 운동이든 일이든 번아웃을 막는 데 도움이 돼요.",
+        "context": "자기관리 / 일상"
+      }
+    ]
+  },
+  {
+    "id": "sports-005",
+    "english": "push through",
+    "ipa": "/pʊʃ θruː/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "(고통·피로를) 끝까지 밀어붙여 이겨내다",
+    "nuance": "힘들고 포기하고 싶은 고비를 정신력으로 버티며 돌파할 때 씁니다. 단, 부상 위험이 있는 통증에는 무리하지 말라는 뉘앙스와 구분해서 씁니다.",
+    "sentences": [
+      {
+        "en": "The last two reps are always the hardest, so just breathe and push through.",
+        "ko": "마지막 두 회가 항상 제일 힘드니까 숨 크게 쉬고 끝까지 밀어붙이세요.",
+        "context": "웨이트 트레이닝"
+      },
+      {
+        "en": "She pushed through the fatigue and set a new personal best.",
+        "ko": "그녀는 피로를 이겨내고 개인 최고 기록을 경신했어요.",
+        "context": "대회 / 성취"
+      },
+      {
+        "en": "We have one tough week left before launch—let's push through together.",
+        "ko": "출시까지 힘든 한 주만 남았어요. 다 같이 끝까지 버텨봅시다.",
+        "context": "직장 / 프로젝트"
+      }
+    ]
+  },
+  {
+    "id": "sports-006",
+    "english": "warm up",
+    "ipa": "/wɔːrm ʌp/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "준비운동을 하다, 몸을 풀다 / 분위기를 띄우다",
+    "nuance": "본 운동 전에 근육과 관절을 풀어주는 기본 표현이며, 회의나 발표 전 긴장을 풀거나 청중의 반응을 끌어올릴 때도 자주 사용합니다.",
+    "sentences": [
+      {
+        "en": "Spend at least ten minutes warming up before you touch the heavy weights.",
+        "ko": "무거운 중량을 들기 전에 최소 10분은 몸을 충분히 푸세요.",
+        "context": "헬스 / 안전"
+      },
+      {
+        "en": "The pitcher is warming up in the bullpen right now.",
+        "ko": "투수가 지금 불펜에서 몸을 풀고 있어요.",
+        "context": "야구 / 경기"
+      },
+      {
+        "en": "Let's start with a quick icebreaker to warm up the room.",
+        "ko": "분위기를 좀 풀기 위해 간단한 아이스브레이킹으로 시작하죠.",
+        "context": "회의 / 진행"
+      }
+    ]
+  },
+  {
+    "id": "sports-007",
+    "english": "cool down",
+    "ipa": "/kuːl daʊn/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "정리운동을 하다 / (격앙된 감정을) 가라앉히다",
+    "nuance": "운동 후 심박수를 서서히 낮추며 스트레칭하는 것을 뜻합니다. 명사형 'cool-down'도 많이 쓰며, 화가 났을 때 감정을 식힌다는 의미로도 자연스럽게 쓰입니다.",
+    "sentences": [
+      {
+        "en": "Don't skip the cool-down—five minutes of stretching will save your legs tomorrow.",
+        "ko": "정리운동을 건너뛰지 마세요. 5분 스트레칭이 내일 다리 컨디션을 살려줍니다.",
+        "context": "운동 / 회복"
+      },
+      {
+        "en": "Walk a slow lap around the track to cool down after the sprint.",
+        "ko": "전력 질주 후에는 트랙을 천천히 한 바퀴 걸으면서 열을 식히세요.",
+        "context": "육상 / 코칭"
+      },
+      {
+        "en": "He needed a few minutes to cool down after that controversial call.",
+        "ko": "그 논란이 된 판정 직후에 그는 감정을 가라앉힐 시간이 몇 분 필요했어요.",
+        "context": "경기 / 멘탈"
+      }
+    ]
+  },
+  {
+    "id": "sports-008",
+    "english": "stamina",
+    "ipa": "/ˈstæmɪnə/",
+    "pos": "명사 · Noun",
+    "korean": "지구력, 체력, 끈기",
+    "nuance": "강도 높은 활동을 지치지 않고 오랫동안 이어가는 신체적·정신적 에너지를 뜻합니다. 'build stamina(체력을 기르다)' 형태로 매우 자주 쓰입니다.",
+    "sentences": [
+      {
+        "en": "Swimming three times a week really helped me build my stamina.",
+        "ko": "일주일에 세 번 수영하니까 확실히 체력이 많이 길러졌어요.",
+        "context": "수영 / 체력 관리"
+      },
+      {
+        "en": "He has the speed, but he still needs more stamina for a full 90-minute match.",
+        "ko": "스피드는 좋은데 90분 풀타임을 뛰려면 지구력이 아직 더 필요해요.",
+        "context": "축구 / 평가"
+      },
+      {
+        "en": "Running a startup takes just as much mental stamina as technical skill.",
+        "ko": "스타트업을 운영하는 데는 기술력만큼이나 정신적인 지구력이 필요해요.",
+        "context": "비즈니스 / 일상"
+      }
+    ]
+  },
+  {
+    "id": "sports-009",
+    "english": "endurance",
+    "ipa": "/ɪnˈdʊrəns/",
+    "pos": "명사 · Noun",
+    "korean": "인내력, 지구력 (장시간 버티는 힘)",
+    "nuance": "stamina와 비슷하지만, endurance는 마라톤·사이클·철인3종처럼 '고통이나 피로를 견디며 장시간 버티는 능력'에 더 초점이 있습니다.",
+    "sentences": [
+      {
+        "en": "Cycling up that mountain pass was a real test of endurance.",
+        "ko": "그 산악 고개를 자전거로 오르는 건 정말 지구력 시험대였어요.",
+        "context": "사이클 / 도전"
+      },
+      {
+        "en": "Endurance athletes rely heavily on proper hydration and nutrition.",
+        "ko": "지구력 종목 선수들은 적절한 수분 섭취와 영양 관리에 크게 의존합니다.",
+        "context": "스포츠 과학"
+      },
+      {
+        "en": "Long negotiations can quickly turn into an endurance test.",
+        "ko": "장기 협상은 금세 지구력 싸움으로 변할 수 있어요.",
+        "context": "협상 / 비즈니스"
+      }
+    ]
+  },
+  {
+    "id": "sports-010",
+    "english": "plateau",
+    "ipa": "/plæˈtoʊ/",
+    "pos": "동사 / 명사 · Verb / Noun",
+    "korean": "정체기에 들다 / 정체기",
+    "nuance": "꾸준히 늘던 기록이나 근력, 체중 감량이 어느 시점에서 멈춰 더 이상 변하지 않는 상태를 뜻합니다. 'hit a plateau'로도 자주 씁니다.",
+    "sentences": [
+      {
+        "en": "My bench press progress has plateaued over the past month.",
+        "ko": "지난 한 달 동안 벤치프레스 기록이 정체기에 빠졌어요.",
+        "context": "웨이트 트레이닝"
+      },
+      {
+        "en": "To break through a plateau, try changing your rep range or rest times.",
+        "ko": "정체기를 깨려면 반복 횟수나 휴식 시간을 바꿔보세요.",
+        "context": "코칭 / 운동 팁"
+      },
+      {
+        "en": "User growth hit a plateau in Q3, so we revisited our onboarding flow.",
+        "ko": "3분기에 사용자 성장이 정체돼서 온보딩 흐름을 다시 점검했어요.",
+        "context": "업무 / 분석"
+      }
+    ]
+  },
+  {
+    "id": "sports-011",
+    "english": "form",
+    "ipa": "/fɔːrm/",
+    "pos": "명사 · Noun",
+    "korean": "자세, 폼 / (선수의) 컨디션·경기력",
+    "nuance": "헬스·골프·러닝에서는 '올바른 동작 자세'를 뜻하고, 축구·테니스 등에서는 'in top form(최상의 컨디션인)'처럼 현재 경기력을 의미합니다.",
+    "sentences": [
+      {
+        "en": "Lower the weight and focus on keeping good form throughout the set.",
+        "ko": "무게를 낮추고 세트 내내 올바른 자세를 유지하는 데 집중하세요.",
+        "context": "웨이트 / 코칭"
+      },
+      {
+        "en": "Bad running form can lead to knee pain over time.",
+        "ko": "달리기 자세가 나쁘면 시간이 지나면서 무릎 통증으로 이어질 수 있어요.",
+        "context": "러닝 / 부상 예방"
+      },
+      {
+        "en": "Our striker is in incredible form right now—she's scored in five straight games.",
+        "ko": "우리 공격수가 지금 폼이 엄청나요. 5경기 연속 골을 넣었거든요.",
+        "context": "축구 / 중계"
+      }
+    ]
+  },
+  {
+    "id": "sports-012",
+    "english": "follow through",
+    "ipa": "/ˈfɑːloʊ θruː/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "(스윙 등을) 끝까지 마무리하다 / 약속·계획을 끝까지 완수하다",
+    "nuance": "골프·테니스·야구에서 공을 친 뒤 스윙을 끝까지 매끄럽게 이어가는 동작에서 왔으며, 일상과 직장에서는 '말한 것을 끝까지 실행하다'는 뜻으로 매우 자주 쓰입니다.",
+    "sentences": [
+      {
+        "en": "Make sure you follow through completely after hitting the ball.",
+        "ko": "공을 친 뒤에 스윙을 끝까지 확실하게 마무리하세요.",
+        "context": "골프 / 테니스"
+      },
+      {
+        "en": "Her serve got much more accurate once she fixed her follow-through.",
+        "ko": "그녀는 팔로우스루를 교정하자 서브 정확도가 훨씬 좋아졌어요.",
+        "context": "테니스 / 기술"
+      },
+      {
+        "en": "Great teammates don't just pitch ideas—they follow through on them.",
+        "ko": "훌륭한 팀원은 아이디어만 던지는 게 아니라 끝까지 실행해냅니다.",
+        "context": "직장 / 리더십"
+      }
+    ]
+  },
+  {
+    "id": "sports-013",
+    "english": "muscle memory",
+    "ipa": "/ˈmʌsəl ˈmeməri/",
+    "pos": "명사 · Noun",
+    "korean": "근육 기억, 몸에 밴 감각",
+    "nuance": "반복 연습을 통해 의식적으로 생각하지 않아도 몸이 자동으로 동작을 수행하게 되는 상태를 뜻합니다. 악기 연주나 타이핑 등 일상 기술에도 씁니다.",
+    "sentences": [
+      {
+        "en": "Once the footwork becomes muscle memory, you can focus on reading your opponent.",
+        "ko": "풋워크가 몸에 완전히 배면 상대를 읽는 데 집중할 수 있어요.",
+        "context": "복싱 / 배드민턴"
+      },
+      {
+        "en": "I hadn't skied in five years, but muscle memory kicked in on the first run.",
+        "ko": "5년 만에 스키를 탔는데 첫 슬로프에서 바로 몸이 기억하더라고요.",
+        "context": "겨울 스포츠"
+      },
+      {
+        "en": "Practicing the swing slowly helps build clean muscle memory.",
+        "ko": "스윙을 천천히 연습하면 깔끔한 근육 기억을 만드는 데 도움이 돼요.",
+        "context": "골프 / 훈련"
+      }
+    ]
+  },
+  {
+    "id": "sports-014",
+    "english": "dial in",
+    "ipa": "/ˈdaɪəl ɪn/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "(기술·자세·전략을) 정교하게 맞추다, 감을 완벽히 잡다",
+    "nuance": "라디오 주파수를 정확히 맞추듯 미세 조정을 거쳐 최적의 상태로 끌어올린다는 뜻입니다. 'dialed in'은 완전히 집중해서 감을 잡은 상태를 나타냅니다.",
+    "sentences": [
+      {
+        "en": "We spent the whole week dialing in our defensive rotations.",
+        "ko": "우리는 일주일 내내 수비 로테이션을 정교하게 맞추는 데 집중했어요.",
+        "context": "농구 / 전술"
+      },
+      {
+        "en": "He looks completely dialed in today—every shot is landing on the line.",
+        "ko": "오늘 완전히 감을 잡은 것 같아요. 샷마다 라인에 정확히 꽂히네요.",
+        "context": "테니스 / 경기"
+      },
+      {
+        "en": "Once you dial in your nutrition and sleep, your recovery improves dramatically.",
+        "ko": "영양과 수면을 딱 맞추고 나면 회복 속도가 눈에 띄게 좋아집니다.",
+        "context": "건강 / 컨디셔닝"
+      }
+    ]
+  },
+  {
+    "id": "sports-015",
+    "english": "drill",
+    "ipa": "/drɪl/",
+    "pos": "명사 / 동사 · Noun / Verb",
+    "korean": "반복 훈련 / 반복해서 훈련시키다",
+    "nuance": "기본기나 특정 전술을 몸에 익히기 위해 체계적으로 반복하는 연습을 말합니다. 'run a drill(훈련을 실시하다)'처럼 씁니다.",
+    "sentences": [
+      {
+        "en": "We always open practice with ten minutes of passing drills.",
+        "ko": "우리는 항상 10분간 패스 반복 훈련으로 연습을 시작해요.",
+        "context": "축구 / 훈련"
+      },
+      {
+        "en": "The coach drilled the endgame play until everyone knew their exact spot.",
+        "ko": "코치는 모두가 자기 위치를 정확히 알 때까지 막판 전술을 반복 훈련시켰어요.",
+        "context": "농구 / 코칭"
+      },
+      {
+        "en": "Do these mobility drills every morning to loosen up your hips.",
+        "ko": "고관절을 풀기 위해 매일 아침 이 가동성 드릴을 해보세요.",
+        "context": "스트레칭 / 피트니스"
+      }
+    ]
+  },
+  {
+    "id": "sports-016",
+    "english": "pull a muscle",
+    "ipa": "/pʊl ə ˈmʌsəl/",
+    "pos": "동사구 · Verb Phrase",
+    "korean": "근육이 늘어나다, 근육을 삐끗하다(다치다)",
+    "nuance": "갑작스러운 움직임이나 과부하로 근육 섬유가 늘어나거나 미세하게 찢어지는 부상을 뜻합니다. 흔히 'pull a hamstring(햄스트링이 올라오다/다치다)'처럼 부위를 직접 넣어 씁니다.",
+    "sentences": [
+      {
+        "en": "I pulled a muscle in my calf because I started sprinting too soon.",
+        "ko": "너무 성급하게 전력 질주를 시작하다가 종아리 근육이 늘어났어요.",
+        "context": "러닝 / 부상"
+      },
+      {
+        "en": "She pulled her hamstring during warm-ups and had to sit out the match.",
+        "ko": "그녀는 몸을 풀다가 햄스트링을 다쳐서 경기에 빠질 수밖에 없었어요.",
+        "context": "경기 / 부상"
+      },
+      {
+        "en": "If it feels like you pulled a muscle, stop immediately and ice it.",
+        "ko": "근육이 삐끗한 느낌이 들면 즉시 멈추고 냉찜질을 하세요.",
+        "context": "운동 / 응급처치"
+      }
+    ]
+  },
+  {
+    "id": "sports-017",
+    "english": "sidelined",
+    "ipa": "/ˈsaɪdlaɪnd/",
+    "pos": "형용사 · Adjective",
+    "korean": "(부상 등으로) 경기에 빠진, 일선에서 물러난",
+    "nuance": "경기장 밖 사이드라인에 앉아 지켜봐야 하는 상황에서 유래했습니다. 부상으로 결장한 선수뿐 아니라 프로젝트나 의사결정에서 배제된 상황에도 씁니다.",
+    "sentences": [
+      {
+        "en": "A sprained ankle kept him sidelined for three weeks.",
+        "ko": "발목 염좌 때문에 그는 3주 동안 경기에 나오지 못했어요.",
+        "context": "부상 / 회복"
+      },
+      {
+        "en": "With two key defenders sidelined, the rookies had to step in.",
+        "ko": "핵심 수비수 두 명이 부상으로 빠지면서 신인들이 투입되어야 했어요.",
+        "context": "팀 운영 / 경기"
+      },
+      {
+        "en": "The budget freeze left several promising initiatives sidelined until next year.",
+        "ko": "예산 동결로 유망한 프로젝트 몇 개가 내년까지 보류되었어요.",
+        "context": "비즈니스 / 비유"
+      }
+    ]
+  },
+  {
+    "id": "sports-018",
+    "english": "bounce back",
+    "ipa": "/baʊns bæk/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "(패배·부상·실패 후) 빠르게 회복하다, 재기하다",
+    "nuance": "공이 바닥을 치고 다시 튀어 오르듯, 어려운 상황이나 부진에서 빠르게 기운과 실력을 되찾는 긍정적인 회복력을 강조합니다.",
+    "sentences": [
+      {
+        "en": "It was a tough loss, but I know this squad will bounce back next week.",
+        "ko": "뼈아픈 패배였지만 우리 팀은 다음 주에 꼭 다시 일어설 거라고 믿어요.",
+        "context": "팀 스포츠 / 격려"
+      },
+      {
+        "en": "He bounced back from knee surgery stronger than ever.",
+        "ko": "그는 무릎 수술을 딛고 전보다 더 강한 모습으로 복귀했어요.",
+        "context": "재활 / 복귀"
+      },
+      {
+        "en": "Good leaders help their teams bounce back quickly after a setback.",
+        "ko": "좋은 리더는 좌절 이후 팀이 빠르게 회복할 수 있도록 돕습니다.",
+        "context": "리더십 / 직장"
+      }
+    ]
+  },
+  {
+    "id": "sports-019",
+    "english": "in the zone",
+    "ipa": "/ɪn ðə zoʊn/",
+    "pos": "관용구 · Idiom",
+    "korean": "완전히 몰입한 상태인, 물이 오른",
+    "nuance": "잡념 없이 경기나 작업에 100% 몰입해 모든 동작이 술술 풀리는 최고의 집중 상태(플로우)를 뜻합니다.",
+    "sentences": [
+      {
+        "en": "When she's in the zone, nobody can stop her three-point shooting.",
+        "ko": "그녀가 한 번 몰입하면 아무도 그녀의 3점 슛을 막지 못해요.",
+        "context": "농구 / 몰입"
+      },
+      {
+        "en": "Listening to the same playlist before a race helps me get in the zone.",
+        "ko": "경기 전에 늘 같은 플레이리스트를 들으면 집중 모드로 들어가는 데 도움이 돼요.",
+        "context": "루틴 / 멘탈"
+      },
+      {
+        "en": "Sorry I missed your message—I was totally in the zone coding.",
+        "ko": "메시지 못 봐서 미안해요. 코딩에 완전 빠져 있었어요.",
+        "context": "업무 / 일상"
+      }
+    ]
+  },
+  {
+    "id": "sports-020",
+    "english": "keep your head in the game",
+    "ipa": "/kiːp jʊr hed ɪn ðə ɡeɪm/",
+    "pos": "관용구 · Idiom",
+    "korean": "집중력을 잃지 않다, 경기에 정신을 집중하다",
+    "nuance": "실수하거나 점수 차가 벌어졌을 때 흔들리지 말고 끝까지 집중하라고 다독이거나 주의를 줄 때 자주 쓰는 코칭 표현입니다.",
+    "sentences": [
+      {
+        "en": "Forget that missed shot—keep your head in the game!",
+        "ko": "방금 놓친 슛은 잊어버리고 경기에 집중해!",
+        "context": "코칭 / 격려"
+      },
+      {
+        "en": "Even when you're leading by ten points, you have to keep your head in the game.",
+        "ko": "10점 차로 앞서고 있어도 끝까지 긴장을 늦추지 말아야 해요.",
+        "context": "경기 / 멘탈 관리"
+      },
+      {
+        "en": "We're almost at the deadline, so let's keep our heads in the game for two more days.",
+        "ko": "마감이 코앞이니까 이틀만 더 집중력을 유지해 봅시다.",
+        "context": "직장 / 프로젝트"
+      }
+    ]
+  },
+  {
+    "id": "sports-021",
+    "english": "choke",
+    "ipa": "/tʃoʊk/",
+    "pos": "동사 · Verb",
+    "korean": "결정적인 순간에 긴장해서 망치다, 제 실력을 못 내다",
+    "nuance": "압박감이 큰 승부처에서 평소 실력을 발휘하지 못하고 무너질 때 쓰는 구어적 표현입니다. 발표나 면접에서 긴장해 실수할 때도 씁니다.",
+    "sentences": [
+      {
+        "en": "He played brilliantly all match, then choked on the final penalty kick.",
+        "ko": "경기 내내 훌륭하게 뛰었는데 마지막 페널티킥에서 긴장해 실축하고 말았어요.",
+        "context": "축구 / 승부처"
+      },
+      {
+        "en": "They had a huge lead in the fourth quarter and completely choked.",
+        "ko": "4쿼터에 크게 앞서고 있었는데 완전히 무너져 버렸어요.",
+        "context": "농구 / 경기 평"
+      },
+      {
+        "en": "I practiced the pitch ten times so I wouldn't choke in front of the investors.",
+        "ko": "투자자들 앞에서 긴장해 망치지 않으려고 발표를 열 번이나 연습했어요.",
+        "context": "발표 / 비즈니스"
+      }
+    ]
+  },
+  {
+    "id": "sports-022",
+    "english": "clutch",
+    "ipa": "/klʌtʃ/",
+    "pos": "형용사 · Adjective",
+    "korean": "결정적인 순간에 강한, 승부사 기질이 있는",
+    "nuance": "choke의 반대 개념으로, 압박이 극심한 막판 승부처에서 오히려 최고의 활약을 해낼 때 씁니다. 일상에서 '딱 필요할 때 큰 도움이 된'이라는 뜻으로도 인기 있는 표현입니다.",
+    "sentences": [
+      {
+        "en": "She hit a clutch shot with two seconds left on the clock.",
+        "ko": "그녀는 종료 2초를 남기고 결정적인 위닝 샷을 성공시켰어요.",
+        "context": "농구 / 하이라이트"
+      },
+      {
+        "en": "You want a clutch player like him stepping up in overtime.",
+        "ko": "연장전에서는 그처럼 승부처에 강한 선수가 나서주길 바라게 되죠.",
+        "context": "스포츠 분석"
+      },
+      {
+        "en": "Thanks for bringing extra chargers—that was seriously clutch.",
+        "ko": "여분 충전기 챙겨와 줘서 고마워, 진짜 신의 한 수였어.",
+        "context": "일상 / 회화"
+      }
+    ]
+  },
+  {
+    "id": "sports-023",
+    "english": "grit",
+    "ipa": "/ɡrɪt/",
+    "pos": "명사 · Noun",
+    "korean": "투지, 근성, 끝까지 버티는 힘",
+    "nuance": "타고난 재능보다 어려운 상황에서도 포기하지 않고 악착같이 버텨내는 끈기와 용기를 높이 평가할 때 쓰는 단어입니다.",
+    "sentences": [
+      {
+        "en": "They didn't have the tallest roster, but they won with pure grit.",
+        "ko": "신장이 가장 큰 팀은 아니었지만 순수한 투지로 승리했어요.",
+        "context": "경기 / 팀 정신"
+      },
+      {
+        "en": "Coming back from two sets down showed unbelievable grit.",
+        "ko": "두 세트를 내주고 역전한 건 믿기 힘든 근성을 보여준 거예요.",
+        "context": "테니스 / 배구"
+      },
+      {
+        "en": "Mastering a new skill takes less talent and more everyday grit.",
+        "ko": "새로운 기술을 익히는 데는 재능보다 매일의 끈기가 더 중요해요.",
+        "context": "자기계발 / 일상"
+      }
+    ]
+  },
+  {
+    "id": "sports-024",
+    "english": "shake it off",
+    "ipa": "/ʃeɪk ɪt ɔːf/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "(실수·충격을) 털어버리다, 훌훌 털고 넘어가다",
+    "nuance": "경기 중 실책을 했거나 가볍게 부딪혔을 때 마음에 담아두지 말고 바로 털어내라고 격려할 때 매우 자주 씁니다.",
+    "sentences": [
+      {
+        "en": "Shake it off! You'll get the next one.",
+        "ko": "훌훌 털어버려! 다음 건 꼭 성공할 거야.",
+        "context": "팀원 격려"
+      },
+      {
+        "en": "He took a hard fall, shook it off, and got right back into position.",
+        "ko": "그는 세게 넘어졌지만 훌훌 털고 일어나 바로 제자리로 돌아갔어요.",
+        "context": "경기 / 투지"
+      },
+      {
+        "en": "Don't dwell on one awkward meeting—just shake it off and move forward.",
+        "ko": "어색했던 회의 한 번 때문에 너무 연연하지 말고 털어버리고 넘어가요.",
+        "context": "직장 / 위로"
+      }
+    ]
+  },
+  {
+    "id": "sports-025",
+    "english": "have someone's back",
+    "ipa": "/hæv ˈsʌmwʌnz bæk/",
+    "pos": "관용구 · Idiom",
+    "korean": "~의 뒤를 받쳐주다, 든든히 지원하다",
+    "nuance": "경기장에서 동료의 빈틈을 커버해주거나, 어려운 상황에서 편이 되어 지켜준다는 신뢰와 연대의 표현입니다.",
+    "sentences": [
+      {
+        "en": "Go ahead and press forward—I've got your back on defense.",
+        "ko": "마음 놓고 앞으로 압박해, 뒤쪽 수비는 내가 받쳐줄게.",
+        "context": "축구 / 팀워크"
+      },
+      {
+        "en": "You play with way more confidence when you know your teammates have your back.",
+        "ko": "동료들이 뒤를 든든히 받쳐준다는 걸 알면 훨씬 자신 있게 플레이하게 돼요.",
+        "context": "팀 문화 / 멘탈"
+      },
+      {
+        "en": "Thanks for having my back during the client call today.",
+        "ko": "오늘 고객사 통화에서 제 편 들어주시고 지원해 주셔서 감사합니다.",
+        "context": "직장 / 협업"
+      }
+    ]
+  },
+  {
+    "id": "sports-026",
+    "english": "pick up the slack",
+    "ipa": "/pɪk ʌp ðə slæk/",
+    "pos": "관용구 · Idiom",
+    "korean": "(남이 못한) 빈자리를 메우다, 부족한 부분을 채우다",
+    "nuance": "누군가 부상이나 결원으로 제 몫을 다하지 못할 때 다른 팀원이 그 몫까지 대신 떠맡아 팀을 지탱하는 상황을 뜻합니다.",
+    "sentences": [
+      {
+        "en": "When our captain got injured, the younger players really picked up the slack.",
+        "ko": "주장이 부상을 당했을 때 어린 선수들이 빈자리를 정말 잘 메워줬어요.",
+        "context": "팀 스포츠 / 위기 대응"
+      },
+      {
+        "en": "If the offense is struggling, the defense has to pick up the slack.",
+        "ko": "공격이 잘 안 풀릴 때는 수비가 그 몫까지 버텨줘야 합니다.",
+        "context": "전술 / 코칭"
+      },
+      {
+        "en": "Everyone pitched in to pick up the slack while Minji was on leave.",
+        "ko": "민지 씨가 휴가 중인 동안 모두가 나서서 빈자리를 메웠어요.",
+        "context": "직장 / 팀워크"
+      }
+    ]
+  },
+  {
+    "id": "sports-027",
+    "english": "team player",
+    "ipa": "/tiːm ˈpleɪər/",
+    "pos": "명사 · Noun",
+    "korean": "협동심이 뛰어난 사람, 팀을 우선시하는 사람",
+    "nuance": "개인 기록이나 공로보다 팀 전체의 승리와 목표를 먼저 생각하는 사람을 칭찬할 때 쓰며, 채용 면접에서도 매우 자주 등장합니다.",
+    "sentences": [
+      {
+        "en": "He's a true team player who never hesitates to pass up a good shot for a great one.",
+        "ko": "그는 더 좋은 찬스를 위해 기꺼이 패스하는 진정한 팀 플레이어예요.",
+        "context": "농구 / 선수 평가"
+      },
+      {
+        "en": "Coaches love players with talent, but they build championships around team players.",
+        "ko": "감독들은 재능 있는 선수를 좋아하지만, 우승 팀은 팀 플레이어를 중심으로 만듭니다.",
+        "context": "코칭 / 리더십"
+      },
+      {
+        "en": "She's a great team player—always willing to share credit and help out.",
+        "ko": "그녀는 공을 나눌 줄 알고 언제든 도와주는 훌륭한 팀 플레이어예요.",
+        "context": "직장 / 동료 평가"
+      }
+    ]
+  },
+  {
+    "id": "sports-028",
+    "english": "rally",
+    "ipa": "/ˈræli/",
+    "pos": "동사 / 명사 · Verb / Noun",
+    "korean": "(팀을) 결집시키다, 반격하다 / 대반격, 랠리",
+    "nuance": "불리한 상황에서 사기를 끌어올려 다시 뭉치거나 역전 흐름을 만들 때 씁니다. 테니스·배드민턴에서는 공을 주고받는 '랠리'라는 뜻으로도 쓰입니다.",
+    "sentences": [
+      {
+        "en": "The captain rallied the team during halftime, and they came out flying.",
+        "ko": "주장이 하프타임에 팀원들을 결집시켰고, 후반에 완전히 날아다녔어요.",
+        "context": "경기 / 리더십"
+      },
+      {
+        "en": "They staged an incredible late-game rally to win by one point.",
+        "ko": "그들은 경기 막판 놀라운 대반격을 펼쳐 1점 차로 승리했어요.",
+        "context": "경기 / 역전"
+      },
+      {
+        "en": "That 20-shot rally had the entire crowd on its feet.",
+        "ko": "그 20구 랠리에 관중 전체가 자리에서 일어났어요.",
+        "context": "테니스 / 관전"
+      }
+    ]
+  },
+  {
+    "id": "sports-029",
+    "english": "way to go",
+    "ipa": "/weɪ tə ɡoʊ/",
+    "pos": "표현 · Expression",
+    "korean": "잘했어!, 바로 그거야!",
+    "nuance": "운동 경기나 연습 중에 동료가 멋진 플레이나 목표를 달성했을 때 즉각적으로 외치는 가장 자연스러운 칭찬 표현입니다.",
+    "sentences": [
+      {
+        "en": "Way to go, Jin! That was a textbook tackle.",
+        "ko": "잘했어, 진! 완전 교과서적인 태클이었어.",
+        "context": "경기 / 격려"
+      },
+      {
+        "en": "You shaved two minutes off your 5K time? Way to go!",
+        "ko": "5킬로 기록을 2분이나 단축했다고? 정말 대단해!",
+        "context": "러닝 / 축하"
+      },
+      {
+        "en": "Way to go on closing that deal—you worked so hard for it.",
+        "ko": "그 계약 성사시킨 거 정말 잘했어요. 그동안 진짜 고생 많았잖아요.",
+        "context": "직장 / 칭찬"
+      }
+    ]
+  },
+  {
+    "id": "sports-030",
+    "english": "keep it up",
+    "ipa": "/kiːp ɪt ʌp/",
+    "pos": "표현 · Expression",
+    "korean": "지금처럼 계속 잘해!, 그 기세 유지해!",
+    "nuance": "좋은 페이스로 훈련하거나 경기에서 잘하고 있는 상대에게 현재의 기세와 노력을 이어가라고 응원할 때 씁니다.",
+    "sentences": [
+      {
+        "en": "Your pace looks super steady today—keep it up!",
+        "ko": "오늘 페이스가 아주 안정적이네요. 그대로 계속 가세요!",
+        "context": "러닝 / 코칭"
+      },
+      {
+        "en": "Great energy on defense, everyone! Let's keep it up for the next ten minutes.",
+        "ko": "다들 수비 에너지 아주 좋아요! 앞으로 10분만 이 기세 유지합시다.",
+        "context": "팀 경기 / 응원"
+      },
+      {
+        "en": "You've been so consistent with your workouts this month. Keep it up!",
+        "ko": "이번 달에 운동 정말 꾸준히 잘하고 있네요. 계속 화이팅이에요!",
+        "context": "운동 습관 / 격려"
+      }
+    ]
+  },
+  {
+    "id": "sports-031",
+    "english": "step up",
+    "ipa": "/step ʌp/",
+    "pos": "구동사 · Phrasal Verb",
+    "korean": "한 단계 올라서다, 책임감을 갖고 나서다",
+    "nuance": "팀이 필요로 하는 중요한 순간에 누군가 주저하지 않고 나서서 더 높은 수준의 활약을 보여주거나, 훈련 강도를 한 단계 끌어올릴 때 씁니다.",
+    "sentences": [
+      {
+        "en": "With the star player out, someone else has to step up tonight.",
+        "ko": "에이스가 빠진 오늘 밤은 다른 누군가가 나서줘야 해요.",
+        "context": "경기 / 책임감"
+      },
+      {
+        "en": "We need to step up our training intensity if we want to qualify.",
+        "ko": "본선에 진출하려면 훈련 강도를 한 단계 끌어올려야 해요.",
+        "context": "훈련 / 목표"
+      },
+      {
+        "en": "She really stepped up to lead the project when our manager was away.",
+        "ko": "매니저가 자리를 비웠을 때 그녀가 정말 든든하게 나서서 프로젝트를 이끌었어요.",
+        "context": "직장 / 리더십"
+      }
+    ]
+  },
+  {
+    "id": "sports-032",
+    "english": "ballpark figure",
+    "ipa": "/ˈbɔːlpɑːrk ˈfɪɡjər/",
+    "pos": "명사 · Noun",
+    "korean": "대략적인 수치, 어림잡은 금액",
+    "nuance": "야구장(ballpark) 안 어딘가에 떨어질 정도의 대략적인 범위라는 뜻에서 유래했습니다. 비즈니스에서 정확한 견적 전 대충의 예산이나 일정을 물을 때 매우 자주 씁니다.",
+    "sentences": [
+      {
+        "en": "I don't need an exact quote yet—just give me a ballpark figure.",
+        "ko": "아직 정확한 견적까지는 필요 없고 대략적인 금액만 알려주세요.",
+        "context": "비즈니스 / 견적"
+      },
+      {
+        "en": "Can you give us a ballpark figure for how many attendees to expect?",
+        "ko": "참석자가 대략 몇 명 정도 될지 어림잡아 말씀해 주실 수 있나요?",
+        "context": "행사 기획"
+      },
+      {
+        "en": "As a ballpark figure, the renovation should take around six weeks.",
+        "ko": "대략적으로 잡아보면 리모델링에 6주 정도 걸릴 것 같아요.",
+        "context": "일상 / 일정"
+      }
+    ]
+  },
+  {
+    "id": "sports-033",
+    "english": "drop the ball",
+    "ipa": "/drɑːp ðə bɔːl/",
+    "pos": "관용구 · Idiom",
+    "korean": "실수하다, 맡은 일을 놓치다",
+    "nuance": "야구나 미식축구에서 잡아야 할 공을 떨어뜨리는 장면에서 유래했습니다. 주로 직장에서 마감이나 중요한 책임을 깜빡하거나 소홀히 했을 때 씁니다.",
+    "sentences": [
+      {
+        "en": "I completely dropped the ball on sending out the meeting notes yesterday.",
+        "ko": "어제 회의록 보내는 걸 제가 완전히 놓쳐버렸어요.",
+        "context": "직장 / 사과"
+      },
+      {
+        "en": "We can't afford to drop the ball this close to the product launch.",
+        "ko": "제품 출시가 코앞인데 여기서 실수할 여유는 없어요.",
+        "context": "프로젝트 / 주의"
+      },
+      {
+        "en": "The vendor dropped the ball on delivery, so we had to find a backup fast.",
+        "ko": "업체가 납품을 펑크내는 바람에 급히 대안을 찾아야 했어요.",
+        "context": "비즈니스 / 문제 해결"
+      }
+    ]
+  },
+  {
+    "id": "sports-034",
+    "english": "level playing field",
+    "ipa": "/ˈlevəl ˈpleɪɪŋ fiːld/",
+    "pos": "명사구 · Noun Phrase",
+    "korean": "공정한 경쟁의 장, 동등한 조건",
+    "nuance": "기울어지지 않은 평평한 경기장처럼 누구에게나 공평한 기회와 규칙이 주어지는 환경을 뜻합니다. 'level the playing field(경쟁 조건을 공정하게 만들다)'로도 씁니다.",
+    "sentences": [
+      {
+        "en": "Strict equipment rules exist to ensure a level playing field for all athletes.",
+        "ko": "엄격한 장비 규정은 모든 선수에게 공정한 경쟁 조건을 보장하기 위해 존재합니다.",
+        "context": "스포츠 규정"
+      },
+      {
+        "en": "New AI tools are helping level the playing field for smaller businesses.",
+        "ko": "새로운 AI 도구들이 소규모 기업들도 대등하게 경쟁할 수 있게 돕고 있어요.",
+        "context": "비즈니스 / 트렌드"
+      },
+      {
+        "en": "We're not asking for special favors—just a level playing field.",
+        "ko": "특혜를 바라는 게 아니라 그저 공정한 경쟁의 장을 원할 뿐이에요.",
+        "context": "토론 / 협상"
+      }
+    ]
+  },
+  {
+    "id": "sports-035",
+    "english": "move the goalposts",
+    "ipa": "/muːv ðə ˈɡoʊlpoʊsts/",
+    "pos": "관용구 · Idiom",
+    "korean": "(진행 중에) 기준이나 목표를 일방적으로 바꾸다",
+    "nuance": "경기 도중에 골대 위치를 옮겨버리듯, 상대가 목표를 달성하려 할 때마다 조건을 슬쩍 바꿔 불공정하게 만드는 상황을 비판할 때 씁니다.",
+    "sentences": [
+      {
+        "en": "Every time we hit the sales target, management moves the goalposts.",
+        "ko": "우리가 매출 목표를 달성할 때마다 경영진이 기준을 자꾸 올려버려요.",
+        "context": "직장 / 불만"
+      },
+      {
+        "en": "Let's lock in the success criteria now so nobody moves the goalposts later.",
+        "ko": "나중에 기준이 바뀌지 않도록 지금 성공 지표를 확실히 확정해 둡시다.",
+        "context": "프로젝트 기획"
+      },
+      {
+        "en": "It's frustrating when a client keeps moving the goalposts mid-project.",
+        "ko": "프로젝트 중간에 클라이언트가 요구사항을 계속 바꾸면 정말 답답하죠.",
+        "context": "비즈니스 / 협업"
+      }
+    ]
+  },
+  {
+    "id": "sports-036",
+    "english": "touch base",
+    "ipa": "/tʌtʃ beɪs/",
+    "pos": "관용구 · Idiom",
+    "korean": "간단히 연락하다, 상황을 공유하다",
+    "nuance": "야구 주자가 베이스를 밟고 확인하는 동작에서 유래했습니다. 비즈니스 이메일이나 대화에서 '잠깐 안부 묻고 진행 상황 체크하자'는 뜻으로 가장 널리 쓰이는 표현 중 하나입니다.",
+    "sentences": [
+      {
+        "en": "Let's touch base on Friday morning to finalize the schedule.",
+        "ko": "일정을 최종 확정하기 위해 금요일 오전에 간단히 이야기 나누죠.",
+        "context": "직장 / 미팅"
+      },
+      {
+        "en": "I just wanted to touch base and see how your recovery is going.",
+        "ko": "회복은 잘 되고 있는지 잠깐 안부 여쭤보려고 연락했어요.",
+        "context": "일상 / 안부"
+      },
+      {
+        "en": "Feel free to touch base with the coach if your knee starts bothering you again.",
+        "ko": "무릎이 다시 불편해지면 언제든 코치님께 바로 말씀드리세요.",
+        "context": "코칭 / 소통"
+      }
+    ]
+  },
+  {
+    "id": "sports-037",
+    "english": "call an audible",
+    "ipa": "/kɔːl ən ˈɔːdəbəl/",
+    "pos": "관용구 · Idiom",
+    "korean": "현장에서 즉흥적으로 계획을 바꾸다",
+    "nuance": "미식축구 쿼터백이 상대 수비 대형을 보고 경기 직전에 소리쳐 작전을 변경하는 것에서 유래했습니다. 상황 변화에 맞춰 유연하게 계획을 틀 때 멋스럽게 쓸 수 있습니다.",
+    "sentences": [
+      {
+        "en": "The trail was flooded, so we called an audible and went indoor climbing instead.",
+        "ko": "등산로가 물에 잠겨서 즉석에서 계획을 바꿔 실내 클라이밍을 하러 갔어요.",
+        "context": "일상 / 아웃도어"
+      },
+      {
+        "en": "When the projector died, she called an audible and turned the talk into a Q&A.",
+        "ko": "프로젝터가 고장 나자 그녀는 즉흥적으로 강연을 질의응답으로 전환했어요.",
+        "context": "발표 / 위기 대처"
+      },
+      {
+        "en": "We might have to call an audible on the launch date depending on QA results.",
+        "ko": "QA 결과에 따라 출시 일정을 현장에서 급히 조정해야 할 수도 있어요.",
+        "context": "직장 / 프로젝트"
+      }
+    ]
+  },
+  {
+    "id": "sports-038",
+    "english": "out of one's league",
+    "ipa": "/aʊt əv wʌnz liːɡ/",
+    "pos": "관용구 · Idiom",
+    "korean": "수준이 너무 높은, 감당하기 어려운",
+    "nuance": "스포츠 리그의 등급 차이에서 유래했습니다. 실력·가격·연애 상대 등이 내 수준보다 훨씬 높거나 감당하기 벅찰 때 자연스럽게 씁니다.",
+    "sentences": [
+      {
+        "en": "I joined the advanced tennis group, and honestly, they were way out of my league.",
+        "ko": "상급 테니스 모임에 나갔는데 솔직히 제 수준을 한참 뛰어넘는 분들이었어요.",
+        "context": "테니스 / 동호회"
+      },
+      {
+        "en": "That carbon racing bike is gorgeous, but the price is out of my league.",
+        "ko": "저 카본 로드 자전거 정말 멋진데 가격이 제가 감당할 수준이 아니네요.",
+        "context": "사이클 / 쇼핑"
+      },
+      {
+        "en": "Don't assume the role is out of your league—apply and see what happens.",
+        "ko": "그 포지션이 네 수준보다 너무 높다고 지레짐작하지 말고 일단 지원해 봐.",
+        "context": "커리어 / 조언"
+      }
+    ]
+  },
+  {
+    "id": "sports-039",
+    "english": "throw in the towel",
+    "ipa": "/θroʊ ɪn ðə ˈtaʊəl/",
+    "pos": "관용구 · Idiom",
+    "korean": "수건을 던지다, 포기하다",
+    "nuance": "복싱 경기에서 세컨드가 기권을 선언하며 링 안으로 수건을 던지는 것에서 유래했습니다. 힘든 시도 끝에 패배나 포기를 인정할 때 씁니다.",
+    "sentences": [
+      {
+        "en": "Even down by twenty points, the team refused to throw in the towel.",
+        "ko": "20점이나 뒤지고 있었지만 팀은 끝까지 포기하지 않았어요.",
+        "context": "경기 / 투지"
+      },
+      {
+        "en": "I almost threw in the towel on learning to swim, but I'm so glad I stuck with it.",
+        "ko": "수영 배우는 걸 포기할 뻔했는데 끝까지 버티길 정말 잘했어요.",
+        "context": "수영 / 도전"
+      },
+      {
+        "en": "After months of negotiations with no progress, both sides threw in the towel.",
+        "ko": "몇 달간 협상에 진전이 없자 결국 양측 모두 포기하고 말았어요.",
+        "context": "비즈니스 / 협상"
+      }
+    ]
+  },
+  {
+    "id": "sports-040",
+    "english": "go the extra mile",
+    "ipa": "/ɡoʊ ði ˈekstrə maɪl/",
+    "pos": "관용구 · Idiom",
+    "korean": "기대 이상으로 한 발 더 노력하다",
+    "nuance": "정해진 거리나 기준에서 멈추지 않고 스스로 한 걸음 더 나아가 정성과 노력을 기울이는 태도를 칭찬할 때 씁니다.",
+    "sentences": [
+      {
+        "en": "Our trainer always goes the extra mile by checking in on our recovery between sessions.",
+        "ko": "우리 트레이너는 수업 사이사이 회복 상태까지 챙겨줄 정도로 늘 기대 이상으로 신경 써줘요.",
+        "context": "피트니스 / 코칭"
+      },
+      {
+        "en": "At this level, everyone is talented—the winners are the ones who go the extra mile.",
+        "ko": "이 수준에서는 다들 재능이 있으니까 결국 한 발 더 노력하는 사람이 이깁니다.",
+        "context": "스포츠 / 마인드셋"
+      },
+      {
+        "en": "Clients really notice when you go the extra mile to solve their problem.",
+        "ko": "문제를 해결하려고 한 발 더 신경 써주면 고객들도 확실히 알아봐 줍니다.",
+        "context": "직장 / 고객 응대"
+      }
+    ]
+  }
+]
