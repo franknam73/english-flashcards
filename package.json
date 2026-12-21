@@ -5,6 +5,7 @@
   "private": true,
   "scripts": {
     "copy:web": "node scripts/copy-web.mjs",
+    "assets:generate": "npx capacitor-assets generate --ios --android --iconBackgroundColor '#4F46E5' --iconBackgroundColorDark '#312E81' --splashBackgroundColor '#F4F6FA' --splashBackgroundColorDark '#0B1120'",
     "sync": "npm run copy:web && npx cap sync",
     "open:android": "npx cap open android",
     "open:ios": "npx cap open ios"
@@ -15,6 +16,7 @@
     "@capacitor/ios": "^9.2.0"
   },
   "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
     "@capacitor/cli": "^9.2.0"
   }
 }

@@ -9,6 +9,8 @@ const assetsToCopy = [
   'styles.css',
   'app.js',
   'privacy-policy.html',
+  'favicon.png',
+  'apple-touch-icon.png',
   'data',
 ];
 
